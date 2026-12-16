@@ -5,7 +5,6 @@
   <meta content="width=device-width,initial-scale=1" name="viewport">
   <link href="data:image/x-icon;" rel="icon">
   <title>github.com/myeth-epg</title>
-  <link href="libs/shaka-controls.min.css" rel="stylesheet">
   <link href="xml-epg.css" rel="stylesheet">
   <style>
     body { margin: 0; font-family: Arial, sans-serif; display: flex; height: 100vh; background-color: #282c34; }
@@ -46,12 +45,9 @@
   <div id="overlay" style="display:flex"></div>
 
   <div id="epg-container"></div>
-
-  <script src="libs/shaka-player.compiled.js"></script>
-  <script src="libs/M3U8Interpreter.js"></script>
-  <script src="libs/pako.min.js"></script>
-  <script src="libs/jszip.min.js"></script>
-  <script src="xml-epg.js?v=7"></script>
+  <script defer src="libs/pako.min.js"></script>
+  <script defer src="libs/jszip.min.js"></script>
+  <script src="xml-epg.js?v=8"></script>
 
   <script>
     var xmlepg = new XMLEPG();
@@ -71,23 +67,18 @@
       epgContainer.style.display = 'block'; // Ensure EPG is visible on load
       document.getElementById('user-controls').style.display = 'none'; // Ensure user controls are hidden on load
       const defaultEPG = "https://myeth-epg.github.io/public/epg.bb.xml";
+      epgContainer.innerHTML = '<div style="display:flex;justify-content:center;align-items:center;height:100vh;color:#61dafb;font-size:1.2em;font-family:Arial,sans-serif;">⏳ Loading EPG guide...</div>';
       try {
-        const response = await fetch(defaultEPG);
-        if (response.ok) {
-          const text = await response.text();
-          const urls = [defaultEPG];
-          await xmlepg.load(urls);
-          await xmlepg.displayAllPrograms('epg-container', 'xmlepg');
-          document.getElementById('epg-container').style.display = 'block';
-          xmlepg.timelineNeedleRender();
-          channels = xmlepg.channels;
-          updatePlaylist(channels);
-          document.getElementById('search-input').style.display = 'block';
-        } else {
-          console.error('Failed to fetch EPG XML.');
-        }
+        await xmlepg.load([defaultEPG]);
+        await xmlepg.displayAllPrograms('epg-container', 'xmlepg');
+        epgContainer.style.display = 'block';
+        xmlepg.timelineNeedleRender();
+        channels = xmlepg.channels;
+        updatePlaylist(channels);
+        searchInput.style.display = 'block';
       } catch (error) {
         console.error('Error fetching EPG XML:', error);
+        epgContainer.innerHTML = '<div style="display:flex;justify-content:center;align-items:center;height:100vh;color:#ff6b6b;font-size:1.1em;">Failed to load EPG XML. Please refresh.</div>';
       }
   function updatePlaylist(channelsToDisplay) {
     videoList.innerHTML = '';
@@ -103,7 +94,7 @@
 
       listItem.innerHTML = `
         <input type="checkbox" class="favorite-checkbox" data-channel-name="${channel.channelName}" ${isFavorite ? 'checked' : ''} style="flex-shrink: 0;">
-        <img src="${channel.tvgLogo}" alt="${channel.channelName} logo" style="margin-left: 10px; flex-shrink: 0; width: 50px; height: 50px; object-fit: contain;">
+        <img loading="lazy" decoding="async" src="${channel.tvgLogo}" alt="${channel.channelName} logo" style="margin-left: 10px; flex-shrink: 0; width: 50px; height: 50px; object-fit: contain;">
         <span style="margin-left: 10px; white-space: normal !important; flex-grow: 1; flex-shrink: 1; min-width: 0; line-height: 1.2; word-break: break-word;">${channel.channelName}</span>
       `;
 
