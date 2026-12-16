@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- ETH EPG XML (Strict START Priority) generated on 16/12/2026, 12:01:48 -->
+<!-- ETH EPG XML (Strict START Priority) generated on 16/12/2026, 12:27:25 -->
 <tv>
 <channel id="homeplus.TaiwanPlus" group-title="TW-I"><display-name lang="TW">[TW-I] 01 TAIWAN PLUS+</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/TAIWANPlus.png"></icon></channel>
 <channel id="homeplus.NHKWORLDPREMIUM" group-title="TW-I"><display-name lang="TW">[TW-I] 02 NHK</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/NHK.png"></icon></channel>
@@ -1269,7 +1269,7 @@
 <channel id="singtel.zeetv" group-title="SG-I"><display-name>125 Zee TV HD</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/ZeeTVHD.png"></icon></channel>
 <channel id="starhub.sonyentertainmenttelevision" group-title="SG-I"><display-name>127 Sony Entertainment Television</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/SonyEntertainmentTelevision.png"></icon></channel>
 <channel id="singtel.colors" group-title="SG-I"><display-name>128 COLORS</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/COLORS.png"></icon></channel>
-<channel id="0" group-title="SG-I"><display-name>130 Zee Cinema HD</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/ZeeCinemaHD.png"></icon></channel>
+<channel id="unifi.zeecinema" group-title="SG-I"><display-name>130 Zee Cinema HD</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/ZeeCinemaHD.png"></icon></channel>
 <channel id="singtel.sonymax" group-title="SG-I"><display-name>131 SONY MAX</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/SONYMAX.png"></icon></channel>
 <channel id="singtel.colorstamil" group-title="SG-I"><display-name>132 COLORS Tamil HD</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/COLORSTamilHD.png"></icon></channel>
 <channel id="singtel.suntv" group-title="SG-I"><display-name>133 Sun TV</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/SunTV.png"></icon></channel>
@@ -3381,9 +3381,6 @@
     <title lang="zh">豫剧:七品知县卖红薯-金不换</title>
     <desc>豫剧</desc>
   </programme>
-  <programme channel="tvmao.CCTVPAYFEE-WUSHUSHIJIE" start="20261215234000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">啸谈武林:武脉寻踪 非遗传承人访谈</title>
-  </programme>
   <programme channel="tvmao.CCTVPAYFEE-WUSHUSHIJIE" start="20261216002000 +0000" stop="20261216011100 +0000">
     <title lang="zh">武韵千年:纪录片系列展播</title>
     <desc>纪录片</desc>
@@ -4477,10 +4474,6 @@
   <programme channel="tvmao.SITV6" start="20261217155300 +0000" stop="20261217155800 +0000">
     <title lang="zh">课间休息家庭安全小常识2厨房卫生需要注意什么</title>
   </programme>
-  <programme channel="tvmao.CETV-CETV1" start="20261215235500 +0000" stop="20261216002500 +0000">
-    <title lang="zh">秘杀名单34</title>
-    <desc>秘杀名单</desc>
-  </programme>
   <programme channel="tvmao.CETV-CETV1" start="20261216002500 +0000" stop="20261216004000 +0000">
     <title lang="zh">课本中的苏轼8</title>
     <desc>课本中的苏轼</desc>
@@ -5176,13 +5169,6 @@
     <title lang="zh">2024影迷频道形象片</title>
     <desc>形象片</desc>
   </programme>
-  <programme channel="tvmao.CHC-CHC1" start="20261215224500 +0000" stop="20261216001400 +0000">
-    <title lang="zh">八极拳王</title>
-  </programme>
-  <programme channel="tvmao.CHC-CHC1" start="20261216001400 +0000" stop="20261216001500 +0000">
-    <title lang="zh">动作导视</title>
-    <desc>导视</desc>
-  </programme>
   <programme channel="tvmao.CHC-CHC1" start="20261216001500 +0000" stop="20261216014800 +0000">
     <title lang="zh">青春逗</title>
   </programme>
@@ -5449,17 +5435,6 @@
   <programme channel="tvmao.SITV-SPORTS" start="20261217124400 +0000" stop="20261217135100 +0000">
     <title lang="zh">羽毛球中国香港公开赛男双决赛</title>
     <desc>香港公开赛</desc>
-  </programme>
-  <programme channel="tvmao.SITV-DOCUMENTARY" start="20261215234900 +0000" stop="20261216000700 +0000">
-    <title lang="zh">寻找目的地</title>
-  </programme>
-  <programme channel="tvmao.SITV-DOCUMENTARY" start="20261216000700 +0000" stop="20261216001400 +0000">
-    <title lang="zh">长城我们的故事8:土文保活文物</title>
-    <desc>长城我们的故事</desc>
-  </programme>
-  <programme channel="tvmao.SITV-DOCUMENTARY" start="20261216001400 +0000" stop="20261216002300 +0000">
-    <title lang="zh">盛世芳华3</title>
-    <desc>盛世芳华</desc>
   </programme>
   <programme channel="tvmao.SITV-DOCUMENTARY" start="20261216002300 +0000" stop="20261216004100 +0000">
     <title lang="zh">寻找目的地:印尼全景双直飞15日</title>
@@ -5904,10 +5879,6 @@
     <title lang="zh">万物滋养1:森林</title>
     <desc>万物滋养</desc>
   </programme>
-  <programme channel="tvmao.SITV-YULE" start="20261215225500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">德甲联赛第31轮:多特蒙德-弗赖堡</title>
-    <desc>德甲</desc>
-  </programme>
   <programme channel="tvmao.SITV-YULE" start="20261216002000 +0000" stop="20261216014500 +0000">
     <title lang="zh">德甲第32轮:拜仁慕尼黑-海登海姆</title>
     <desc>德甲</desc>
@@ -6035,14 +6006,6 @@
   <programme channel="tvmao.SITV-YULE" start="20261217142500 +0000" stop="20261217155000 +0000">
     <title lang="zh">意甲联赛第10轮:米兰-国际米兰</title>
     <desc>意甲联赛</desc>
-  </programme>
-  <programme channel="tvmao.AHTV1" start="20261216000100 +0000" stop="20261216001300 +0000">
-    <title lang="zh">海底小纵队中国之旅25</title>
-    <desc>海底小纵队中国之旅</desc>
-  </programme>
-  <programme channel="tvmao.AHTV1" start="20261216001300 +0000" stop="20261216002600 +0000">
-    <title lang="zh">海底小纵队中国之旅26</title>
-    <desc>海底小纵队中国之旅</desc>
   </programme>
   <programme channel="tvmao.AHTV1" start="20261216002600 +0000" stop="20261216004500 +0000">
     <title lang="zh">海底小纵队中国之旅27</title>
@@ -6241,9 +6204,6 @@
   <programme channel="tvmao.AHTV1" start="20261217144500 +0000" stop="20261217155800 +0000">
     <title lang="zh">海豚经典剧场:小镇大法官10</title>
     <desc>小镇大法官</desc>
-  </programme>
-  <programme channel="tvmao.CCTV-CCTV14" start="20261216000000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">新闻袋袋裤</title>
   </programme>
   <programme channel="tvmao.CCTV-CCTV14" start="20261216001500 +0000" stop="20261216004500 +0000">
     <title lang="zh">小小智慧树</title>
@@ -6464,10 +6424,6 @@
   <programme channel="tvmao.CCTV-CCTV15" start="20261217140000 +0000" stop="20261217151500 +0000">
     <title lang="zh">精彩音乐汇-2026-640</title>
     <desc>精彩音乐汇</desc>
-  </programme>
-  <programme channel="tvmao.CCTV-CCTV16" start="20261215230500 +0000" stop="20261216000500 +0000">
-    <title lang="zh">实况录像奥林匹克-20262027赛季短道速滑世界巡回赛 中国上海站 2</title>
-    <desc>短道速滑</desc>
   </programme>
   <programme channel="tvmao.CCTV-CCTV16" start="20261216000500 +0000" stop="20261216013500 +0000">
     <title lang="zh">实况录像奥林匹克-2026中国杯世界花样滑冰大奖赛 冰舞</title>
@@ -7117,9 +7073,6 @@
     <title lang="zh">2026精品财经纪录-神奇的嫦娥五号2</title>
     <desc>精品财经纪录</desc>
   </programme>
-  <programme channel="tvmao.CCTV-CCTV5" start="20261215230000 +0000" stop="20261216000300 +0000">
-    <title lang="zh">体坛晨报</title>
-  </programme>
   <programme channel="tvmao.CCTV-CCTV5" start="20261216000300 +0000" stop="20261216010000 +0000">
     <title lang="zh">实况录像-20262027赛季短道速滑世界巡回赛 中国上海站 1</title>
     <desc>短道速滑</desc>
@@ -7449,14 +7402,6 @@
   <programme channel="tvmao.CCTV-CCTV6" start="20261217150000 +0000" stop="20261217150100 +0000">
     <title lang="zh">中国体育彩票阳光开奖</title>
     <desc>中国体育彩票</desc>
-  </programme>
-  <programme channel="tvmao.CCTV-CCTV10" start="20261215234500 +0000" stop="20261216000700 +0000">
-    <title lang="zh">跟着书本去旅行-2026-250</title>
-    <desc>跟着书本去旅行</desc>
-  </programme>
-  <programme channel="tvmao.CCTV-CCTV10" start="20261216000700 +0000" stop="20261216001000 +0000">
-    <title lang="zh">欣赏-2024年30秒-11</title>
-    <desc>欣赏</desc>
   </programme>
   <programme channel="tvmao.CCTV-CCTV10" start="20261216001000 +0000" stop="20261216005800 +0000">
     <title lang="zh">探索发现-2026-349</title>
@@ -9660,9 +9605,6 @@
     <title lang="zh">实况录像-20262027赛季花样滑冰大奖赛总决赛 双人滑</title>
     <desc>花样滑冰大奖赛</desc>
   </programme>
-  <programme channel="tvmao.CCTV-CCTV17NY" start="20261215235000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">中国三农报道</title>
-  </programme>
   <programme channel="tvmao.CCTV-CCTV17NY" start="20261216002000 +0000" stop="20261216005100 +0000">
     <title lang="zh">三农群英汇-2026-390</title>
     <desc>三农群英汇</desc>
@@ -10133,14 +10075,6 @@
   </programme>
   <programme channel="tvmao.BTV1" start="20261217151100 +0000" stop="20261217155200 +0000">
     <title lang="zh">红星剧场</title>
-  </programme>
-  <programme channel="tvmao.BTV10" start="20261215234200 +0000" stop="20261216000300 +0000">
-    <title lang="zh">熊熊帮帮团313</title>
-    <desc>熊熊帮帮团3</desc>
-  </programme>
-  <programme channel="tvmao.BTV10" start="20261216000300 +0000" stop="20261216002300 +0000">
-    <title lang="zh">猪猪侠之竞速小英雄1112</title>
-    <desc>猪猪侠之竞速小英雄</desc>
   </programme>
   <programme channel="tvmao.BTV10" start="20261216002300 +0000" stop="20261216004300 +0000">
     <title lang="zh">猪猪侠之竞速小英雄1113</title>
@@ -10790,9 +10724,6 @@
     <title lang="zh">风景区气象服务</title>
     <desc>气象服务</desc>
   </programme>
-  <programme channel="tvmao.FJTV2" start="20261215230600 +0000" stop="20261216000500 +0000">
-    <title lang="zh">海峡新干线</title>
-  </programme>
   <programme channel="tvmao.FJTV2" start="20261216000500 +0000" stop="20261216004000 +0000">
     <title lang="zh">夜间剧场</title>
   </programme>
@@ -10954,10 +10885,6 @@
   <programme channel="tvmao.FJTV2" start="20261217150000 +0000" stop="20261217151700 +0000">
     <title lang="zh">东南晚报</title>
   </programme>
-  <programme channel="tvmao.XMTV5" start="20261215233500 +0000" stop="20261216001000 +0000">
-    <title lang="zh">两岸直航重</title>
-    <desc>两岸直航</desc>
-  </programme>
   <programme channel="tvmao.XMTV5" start="20261216001000 +0000" stop="20261216004000 +0000">
     <title lang="zh">新闻斗阵讲重</title>
     <desc>新闻斗阵讲</desc>
@@ -11114,10 +11041,6 @@
   </programme>
   <programme channel="tvmao.XMTV5" start="20261217143500 +0000" stop="20261217152000 +0000">
     <title lang="zh">两岸秘密档案</title>
-  </programme>
-  <programme channel="tvmao.GSTV1" start="20261215235200 +0000" stop="20261216002500 +0000">
-    <title lang="zh">纪录30分:三星堆古老的城市2</title>
-    <desc>纪录30分</desc>
   </programme>
   <programme channel="tvmao.GSTV1" start="20261216002500 +0000" stop="20261216010300 +0000">
     <title lang="zh">津门飞鹰38</title>
@@ -11418,13 +11341,6 @@
   </programme>
   <programme channel="tvmao.GSTV1" start="20261217152500 +0000" stop="20261217153500 +0000">
     <title lang="zh">电视剧</title>
-  </programme>
-  <programme channel="tvmao.SZTV1" start="20261216000000 +0000" stop="20261216000500 +0000">
-    <title lang="zh">盗火线4</title>
-    <desc>盗火线</desc>
-  </programme>
-  <programme channel="tvmao.SZTV1" start="20261216000500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">Innovation In Sync, Pioneering The Front!</title>
   </programme>
   <programme channel="tvmao.SZTV1" start="20261216002000 +0000" stop="20261216003000 +0000">
     <title lang="zh">Gba Financial News</title>
@@ -11901,21 +11817,6 @@
     <title lang="zh">传奇剧场:再造之恩12</title>
     <desc>再造之恩</desc>
   </programme>
-  <programme channel="tvmao.GUIZOUTV1" start="20261215235100 +0000" stop="20261216000300 +0000">
-    <title lang="zh">风味原产地:贵阳烧烤</title>
-    <desc>风味原产地</desc>
-  </programme>
-  <programme channel="tvmao.GUIZOUTV1" start="20261216000300 +0000" stop="20261216001500 +0000">
-    <title lang="zh">风味原产地:贵阳哨</title>
-    <desc>风味原产地</desc>
-  </programme>
-  <programme channel="tvmao.GUIZOUTV1" start="20261216001500 +0000" stop="20261216001700 +0000">
-    <title lang="zh">栏目</title>
-  </programme>
-  <programme channel="tvmao.GUIZOUTV1" start="20261216001700 +0000" stop="20261216002300 +0000">
-    <title lang="zh">毛毛镇海岛大行动5</title>
-    <desc>毛毛镇海岛大行动</desc>
-  </programme>
   <programme channel="tvmao.GUIZOUTV1" start="20261216002300 +0000" stop="20261216003000 +0000">
     <title lang="zh">毛毛镇海岛大行动6</title>
     <desc>毛毛镇海岛大行动</desc>
@@ -12124,10 +12025,6 @@
   <programme channel="tvmao.GUIZOUTV1" start="20261217132000 +0000" stop="20261217133000 +0000">
     <title lang="zh">国宝时刻2</title>
     <desc>国宝时刻</desc>
-  </programme>
-  <programme channel="tvmao.TCTC1" start="20261215233300 +0000" stop="20261216001100 +0000">
-    <title lang="zh">阳光剧场:穆桂英挂帅23</title>
-    <desc>穆桂英挂帅</desc>
   </programme>
   <programme channel="tvmao.TCTC1" start="20261216001100 +0000" stop="20261216004900 +0000">
     <title lang="zh">阳光剧场:穆桂英挂帅24</title>
@@ -12348,10 +12245,6 @@
   </programme>
   <programme channel="tvmao.TCTC1" start="20261217151500 +0000" stop="20261217152000 +0000">
     <title lang="zh">风华正茂</title>
-  </programme>
-  <programme channel="tvmao.HEBEI1" start="20261215233500 +0000" stop="20261216001100 +0000">
-    <title lang="zh">正阳门下5</title>
-    <desc>正阳门下</desc>
   </programme>
   <programme channel="tvmao.HEBEI1" start="20261216001100 +0000" stop="20261216011100 +0000">
     <title lang="zh">正阳门下6</title>
@@ -12719,17 +12612,6 @@
   <programme channel="tvmao.HLJTV1" start="20261217140000 +0000" stop="20261217153600 +0000">
     <title lang="zh">活力剧场:大生意人</title>
     <desc>大生意人</desc>
-  </programme>
-  <programme channel="tvmao.HNTV1" start="20261215235200 +0000" stop="20261216000200 +0000">
-    <title lang="zh">美丽人生</title>
-  </programme>
-  <programme channel="tvmao.HNTV1" start="20261216000200 +0000" stop="20261216001300 +0000">
-    <title lang="zh">星火耀征程</title>
-    <desc>征程</desc>
-  </programme>
-  <programme channel="tvmao.HNTV1" start="20261216001300 +0000" stop="20261216002400 +0000">
-    <title lang="zh">赵琳的探险日记45</title>
-    <desc>赵琳的探险日记</desc>
   </programme>
   <programme channel="tvmao.HNTV1" start="20261216002400 +0000" stop="20261216003400 +0000">
     <title lang="zh">赵琳的探险日记46</title>
@@ -13211,18 +13093,6 @@
   <programme channel="tvmao.HUBEI1" start="20261217141900 +0000" stop="20261217150000 +0000">
     <title lang="zh">夜观财经</title>
   </programme>
-  <programme channel="tvmao.HUNANTV1" start="20261216000000 +0000" stop="20261216000800 +0000">
-    <title lang="zh">啦咘啦哆警长大战羚羚羊25</title>
-    <desc>啦咘啦哆警长大战羚羚羊</desc>
-  </programme>
-  <programme channel="tvmao.HUNANTV1" start="20261216000800 +0000" stop="20261216001600 +0000">
-    <title lang="zh">啦咘啦哆警长大战羚羚羊26</title>
-    <desc>啦咘啦哆警长大战羚羚羊</desc>
-  </programme>
-  <programme channel="tvmao.HUNANTV1" start="20261216001600 +0000" stop="20261216002400 +0000">
-    <title lang="zh">啦咘啦哆警长大战羚羚羊27</title>
-    <desc>啦咘啦哆警长大战羚羚羊</desc>
-  </programme>
   <programme channel="tvmao.HUNANTV1" start="20261216002400 +0000" stop="20261216003200 +0000">
     <title lang="zh">啦咘啦哆警长大战羚羚羊28</title>
     <desc>啦咘啦哆警长大战羚羚羊</desc>
@@ -13432,12 +13302,6 @@
   </programme>
   <programme channel="tvmao.HUNANTV1" start="20261217145500 +0000" stop="20261217155000 +0000">
     <title lang="zh">三十而已曼谷篇3</title>
-  </programme>
-  <programme channel="tvmao.JSTV1" start="20261215232200 +0000" stop="20261216000700 +0000">
-    <title lang="zh">早间剧场</title>
-  </programme>
-  <programme channel="tvmao.JSTV1" start="20261216000700 +0000" stop="20261216001800 +0000">
-    <title lang="zh">我爱古诗词</title>
   </programme>
   <programme channel="tvmao.JSTV1" start="20261216001800 +0000" stop="20261216010800 +0000">
     <title lang="zh">上午剧场:战旗如画</title>
@@ -13956,9 +13820,6 @@
     <title lang="zh">凌晨剧场:主角20</title>
     <desc>主角</desc>
   </programme>
-  <programme channel="tvmao.LNTV1" start="20261215233000 +0000" stop="20261216000400 +0000">
-    <title lang="zh">乐享食光</title>
-  </programme>
   <programme channel="tvmao.LNTV1" start="20261216000400 +0000" stop="20261216003400 +0000">
     <title lang="zh">动画片</title>
   </programme>
@@ -14168,9 +14029,6 @@
   <programme channel="tvmao.LNTV1" start="20261217150900 +0000" stop="20261217155100 +0000">
     <title lang="zh">辽西走廊</title>
   </programme>
-  <programme channel="tvmao.NMGTV1" start="20261215233000 +0000" stop="20261216000500 +0000">
-    <title lang="zh">内蒙古新闻联播</title>
-  </programme>
   <programme channel="tvmao.NMGTV1" start="20261216000500 +0000" stop="20261216003600 +0000">
     <title lang="zh">经典剧场:新三国1</title>
     <desc>新三国</desc>
@@ -14354,14 +14212,6 @@
   </programme>
   <programme channel="tvmao.NMGTV1" start="20261217150400 +0000" stop="20261217155400 +0000">
     <title lang="zh">星光剧场</title>
-  </programme>
-  <programme channel="tvmao.NXTV2" start="20261215235200 +0000" stop="20261216001000 +0000">
-    <title lang="zh">家园1</title>
-    <desc>家园</desc>
-  </programme>
-  <programme channel="tvmao.NXTV2" start="20261216001000 +0000" stop="20261216002200 +0000">
-    <title lang="zh">国宝时刻1</title>
-    <desc>国宝时刻</desc>
   </programme>
   <programme channel="tvmao.NXTV2" start="20261216002200 +0000" stop="20261216011100 +0000">
     <title lang="zh">人世间31</title>
@@ -14624,9 +14474,6 @@
     <title lang="zh">幸福像花儿一样18</title>
     <desc>幸福像花儿一样</desc>
   </programme>
-  <programme channel="tvmao.SXTV1" start="20261215232500 +0000" stop="20261216002400 +0000">
-    <title lang="zh">等着我</title>
-  </programme>
   <programme channel="tvmao.SXTV1" start="20261216002400 +0000" stop="20261216004700 +0000">
     <title lang="zh">动画片剧场</title>
   </programme>
@@ -14804,9 +14651,6 @@
   <programme channel="tvmao.SXTV1" start="20261217135000 +0000" stop="20261217145000 +0000">
     <title lang="zh">热血剧场:神探狄仁杰320</title>
     <desc>神探狄仁杰3</desc>
-  </programme>
-  <programme channel="tvmao.SDTV1" start="20261215233700 +0000" stop="20261216001000 +0000">
-    <title lang="zh">乐享食光</title>
   </programme>
   <programme channel="tvmao.SDTV1" start="20261216001000 +0000" stop="20261216005800 +0000">
     <title lang="zh">爱家剧场:闯关东</title>
@@ -15495,17 +15339,6 @@
   </programme>
   <programme channel="tvmao.SHXITV1" start="20261217132500 +0000" stop="20261217140500 +0000">
     <title lang="zh">丝路微短剧</title>
-  </programme>
-  <programme channel="tvmao.SCTV1" start="20261215233200 +0000" stop="20261216000200 +0000">
-    <title lang="zh">剧精彩</title>
-  </programme>
-  <programme channel="tvmao.SCTV1" start="20261216000200 +0000" stop="20261216001200 +0000">
-    <title lang="zh">天才小鲁班4</title>
-    <desc>天才小鲁班</desc>
-  </programme>
-  <programme channel="tvmao.SCTV1" start="20261216001200 +0000" stop="20261216002300 +0000">
-    <title lang="zh">天才小鲁班5</title>
-    <desc>天才小鲁班</desc>
   </programme>
   <programme channel="tvmao.SCTV1" start="20261216002300 +0000" stop="20261216003400 +0000">
     <title lang="zh">天才小鲁班6</title>
@@ -16765,9 +16598,6 @@
   <programme channel="tvmao.QHTV1" start="20261217152000 +0000" stop="20261217154000 +0000">
     <title lang="zh">纷享好生活</title>
   </programme>
-  <programme channel="tvmao.XIZANGTV2" start="20261215235100 +0000" stop="20261216001000 +0000">
-    <title lang="zh">创收栏目</title>
-  </programme>
   <programme channel="tvmao.XIZANGTV2" start="20261216001000 +0000" stop="20261216003000 +0000">
     <title lang="zh">二万五千里之绝境2</title>
     <desc>二万五千里之绝境</desc>
@@ -17624,14 +17454,6 @@
   </programme>
   <programme channel="tvmao.GDTV-GDTV6" start="20261217150000 +0000" stop="20261217155700 +0000">
     <title lang="zh">今日关注</title>
-  </programme>
-  <programme channel="tvmao.GDTV-GDTV7" start="20261216000100 +0000" stop="20261216001000 +0000">
-    <title lang="zh">好物请就位:水牛乳馒头小米糕1</title>
-    <desc>好物请就位</desc>
-  </programme>
-  <programme channel="tvmao.GDTV-GDTV7" start="20261216001000 +0000" stop="20261216002100 +0000">
-    <title lang="zh">超级飞侠之奇芯宝藏11</title>
-    <desc>超级飞侠之奇芯宝藏</desc>
   </programme>
   <programme channel="tvmao.GDTV-GDTV7" start="20261216002100 +0000" stop="20261216003200 +0000">
     <title lang="zh">超级飞侠之奇芯宝藏12</title>
@@ -19259,14 +19081,6 @@
     <title lang="zh">Premium Collection</title>
     <desc>พบกับรายการสารคดีเข้มข้นสุดพิเศษโดยช่องอารีรังทีวี ที่เต็มไปด้วยสาระความรู้แบบอัดแน่น</desc>
   </programme>
-  <programme channel="trueid.dw" start="20261216000000 +0000" stop="20261216000200 +0000">
-    <title lang="zh">DW News EP.2</title>
-    <desc>รายการทีวีข่าวภาษาอังกฤษทั่วโลกที่ออกอากาศโดย ด็อยท์เชอเว็ลเลอ ผู้ประกาศข่าวสาธารณะของเยอรมัน</desc>
-  </programme>
-  <programme channel="trueid.dw" start="20261216000200 +0000" stop="20261216001500 +0000">
-    <title lang="zh">DW News Focus EP.1</title>
-    <desc>รายการข่าวเชิงลึกที่วิเคราะห์ประเด็นระดับโลก นำเสนอบริบท ข้อมูลจากผู้เชี่ยวชาญ และรายงานภาคสนามที่เจาะลึกมากกว่าพาดหัวข่าว</desc>
-  </programme>
   <programme channel="trueid.dw" start="20261216001500 +0000" stop="20261216004500 +0000">
     <title lang="zh">Close Up EP.2</title>
     <desc>รายการนำเสนอการรายงานเชิงลึกเกี่ยวกับประเด็นทางการเมืองและเหตุการณ์ที่กำลังเป็นประเด็นสำคัญ</desc>
@@ -19760,10 +19574,6 @@
   <programme channel="trueid.tidyateemtv" start="20261216123000 +0000" stop="20261216140000 +0000">
     <title lang="zh">อิสลามมีทางออก อ.อามีน เหมเสริม</title>
   </programme>
-  <programme channel="skylife.ebs" start="20261215235000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">나의 비밀친구 해치</title>
-    <desc>마법 능력을 가진 수호자 해치 의 일상판타지코미디 애니메이션</desc>
-  </programme>
   <programme channel="skylife.ebs" start="20261216002000 +0000" stop="20261216003000 +0000">
     <title lang="zh">처음 배우는 AI</title>
   </programme>
@@ -19970,9 +19780,6 @@
   </programme>
   <programme channel="skylife.sbs" start="20261216143000 +0000" stop="20261216150000 +0000">
     <title lang="zh">나이트라인</title>
-  </programme>
-  <programme channel="skylife.kbs2" start="20261215234000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">일일드라마 엄마가 미쳤어요</title>
   </programme>
   <programme channel="skylife.kbs2" start="20261216002000 +0000" stop="20261216010000 +0000">
     <title lang="zh">일일드라마 욕망의 덫</title>
@@ -20210,9 +20017,6 @@
     <title lang="zh">개와 늑대의 시간 2</title>
     <desc>반려견의 문제 행동 이면에 있는 보호자의 원인까지 함께 들여다보는 리얼리티 예능 프로그램</desc>
   </programme>
-  <programme channel="skylife.mbn" start="20261215230000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">아침 amp 매일경제</title>
-  </programme>
   <programme channel="skylife.mbn" start="20261216002000 +0000" stop="20261216003000 +0000">
     <title lang="zh">전국네트워크뉴스</title>
   </programme>
@@ -20297,9 +20101,6 @@
   <programme channel="skylife.tv조선" start="20261216130000 +0000" stop="20261216142000 +0000">
     <title lang="zh">스피드퀸 1부</title>
   </programme>
-  <programme channel="skylife.tvn" start="20261215225500 +0000" stop="20261216000500 +0000">
-    <title lang="zh">원더픽</title>
-  </programme>
   <programme channel="skylife.tvn" start="20261216000500 +0000" stop="20261216014500 +0000">
     <title lang="zh">유 퀴즈 온 더 블럭</title>
     <desc>You Quiz On The Block.  Step by step    보통날을 살아가는 당신 앞에 나타난 유재석x조세호.  두 사람이 건넨 한마디.  quotYou Quiz...?quot    평범한 사람들의 인생 무대인 길거리를 세트로 빌리고 세상 누구에게나 공평한 태양을 조명 삼아 여러분을 주인공으로 모시는 유쾌한 서프라이즈!</desc>
@@ -20331,9 +20132,6 @@
   <programme channel="skylife.tvn" start="20261216114000 +0000" stop="20261216135000 +0000">
     <title lang="zh">유 퀴즈 온 더 블럭</title>
     <desc>You Quiz On The Block.  Step by step    보통날을 살아가는 당신 앞에 나타난 유재석x조세호.  두 사람이 건넨 한마디.  quotYou Quiz...?quot    평범한 사람들의 인생 무대인 길거리를 세트로 빌리고 세상 누구에게나 공평한 태양을 조명 삼아 여러분을 주인공으로 모시는 유쾌한 서프라이즈!</desc>
-  </programme>
-  <programme channel="skylife.mnet" start="20261215225000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">2026 MAMA AWARDS CHAPTER 2 베스트 퍼포먼스</title>
   </programme>
   <programme channel="skylife.mnet" start="20261216002000 +0000" stop="20261216010000 +0000">
     <title lang="zh">라꼰즈</title>
@@ -20993,10 +20791,6 @@
     <title lang="zh">범죄도시2</title>
     <desc>나쁜 놈들 잡는 데 국경 없다! 통쾌하고 화끈한 범죄 소탕 작전이 다시 펼쳐진다!</desc>
   </programme>
-  <programme channel="skylife.ocn.movies" start="20261215233000 +0000" stop="20261216001000 +0000">
-    <title lang="zh">신비아파트:고스트볼의 비밀</title>
-    <desc>귀신이 나오는 장소로 유명한 신비아파트, 그것도 444호에 이사 오게 된 하리네 가족. 첫날부터 그들은 자꾸만 이상한 일들에 휩싸이게 된다. 아무도 안 산다는 위층에선 밤새 쿵쿵거리는 소리가 울리고, 아파트 맨홀에서 기어 나온 괴상한 꼬마 아이는 자꾸만 내기를 하자며 하리에게 덤벼든다. 그러다 얼떨결에 꼬마 아이가 입에 달고 다니는 엿을 빼앗아 먹게 된 하리와 동생 두리. 그 이후부터 그들의 눈엔 하나둘 무서운 귀신의 모습이 보이기 시작하고, 정체를 알 수 없는 맨홀 꼬마는 귀신을 없애주면 원하는 소원은 뭐든지 이루어주겠다며 큰소리치는데...</desc>
-  </programme>
   <programme channel="skylife.ocn.movies" start="20261216001000 +0000" stop="20261216004000 +0000">
     <title lang="zh">신비아파트:고스트볼의 비밀</title>
     <desc>귀신이 나오는 장소로 유명한 신비아파트, 그것도 444호에 이사 오게 된 하리네 가족. 첫날부터 그들은 자꾸만 이상한 일들에 휩싸이게 된다. 아무도 안 산다는 위층에선 밤새 쿵쿵거리는 소리가 울리고, 아파트 맨홀에서 기어 나온 괴상한 꼬마 아이는 자꾸만 내기를 하자며 하리에게 덤벼든다. 그러다 얼떨결에 꼬마 아이가 입에 달고 다니는 엿을 빼앗아 먹게 된 하리와 동생 두리. 그 이후부터 그들의 눈엔 하나둘 무서운 귀신의 모습이 보이기 시작하고, 정체를 알 수 없는 맨홀 꼬마는 귀신을 없애주면 원하는 소원은 뭐든지 이루어주겠다며 큰소리치는데...</desc>
@@ -21063,10 +20857,6 @@
   <programme channel="skylife.ocn.movies2" start="20261216111000 +0000" stop="20261216130000 +0000">
     <title lang="zh">메가로돈</title>
     <desc>모든 것을 먹어 치운다!</desc>
-  </programme>
-  <programme channel="skylife.ytn2" start="20261215230900 +0000" stop="20261216002000 +0000">
-    <title lang="zh">나는 자연인이다</title>
-    <desc>자신들만의 방식으로 자연속에서 살아가는 자연인을 찾아가서 그들의 삶을 직접 체험해보는 리얼휴먼스토리.</desc>
   </programme>
   <programme channel="skylife.ytn2" start="20261216002000 +0000" stop="20261216013100 +0000">
     <title lang="zh">나는 자연인이다</title>
@@ -21172,9 +20962,6 @@
   </programme>
   <programme channel="skylife.히스토리" start="20261216131900 +0000" stop="20261216141600 +0000">
     <title lang="zh">버뮤다 삼각지대: 저주받은 바닷속으로</title>
-  </programme>
-  <programme channel="skylife.ytn사이언스" start="20261215230000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">지구달력 자연의 사계</title>
   </programme>
   <programme channel="skylife.ytn사이언스" start="20261216002000 +0000" stop="20261216010000 +0000">
     <title lang="zh">다큐S 프라임</title>
@@ -21343,9 +21130,6 @@
   </programme>
   <programme channel="skylife.애니플러스" start="20261216142800 +0000" stop="20261216145900 +0000">
     <title lang="zh">동시방영작추방당한 치트 부여 마술사는 자유로운 세컨드 라이프를 구가한다</title>
-  </programme>
-  <programme channel="skylife.애니맥스" start="20261216000000 +0000" stop="20261216002200 +0000">
-    <title lang="zh">아따맘마 part3</title>
   </programme>
   <programme channel="skylife.애니맥스" start="20261216002200 +0000" stop="20261216005800 +0000">
     <title lang="zh">아따맘마 part3</title>
@@ -21557,12 +21341,6 @@
   <programme channel="skylife.애니박스" start="20261216140000 +0000" stop="20261216143100 +0000">
     <title lang="zh">자막 세계 최강의 마녀, 시작했습니다</title>
   </programme>
-  <programme channel="skylife.투니버스" start="20261216000000 +0000" stop="20261216001100 +0000">
-    <title lang="zh">안녕 자두야 5</title>
-  </programme>
-  <programme channel="skylife.투니버스" start="20261216001100 +0000" stop="20261216002400 +0000">
-    <title lang="zh">안녕 자두야 5</title>
-  </programme>
   <programme channel="skylife.투니버스" start="20261216002400 +0000" stop="20261216003500 +0000">
     <title lang="zh">안녕 자두야 5</title>
   </programme>
@@ -21676,9 +21454,6 @@
   <programme channel="skylife.투니버스" start="20261216142300 +0000" stop="20261216145900 +0000">
     <title lang="zh">이거 그리고 죽어 자막</title>
   </programme>
-  <programme channel="skylife.cj.온스타일" start="20261215221500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">지스튜디오 의류잡화</title>
-  </programme>
   <programme channel="skylife.cj.온스타일" start="20261216002000 +0000" stop="20261216012500 +0000">
     <title lang="zh">명품</title>
   </programme>
@@ -21717,9 +21492,6 @@
   </programme>
   <programme channel="skylife.cj.온스타일" start="20261216135500 +0000" stop="20261216145500 +0000">
     <title lang="zh">GNC 유산균</title>
-  </programme>
-  <programme channel="skylife.공영쇼핑" start="20261215231500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">견내량돌미역일반</title>
   </programme>
   <programme channel="skylife.공영쇼핑" start="20261216002000 +0000" stop="20261216012000 +0000">
     <title lang="zh">서일농원청국장</title>
@@ -26134,9 +25906,6 @@
   <programme channel="pw.ID.kompas.tv" start="20261217143000 +0000" stop="20261217153000 +0000">
     <title lang="zh">Kompas Malam</title>
   </programme>
-  <programme channel="pw.ID.metro.tv" start="20261216000000 +0000" stop="20261216000500 +0000">
-    <title lang="zh">Metro TV</title>
-  </programme>
   <programme channel="pw.ID.metro.tv" start="20261216000500 +0000" stop="20261216003000 +0000">
     <title lang="zh">Metro TV</title>
   </programme>
@@ -27502,10 +27271,6 @@
   <programme channel="pw.ID.zee.bioskop" start="20261217110000 +0000" stop="20261217140000 +0000">
     <title lang="zh">Bareilly Ki Barfi</title>
   </programme>
-  <programme channel="pw.MY.tvb.xing.he.astro" start="20261215231000 +0000" stop="20261216001000 +0000">
-    <title lang="zh">The Last Breakthrough Ep22</title>
-    <desc>Nick Cheung, Sonija Kwok, Raymond Lam star in this drama that revolves around the efforts of a group of volunteer doctors who work for The Life Force.</desc>
-  </programme>
   <programme channel="pw.MY.tvb.xing.he.astro" start="20261216001000 +0000" stop="20261216011000 +0000">
     <title lang="zh">Broken Trust Ep02</title>
     <desc>Kent Cheng returns with Edwin Siu for a heartwarming comedy. Kent Cheng plays a wealthy, Chin Tai Hoi yet emotionally distant patriarch who seeks redemption by reconnecting with his estranged family.</desc>
@@ -27802,9 +27567,6 @@
   </programme>
   <programme channel="pw.TW.ginx.esports.tv.4gtv" start="20261217140000 +0000" stop="20261217150000 +0000">
     <title lang="zh">火箭聯盟：火力全開</title>
-  </programme>
-  <programme channel="pw.TW.liveabc互動英語頻道.4gtv" start="20261215235900 +0000" stop="20261216002100 +0000">
-    <title lang="zh">ABC互動英語-20261216普</title>
   </programme>
   <programme channel="pw.TW.liveabc互動英語頻道.4gtv" start="20261216002100 +0000" stop="20261216004600 +0000">
     <title lang="zh">Live互動英語-20261216普</title>
@@ -28580,9 +28342,6 @@
   <programme channel="pw.TW.愛爾達生活旅遊台.4gtv" start="20261217151000 +0000" stop="20261217153500 +0000">
     <title lang="zh">環遊世界800天 第一季 02 年輕的愛</title>
   </programme>
-  <programme channel="pw.TW.精選動漫台.4gtv" start="20261215235400 +0000" stop="20261216001800 +0000">
-    <title lang="zh">魔進戰隊煌輝者 45</title>
-  </programme>
   <programme channel="pw.TW.精選動漫台.4gtv" start="20261216001800 +0000" stop="20261216004100 +0000">
     <title lang="zh">魔進戰隊煌輝者 46</title>
   </programme>
@@ -28786,18 +28545,6 @@
   </programme>
   <programme channel="pw.TW.精選動漫台.4gtv" start="20261217151200 +0000" stop="20261217153600 +0000">
     <title lang="zh">騎士龍戰隊龍裝者 31</title>
-  </programme>
-  <programme channel="pw.TW.經典卡通台.4gtv" start="20261215235800 +0000" stop="20261216000400 +0000">
-    <title lang="zh">頑皮豹 第一季 第13集</title>
-  </programme>
-  <programme channel="pw.TW.經典卡通台.4gtv" start="20261216000400 +0000" stop="20261216001000 +0000">
-    <title lang="zh">頑皮豹 第二季 第4集</title>
-  </programme>
-  <programme channel="pw.TW.經典卡通台.4gtv" start="20261216001000 +0000" stop="20261216001700 +0000">
-    <title lang="zh">頑皮豹 第三季 第13集</title>
-  </programme>
-  <programme channel="pw.TW.經典卡通台.4gtv" start="20261216001700 +0000" stop="20261216002300 +0000">
-    <title lang="zh">頑皮豹 第一季 第2集</title>
   </programme>
   <programme channel="pw.TW.經典卡通台.4gtv" start="20261216002300 +0000" stop="20261216014500 +0000">
     <title lang="zh">悠情伴我心</title>
@@ -29742,10 +29489,6 @@
     <title lang="zh">福建海峽衛視國際頻道全日24小時為你送上精彩節目</title>
     <desc>福建海峽衛視國際頻道全日24小時為你送上精彩節目</desc>
   </programme>
-  <programme channel="pw.HK.美亞電影台.tvb" start="20261215222500 +0000" stop="20261216000500 +0000">
-    <title lang="zh">暴雨驕陽粵普</title>
-    <desc>主角張志榮,為了槍殺金少以替自己的同門兄弟報仇,而目睹一起娃娃車翻覆的事故,阿榮在危綽之時成功槍殺了金少,但也無能救到車中的女教師,阿榮深受女教師奮不顧身拯救幼童的情操所感動,因而下定決心洗心革面,金盆洗手.出獄後的阿榮嘗試應徵工作,但卻四處碰壁,直到他到一家私立中學去應徵教學組長才被校長錄用,原本的老師在受不了放牛班學生長期的惡作劇而辭職,阿榮理所當然的當上了正職老師,起初他經常遭到小傑一...</desc>
-  </programme>
   <programme channel="pw.HK.美亞電影台.tvb" start="20261216000500 +0000" stop="20261216014500 +0000">
     <title lang="zh">美人草普</title>
     <desc>1974年夏天,昆明知青葉星雨在回兵團連隊的路上邂逅了一生難忘的男人,北京知青劉思蒙.星雨青梅竹馬的男朋友袁定國是她所在連隊的排長.在紅春坪的集市上定國和思蒙發生了激烈的武裝衝突.多情的星雨成了兩個團知青武鬥的導火索...</desc>
@@ -29833,10 +29576,6 @@
   <programme channel="pw.HK.美亞電影台.tvb" start="20261217130000 +0000" stop="20261217144500 +0000">
     <title lang="zh">A計劃粵</title>
     <desc>香港開埠初期時為清末民初,海盜橫行,在香港的海面,盜魁羅三炮與奸商周永齡互相勾結,深悉貨運情報,因而無往不利,官府亦為之束手.水警沙展馬如龍對官府政策非常不滿,憤而辭職,與舊友卓一飛合謀對付海盜,卓一飛雖然武功高強,可惜他唯利是圖,他與馬如龍合作騙取軍火,旨在從中圖利.羅三炮勢力龐大,馬如龍和卓一飛二人屢剿失利.馬如龍心有不甘,重新加入水師警隊,與上司洪天賜,卓一飛三人合力喬裝闖入匪巢,...</desc>
-  </programme>
-  <programme channel="skynz.premiere.movies" start="20261215221500 +0000" stop="20261216001000 +0000">
-    <title lang="zh">Witchboard</title>
-    <desc>A young couple find a cursed Ouija board that pulls them into a terrifying spiral of possession, witchcraft, and betrayal. A reboot of the 1986 cult classic.</desc>
   </programme>
   <programme channel="skynz.premiere.movies" start="20261216001000 +0000" stop="20261216014000 +0000">
     <title lang="zh">A Real Pain</title>
@@ -31801,14 +31540,6 @@
   <programme channel="starhub.cgtn" start="20261217150000 +0000" stop="20261217153000 +0000">
     <title lang="zh">The World Today</title>
     <desc>The core rolling news service of CGTN, with regular updates from Beijing, Washington, Nairobi and London, keep viewers up-to-date with all the worlds top stories as they happen. The World Today delivers breaking news, live events, in-depth reporting, expert analysis and sustained coverage.</desc>
-  </programme>
-  <programme channel="starhub.france24" start="20261216000000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="starhub.france24" start="20261216001500 +0000" stop="20261216002100 +0000">
-    <title lang="zh">Business</title>
-    <desc>A daily update on the latest business and economic news.</desc>
   </programme>
   <programme channel="starhub.france24" start="20261216002100 +0000" stop="20261216003000 +0000">
     <title lang="zh">Focus</title>
@@ -34526,10 +34257,6 @@
     <title lang="zh">Mellisai Hits S3 - EP 15</title>
     <desc>Collection of hit melody songs from 1990s - 2000s</desc>
   </programme>
-  <programme channel="mewatch.channel5" start="20261216000000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">Leo The Wildlife Ranger: S3 Spinoff - EP 1</title>
-    <desc>After a long and tiring flight, a bird accidentally flies into the windowpane of a high-rise building. The Junior Rangers have to rescue and reunite it with its flock before the birds take off on another long journey.</desc>
-  </programme>
   <programme channel="mewatch.channel5" start="20261216001500 +0000" stop="20261216003000 +0000">
     <title lang="zh">Leo The Wildlife Ranger: S3 Spinoff - EP 2</title>
     <desc>The Junior Rangers help an injured Atlas Moth find his friend before time runs out.</desc>
@@ -36106,10 +35833,6 @@
     <title lang="zh">Chill - Cold Water Classic - EP6</title>
     <desc>Jarrad Howse takes Chill to the hidden surf destination of Tofino in Canada. Cold, humid and windy, but better still, a sublime surf! We meet the Pros of the Cold Water Classic.</desc>
   </programme>
-  <programme channel="mewatch.kartoonchannel" start="20261215235000 +0000" stop="20261216000500 +0000">
-    <title lang="zh">Casper the Friendly Ghost - Casper the Friendly Ghost Ep9 - EP9</title>
-    <desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
-  </programme>
   <programme channel="mewatch.kartoonchannel" start="20261216000500 +0000" stop="20261216003500 +0000">
     <title lang="zh">Thomas Edisons Secret Lab - All the Heavy Lifting Christmas Part 3  Twas the Night Before Liftoff Christmas Part 4 - EP25</title>
     <desc>While our heroes try to figure out how to carry thousands of tons of packages aboard Bobs secret aircraft with an odd robotic assistant named Rupert hindering their efforts, Von Bolt suspects that Bob is keeping a very big secret from them.  With time running out, the Secret Lab Kids must invent a cloaking device to make Bobs new airship invisible to everyone on the ground  but find themselves locked out of Bobs impenetrable mountain secret lab and must use science to get back inside!</desc>
@@ -36606,10 +36329,6 @@
     <title lang="zh">Gold - Gold</title>
     <desc>Rod Slater is the newly appointed general manager of the Sonderditch gold mine, and as he takes up his new position, he stumbles across an ingenious plot to flood the mine and steal some of the gold.</desc>
   </programme>
-  <programme channel="mewatch.fifa" start="20261215220341 +0000" stop="20261216001354 +0000">
-    <title lang="zh">England v Denmark  Group D  FIFA Womens World Cup Australia  New Zealand 2023  Full Match Replay</title>
-    <desc>Watch the full match replay between England and Denmark at Sydney Football Stadium, Sydney.</desc>
-  </programme>
   <programme channel="mewatch.fifa" start="20261216001354 +0000" stop="20261216020749 +0000">
     <title lang="zh">Spain v Netherlands  Group B  2014 FIFA World Cup Brazil  Full Match Replay</title>
     <desc>Watch the full match replay from the match between Spain and Netherlands</desc>
@@ -36810,10 +36529,6 @@
     <title lang="zh">Heroines S3E: Heroines S3E3</title>
     <desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of womens sport.</desc>
   </programme>
-  <programme channel="mewatch.rivermonsters" start="20261215232249 +0000" stop="20261216001719 +0000">
-    <title lang="zh">River Monsters - Japanese Horrors</title>
-    <desc>Jeremy Wade is in Japan on the trail of the kappa, a fish about which legends abound.</desc>
-  </programme>
   <programme channel="mewatch.rivermonsters" start="20261216001719 +0000" stop="20261216011225 +0000">
     <title lang="zh">River Monsters - Razorhead</title>
     <desc>Jeremy Wade investigates reports of a creature terrorizing the Florida Keys.</desc>
@@ -36985,10 +36700,6 @@
   <programme channel="mewatch.rivermonsters" start="20261217144845 +0000" stop="20261217154346 +0000">
     <title lang="zh">River Monsters - Coral Reef Killer</title>
     <desc>A mysterious sea creature impales victims on the island of Sulawesi in Indonesia.</desc>
-  </programme>
-  <programme channel="mewatch.fearfactor" start="20261215222911 +0000" stop="20261216000952 +0000">
-    <title lang="zh">Fear Factor 2.0 USA - Leeches  Shaved Heads  Tear Gas</title>
-    <desc>In a special 2 hour Fear Factor five teams of 2 are bungeed off a cliff while tied under a helicopter.</desc>
   </programme>
   <programme channel="mewatch.fearfactor" start="20261216000952 +0000" stop="20261216010244 +0000">
     <title lang="zh">Fear Factor USA - EP22</title>
@@ -37613,10 +37324,6 @@
   <programme channel="mewatch.vijaytakkar" start="20261217140000 +0000" stop="20261217150000 +0000">
     <title lang="zh">Neeya Naana - EP913</title>
     <desc>A talk show where two polarised groups of society are given the platform to share their views and see a different perspective on socially-relevant topics.</desc>
-  </programme>
-  <programme channel="mewatch.dealornodeal" start="20261215225000 +0000" stop="20261216002350 +0000">
-    <title lang="zh">Deal or No Deal USA - EP35</title>
-    <desc>Contestants get a chance to win money, from one penny to 1 million.</desc>
   </programme>
   <programme channel="mewatch.dealornodeal" start="20261216002350 +0000" stop="20261216011246 +0000">
     <title lang="zh">Deal or No Deal USA - EP6</title>
@@ -38329,10 +38036,6 @@
   <programme channel="singtel.adithyatv" start="20261216143000 +0000" stop="20261216153000 +0000">
     <title lang="zh">Orupada Comedy</title>
     <desc>Comedy clippings from two specific comedy genre movies are played back-to-back for one hour.</desc>
-  </programme>
-  <programme channel="singtel.afn" start="20261215234500 +0000" stop="20261216001000 +0000">
-    <title lang="zh">Delicious Japan S1</title>
-    <desc>Li Xinying visits Uenos Ameyoko, sampling street food and century-old Western-style cuisine and warm hospitality in the bustling shopping street.</desc>
   </programme>
   <programme channel="singtel.afn" start="20261216001000 +0000" stop="20261216004000 +0000">
     <title lang="zh">Delicious Japan S1</title>
@@ -39150,10 +38853,6 @@
     <title lang="zh">Gempak Most Wanted 2026</title>
     <desc>Sebuah rancangan carta interaktif mingguan memfokuskan segala yang trending, viral  sensasi di semua platform digital.</desc>
   </programme>
-  <programme channel="singtel.axn" start="20261215233500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">NCIS: ORIGINS SEASON 2</title>
-    <desc>Wheeler takes command when a car bomb goes off outside NIS headquarters. Also, the truth about Franks distaste for lawyers is revealed.</desc>
-  </programme>
   <programme channel="singtel.axn" start="20261216002000 +0000" stop="20261216011500 +0000">
     <title lang="zh">HUDSON  REX SEASON 7</title>
     <desc>When the president of a beekeeping association is found stung to death, a foreboding note leads the team to investigate who was willing to kill to be the new queen bee.</desc>
@@ -39217,10 +38916,6 @@
   <programme channel="singtel.axn" start="20261216144000 +0000" stop="20261216153500 +0000">
     <title lang="zh">PRIVATE EYES 2</title>
     <desc>Shade and Angie are called to fall in line and salute as they investigate an Army Cadet who has been reported missing.</desc>
-  </programme>
-  <programme channel="singtel.bbcearth" start="20261215234500 +0000" stop="20261216001500 +0000">
-    <title lang="zh">Food Factory S5</title>
-    <desc>Food for Tots is tasked with preparing 10,000 fresh and healthy lunches for 400 hundred childcare centres across the Toronto area. Homestyle Deserts has to work through the night on carrot cakes.</desc>
   </programme>
   <programme channel="singtel.bbcearth" start="20261216001500 +0000" stop="20261216004500 +0000">
     <title lang="zh">Food Factory S5</title>
@@ -39297,10 +38992,6 @@
   <programme channel="singtel.bbcearth" start="20261216150000 +0000" stop="20261216155500 +0000">
     <title lang="zh">Life Below Zero S12</title>
     <desc>The everyday struggles of living in the secluded state of Alaska where one wrong decision could cost you your life.</desc>
-  </programme>
-  <programme channel="singtel.bbclifestyle" start="20261215235000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">Hemsley  Hemsley - Healthy and Delicious S1</title>
-    <desc>Jasmine and Melissa show when throwing a party nutrition doesnt have to take a back seat.</desc>
   </programme>
   <programme channel="singtel.bbclifestyle" start="20261216002000 +0000" stop="20261216005000 +0000">
     <title lang="zh">Donals Real Time Recipes S2</title>
@@ -39778,10 +39469,6 @@
     <title lang="zh">Bloomberg Surveillance</title>
     <desc>Daily conversations with leaders and decision makers from Wall Street to Washington and beyond. Hosted by Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern.</desc>
   </programme>
-  <programme channel="singtel.brtvinternational" start="20261215233900 +0000" stop="20261216002100 +0000">
-    <title lang="zh">记忆记忆</title>
-    <desc>记忆</desc>
-  </programme>
   <programme channel="singtel.brtvinternational" start="20261216002100 +0000" stop="20261216011100 +0000">
     <title lang="zh">新闻50新闻50</title>
     <desc>新闻50</desc>
@@ -39898,10 +39585,6 @@
     <title lang="zh">数说北京数说北京</title>
     <desc>数说北京</desc>
   </programme>
-  <programme channel="singtel.cartoonnetwork" start="20261215234500 +0000" stop="20261216001500 +0000">
-    <title lang="zh">Mr Bean: The Animated Series</title>
-    <desc>Mr Bean discovers the great outdoors is not always so great.</desc>
-  </programme>
   <programme channel="singtel.cartoonnetwork" start="20261216001500 +0000" stop="20261216004500 +0000">
     <title lang="zh">Unikitty</title>
     <desc>A news program put on badly by Unikitty and the gang!</desc>
@@ -39985,14 +39668,6 @@
   <programme channel="singtel.cartoonnetwork" start="20261216144500 +0000" stop="20261216151500 +0000">
     <title lang="zh">Adventure Time</title>
     <desc>Cherry Cream Sodas life is thrown into disarray.</desc>
-  </programme>
-  <programme channel="singtel.cbeebies" start="20261216000000 +0000" stop="20261216000700 +0000">
-    <title lang="zh">Bluey S3</title>
-    <desc>Bluey and Bingo build a very special cubby for their stuffed toy Kimjim.</desc>
-  </programme>
-  <programme channel="singtel.cbeebies" start="20261216000700 +0000" stop="20261216001500 +0000">
-    <title lang="zh">Bluey S3</title>
-    <desc>Dad thinks he needs to do some exercise, but Bingo pretends to be Boss Blueys new employee in the middle of Dads backyard workout.</desc>
   </programme>
   <programme channel="singtel.cbeebies" start="20261216001500 +0000" stop="20261216003000 +0000">
     <title lang="zh">Andys Safari Adventures S1</title>
@@ -40418,10 +40093,6 @@
     <title lang="zh">Supertato S1</title>
     <desc>Evil Pea is tricked by lots of Supertatoes who appear all over the supermarket.</desc>
   </programme>
-  <programme channel="singtel.ccm" start="20261215222500 +0000" stop="20261216001000 +0000">
-    <title lang="zh">江山美人The Kingdom and the Beauty</title>
-    <desc>正德皇帝江南遇李鳳，兩人互生情愫臨別前正德聲言回京後會立即迎娶李鳳一年後，當他派人接李鳳回宮時，她已病重，無法承受長途跋涉雖然最終及時趕到，卻在心愛之人的懷裡離世</desc>
-  </programme>
   <programme channel="singtel.ccm" start="20261216001000 +0000" stop="20261216015000 +0000">
     <title lang="zh">黑鷹The Black Falcon</title>
     <desc>新加坡的黑鷹組織專與香港保險業作對私家偵探張世傑從黑鷹領袖陳祖培女兒麗思入手他倆認識後，不斷受到狙擊追殺，原來陳祖培於一年前已遭人殺害，胡媚用陳名義發號施令，為非作歹張世傑與黑鷹集團展開連場激戰！</desc>
@@ -40453,10 +40124,6 @@
   <programme channel="singtel.ccm" start="20261216130000 +0000" stop="20261216143000 +0000">
     <title lang="zh">軍閥趣史The Scandalous Warlord</title>
     <desc>此片可謂李翰祥導演，經典作大軍閥之延續，焦點在幾位當時得令的豔星，餘莎莉邵音音及楚湘雲片中豔趣特別多</desc>
-  </programme>
-  <programme channel="singtel.cctventertainment" start="20261215232300 +0000" stop="20261216001000 +0000">
-    <title lang="zh">综艺喜乐汇-2026-1015 运河边的人们 1130综艺喜乐汇-2026-1015 运河边的人们 1130</title>
-    <desc>综艺喜乐汇-2026-1015 运河边的人们 1130</desc>
   </programme>
   <programme channel="singtel.cctventertainment" start="20261216001000 +0000" stop="20261216005000 +0000">
     <title lang="zh">百家讲坛-2026-130百家讲坛-2026-130</title>
@@ -40637,10 +40304,6 @@
   <programme channel="singtel.cctv4" start="20261216150400 +0000" stop="20261216155000 +0000">
     <title lang="zh">电视剧Classical Theater</title>
     <desc>Classical Theater</desc>
-  </programme>
-  <programme channel="singtel.celestialmovies" start="20261215224500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">开棺Openthe Coffin</title>
-    <desc>消失三年的鬼手及其盗墓团伙重现江城，再次下墓摸金怎料四名盗墓贼在开棺时遇惊魂邪煞，逃离后又接连惨死家中最终古墓尸毒和针孔成为留给警察沈春合仅有的线索，看似普通的盗墓案，瞬间扑朔迷离疑点重重</desc>
   </programme>
   <programme channel="singtel.celestialmovies" start="20261216002000 +0000" stop="20261216015500 +0000">
     <title lang="zh">法中情Law Or Justice</title>
@@ -40922,10 +40585,6 @@
     <title lang="zh">晚间新闻晚间新闻</title>
     <desc>晚间新闻每日为您提供最全面的本地与全球新闻报道</desc>
   </programme>
-  <programme channel="singtel.chinamoviechannel" start="20261215225600 +0000" stop="20261216002700 +0000">
-    <title lang="zh">五尺神探五尺神探</title>
-    <desc>五尺神探</desc>
-  </programme>
   <programme channel="singtel.chinamoviechannel" start="20261216002700 +0000" stop="20261216020000 +0000">
     <title lang="zh">我们是冠军我们是冠军</title>
     <desc>我们是冠军</desc>
@@ -41029,10 +40688,6 @@
   <programme channel="singtel.cinemax" start="20261216140000 +0000" stop="20261216155500 +0000">
     <title lang="zh">THE MANY SAINTS OF NEWARK</title>
     <desc>The making of Tony Soprano. Witness the humanity behind his struggles and the influence his family - notably his uncle, Dickie Moltisanti - had over him to become the most iconic mob boss of all time.</desc>
-  </programme>
-  <programme channel="singtel.citradrama" start="20261215233000 +0000" stop="20261216002500 +0000">
-    <title lang="zh">Cinta Dua Pilihan</title>
-    <desc>Fathir and Sukma are a simple yet happily married couple. Their happiness is tested when their child, Zahra, is diagnosed with a serious illness amidst their financial struggles. At the same time, Fathir unexpectedly runs into his ex-girlfriend, Clara, whose presence changes everything.</desc>
   </programme>
   <programme channel="singtel.citradrama" start="20261216002500 +0000" stop="20261216012000 +0000">
     <title lang="zh">Naik Ranjang</title>
@@ -41573,10 +41228,6 @@
   <programme channel="singtel.ctiasia" start="20261216140000 +0000" stop="20261216150000 +0000">
     <title lang="zh">小明星大跟班首小明星大跟班首</title>
     <desc>小明星大跟班首</desc>
-  </programme>
-  <programme channel="singtel.deutschewelleenglish" start="20261216000000 +0000" stop="20261216000200 +0000">
-    <title lang="zh">DW News</title>
-    <desc>DW News</desc>
   </programme>
   <programme channel="singtel.deutschewelleenglish" start="20261216000200 +0000" stop="20261216003000 +0000">
     <title lang="zh">The Day</title>
@@ -42310,10 +41961,6 @@
     <title lang="zh">Americas Newsroom</title>
     <desc>Americas Newsroom</desc>
   </programme>
-  <programme channel="singtel.gmalifetv" start="20261215234500 +0000" stop="20261216001500 +0000">
-    <title lang="zh">Idol sa Kusina</title>
-    <desc>An entertaining and informative cooking program that showcases scrumptious cuisines. Together with the celebrities, the show unfolds topnotch kitchen skills and culinary secrets that will make cooking dishes effortless.</desc>
-  </programme>
   <programme channel="singtel.gmalifetv" start="20261216001500 +0000" stop="20261216011500 +0000">
     <title lang="zh">Bubble Gang Fun Size</title>
     <desc>Features a collection of classic comedy sketches, parodies, and unforgettable moments from the iconic Filipino gag show.</desc>
@@ -42522,10 +42169,6 @@
     <title lang="zh">Family Feud</title>
     <desc>It features two families who compete to name the most popular answers to survey questions in order to win cash and prizes</desc>
   </programme>
-  <programme channel="singtel.hbofamily" start="20261215234200 +0000" stop="20261216000400 +0000">
-    <title lang="zh">THE LIFE  TIMES OF JUNIPER LEE S3</title>
-    <desc>An evil Te Xuan Ze escapes imprisonment, and Ah Mah and June must stop him before he takes over the entire realm of magic.</desc>
-  </programme>
   <programme channel="singtel.hbofamily" start="20261216000400 +0000" stop="20261216003500 +0000">
     <title lang="zh">THE LIFE  TIMES OF JUNIPER LEE S3</title>
     <desc>Boomfist returns to thwart a league of escaped comic book bad guys.</desc>
@@ -42662,10 +42305,6 @@
     <title lang="zh">THE PAPER S1</title>
     <desc>Ned tags along on Mares consumer sting story after Esmeralda gets in his head.</desc>
   </programme>
-  <programme channel="singtel.hbo" start="20261215221000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">ALLIED</title>
-    <desc>When an Intelligence Officer learns that his wife may be working with the enemy in secret, he has only 3 days to prove her innocence and save his family.</desc>
-  </programme>
   <programme channel="singtel.hbo" start="20261216001500 +0000" stop="20261216014500 +0000">
     <title lang="zh">THE SECRET LIFE OF PETS</title>
     <desc>When a pampered terrier and his owners newly adopted pet get lost in New York City, they must put aside their differences to survive the journey back home.</desc>
@@ -42742,10 +42381,6 @@
     <title lang="zh">MONSTER TRUCKS</title>
     <desc>When a high school senior discovers a gas-guzzling creature, he embarks on a journey to reunite his new-found friend with his family.</desc>
   </programme>
-  <programme channel="singtel.hbosignature" start="20261215224500 +0000" stop="20261216001500 +0000">
-    <title lang="zh">THE LEISURE CLASS</title>
-    <desc>The winning entry from HBOs Project Greenlight about a man trying to marry into a wealthy family and his wild, unpredictable brother who could ruin everything.</desc>
-  </programme>
   <programme channel="singtel.hbosignature" start="20261216001500 +0000" stop="20261216011500 +0000">
     <title lang="zh">HARD TIMES: LOST ON LONG ISLAND</title>
     <desc>Featuring Long Islanders who lost their jobs in the Great Recession, this documentary looks at the realities of long-term, white-collar unemployment in America.</desc>
@@ -42789,10 +42424,6 @@
   <programme channel="singtel.hbosignature" start="20261216140000 +0000" stop="20261216150000 +0000">
     <title lang="zh">C.B. STRIKE S4</title>
     <desc>After making a major breakthrough in the case, Robins cover is blown and Anomie strikes again.</desc>
-  </programme>
-  <programme channel="singtel.hgtv" start="20261215235000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">House Hunters International S206</title>
-    <desc>A Seattle woman chases more diversity in life and love with a fresh start in vibrant Mrida, Mexico.</desc>
   </programme>
   <programme channel="singtel.hgtv" start="20261216001500 +0000" stop="20261216004000 +0000">
     <title lang="zh">House Hunters S269</title>
@@ -43498,18 +43129,6 @@
     <title lang="zh">爱情没有神话Lady Liberty</title>
     <desc>该剧改编自亦舒同名小说，讲述了以林展翘何韩为代表的独身男女们，在事业与情感的交织浪潮中，彼此形成深厚羁绊，他们不断探寻自我，最终与爱人朋友一道绽放绚烂人生的故事Lady Liberty is adapted from Yi Shus famous novel of the same name. The drama follows Lin Zhanqiao, a financially independent woman, who is not against marriage but is unwilling to settle for less. She meets He Dezhang, and their relationship evolves as they navigate growth and choices in love and career. The drama also explores the lives of Lin Zhanqiaos female friends, their life choices, and their journey...</desc>
   </programme>
-  <programme channel="singtel.kbsworld" start="20261215231000 +0000" stop="20261216000500 +0000">
-    <title lang="zh">The Jingbirok: A Memoir of Imjin War</title>
-    <desc>Inspired by the historical memoir Jingbirok, the drama traces the turbulent events at the royal court from the eve of the Imjin War to the Battle of Noryang, where Admiral Yi Sun-sin made his final stand.</desc>
-  </programme>
-  <programme channel="singtel.kbsworld" start="20261216000500 +0000" stop="20261216001000 +0000">
-    <title lang="zh">National Heritage Pilgrimage De O</title>
-    <desc>National Heritage Pilgrimage De O</desc>
-  </programme>
-  <programme channel="singtel.kbsworld" start="20261216001000 +0000" stop="20261216002500 +0000">
-    <title lang="zh">The Seasons W</title>
-    <desc>A talk show brings you music and stories that will get rid of all your worries and all your concerns.</desc>
-  </programme>
   <programme channel="singtel.kbsworld" start="20261216002500 +0000" stop="20261216010000 +0000">
     <title lang="zh">Mission: Mompossible</title>
     <desc>A heartfelt family drama about two very different mothers - one who has devoted her life to her family, and the other who has always lived for herself - and their children, whose lives become intertwined in a turbulent journey of love, conflict, and growth.</desc>
@@ -43618,10 +43237,6 @@
     <title lang="zh">Movie</title>
     <desc>Movie</desc>
   </programme>
-  <programme channel="singtel.lifetime" start="20261215230500 +0000" stop="20261216002500 +0000">
-    <title lang="zh">MasterChef Australia S18</title>
-    <desc>Four of the Top 5 contestants face an epic pressure test set by judge Poh Ling Yeow, battling to stay in the competition by recreating three beautiful, delicious Malaysian snacks.</desc>
-  </programme>
   <programme channel="singtel.lifetime" start="20261216002500 +0000" stop="20261216014000 +0000">
     <title lang="zh">MasterChef Australia S18</title>
     <desc>The Duchess of Sussex, Meghan Markle, joins the MasterChef Australia kitchen with favorite seasonal produce for a heartfelt dish, as immunity hangs in the balance.</desc>
@@ -43685,10 +43300,6 @@
   <programme channel="singtel.lifetime" start="20261216140000 +0000" stop="20261216153500 +0000">
     <title lang="zh">A Pickleball Christmas</title>
     <desc>After winning the biggest match of his career, tennis phenom Luke Hollis is ready to retire, hang up his racket, and take over his familys tennis club.</desc>
-  </programme>
-  <programme channel="singtel.lovenature" start="20261215232000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">Africas Wild Horizons Season 2</title>
-    <desc>The Namib Desert is a land of extremes, from icy ocean to baking sand. It takes toughness and adaptation to live in this desert, and only a special few can. From the sidewinding adder to the fog-collecting beetle, each animal has their tricks for survival in the Namib.</desc>
   </programme>
   <programme channel="singtel.lovenature" start="20261216001500 +0000" stop="20261216011000 +0000">
     <title lang="zh">Supersenses Season 1</title>
@@ -43793,10 +43404,6 @@
   <programme channel="singtel.mtvindia" start="20261216130000 +0000" stop="20261216140000 +0000">
     <title lang="zh">Splitsvilla X5</title>
     <desc>Splitsvilla X5 brings singles together in a competitive search for love, as romance, friendships, rivalries and strategic challenges test contestants throughout their journey.</desc>
-  </programme>
-  <programme channel="singtel.nhkworldjapan" start="20261216000000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">Leo The Wildlife Ranger: S3 Spinoff</title>
-    <desc>After a long and tiring flight, a bird accidentally flies into the windowpane of a high-rise building. The Junior Rangers have to rescue and reunite it with its flock before the birds take off on another long journey.</desc>
   </programme>
   <programme channel="singtel.nhkworldjapan" start="20261216001500 +0000" stop="20261216003000 +0000">
     <title lang="zh">Leo The Wildlife Ranger: S3 Spinoff</title>
@@ -44122,10 +43729,6 @@
     <title lang="zh">World Weather</title>
     <desc>Weather information of the different areas around the world.</desc>
   </programme>
-  <programme channel="singtel.nickjr." start="20261216000000 +0000" stop="20261216002500 +0000">
-    <title lang="zh">Paw Patrol</title>
-    <desc>Skye, Liberty, Everest and Ranger Aspen head off on a road trip in the Adventure RV to attend a desert concert by their favorite Pop Star, Sierra Sparkle.  Theres a new Meditation Dome in Adventure Bay, and Priya is teaching her very first class!</desc>
-  </programme>
   <programme channel="singtel.nickjr." start="20261216002500 +0000" stop="20261216005000 +0000">
     <title lang="zh">Paw Patrol</title>
     <desc>The pups leap into action when Digi and Tals coconut catapult goes out-of-control and rockets off through the jungle targeting birds and monkeys.  When a baby goose hatches in Humdingers lair, the little bird mistakes the mayor for his new mama!</desc>
@@ -44325,10 +43928,6 @@
   <programme channel="singtel.nickjr." start="20261216153000 +0000" stop="20261216155000 +0000">
     <title lang="zh">DORA</title>
     <desc>Dora, Boots, and Diego help a pair of spectacled bear brothers build an awesome nest for their Mami!  Dora, Boots, and Diego help a lost, baby lizard get home to its parents!</desc>
-  </programme>
-  <programme channel="singtel.nickelodeonasia" start="20261215235500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">The Marsupilamis</title>
-    <desc>The Twins Halloween Movie night takes a spooky turn when the Marsups are mistaken for spirits by their friends.  Rosas fired by the Mayor when she arrives with her mother to utter chaos and mess.</desc>
   </programme>
   <programme channel="singtel.nickelodeonasia" start="20261216002000 +0000" stop="20261216004500 +0000">
     <title lang="zh">The Patrick Star Show</title>
@@ -44746,10 +44345,6 @@
     <title lang="zh">U-571</title>
     <desc>Inspired by real WWII events, this film follows an American submarine crew tasked with capturing a German U-boat carrying the Enigma code machine. A tense, underwater action thriller full of deception, danger, and survival.</desc>
   </programme>
-  <programme channel="singtel.rockentertainment" start="20261215233000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">Leverage: Redemption</title>
-    <desc>The Leverage team takes on a greedy riverboat casino owner, before he can bulldoze the homes of longtime New Orleans natives for his planned expansion.</desc>
-  </programme>
   <programme channel="singtel.rockentertainment" start="20261216002000 +0000" stop="20261216011000 +0000">
     <title lang="zh">Leverage: Redemption</title>
     <desc>One member of the team seeks redemption and justice by convincing Leverage to con a developer out of an entire luxury apartment building.</desc>
@@ -45029,10 +44624,6 @@
   <programme channel="singtel.sethindi" start="20261216150000 +0000" stop="20261216153000 +0000">
     <title lang="zh">Taarak Mehta Ka Ooltah Chashmah</title>
     <desc>The lively and diverse residents of Gokuldham Housing Society live together as one big family. They navigate everyday challenges, celebrate festivals and find joy in each others company.</desc>
-  </programme>
-  <programme channel="singtel.sonymax" start="20261216000000 +0000" stop="20261216001300 +0000">
-    <title lang="zh">EXTRAA SHOTS KABIR SINGH</title>
-    <desc>Watch behind the scenes and meet the cast and crew of the movie.</desc>
   </programme>
   <programme channel="singtel.sonymax" start="20261216001300 +0000" stop="20261216023000 +0000">
     <title lang="zh">KGF: Chapter 1</title>
@@ -45833,10 +45424,6 @@
   <programme channel="singtel.timesnow" start="20261216140000 +0000" stop="20261216150000 +0000">
     <title lang="zh">TIMES NOW BRIEFING ROOM</title>
     <desc>TIMES NOW BRIEFING ROOM</desc>
-  </programme>
-  <programme channel="singtel.tlc" start="20261215234500 +0000" stop="20261216001000 +0000">
-    <title lang="zh">Fast Food Mania S1</title>
-    <desc>Fast food can be found in some of the most surprising and unique locations on Earth.</desc>
   </programme>
   <programme channel="singtel.tlc" start="20261216001000 +0000" stop="20261216003500 +0000">
     <title lang="zh">Big Sky Kitchen With Eduardo Garcia S2</title>
@@ -62732,14 +62319,6 @@
     <title lang="zh">Kalyug</title>
     <desc>Kunal and Renukas marital bliss is shattered when a group of people film and upload a video of them being intimate on an adult website. Kunal fights to take them and their illegal racket down.</desc>
   </programme>
-  <programme channel="astro.429.tvsarawak" start="20261216000000 +0000" stop="20261216000500 +0000">
-    <title lang="zh">DL World News</title>
-    <desc>Delivers timely and in-depth coverage of key global events, focusing on international politics, economics, and societal changes, with a spotlight on the latest developments impacting the world today.</desc>
-  </programme>
-  <programme channel="astro.429.tvsarawak" start="20261216000500 +0000" stop="20261216001500 +0000">
-    <title lang="zh">TVS Music</title>
-    <desc>TVS Music is a compilation of songs that celebrates the rich and diverse musical talents of the region, featuring a mix of contemporary hits and culturally inspired tracks from local artists.</desc>
-  </programme>
   <programme channel="astro.429.tvsarawak" start="20261216001500 +0000" stop="20261216003000 +0000">
     <title lang="zh">Fail 420 Ep06</title>
     <desc>A crime documentary on scam cases reported to Sarawaks Police Commercial Unit, revealing modus operandi, victim profiles, true-event reenactments, and expert advice on detecting and avoiding scams.</desc>
@@ -63672,14 +63251,6 @@
     <title lang="zh">Anju Sundarikal ML Ep150</title>
     <desc>Five friends move into a hostel ruled by a short-tempered warden, unaware of its sinister past when they hide a charming stranger, comic chaos soon turns eerie.</desc>
   </programme>
-  <programme channel="astro.167.vinmeen" start="20261215235600 +0000" stop="20261216000700 +0000">
-    <title lang="zh">Sri Lalitha Navarathna Maalai Ep06</title>
-    <desc>The most popular devotional song Sri Lalitha Navarathna Pathigam.</desc>
-  </programme>
-  <programme channel="astro.167.vinmeen" start="20261216000700 +0000" stop="20261216001800 +0000">
-    <title lang="zh">Hanuman Chalisa Tamil Ep05</title>
-    <desc>Devotional hymn  for Lord Hanuman.</desc>
-  </programme>
   <programme channel="astro.167.vinmeen" start="20261216001800 +0000" stop="20261216003000 +0000">
     <title lang="zh">Mangalaroopini Ep07</title>
     <desc>Devotional hymns for Goddess Kamakshi.</desc>
@@ -63967,10 +63538,6 @@
   <programme channel="astro.167.vinmeen" start="20261217133000 +0000" stop="20261217140000 +0000">
     <title lang="zh">Viral Kudumbam Ep04</title>
     <desc>As buried secrets shatter a fractured family, a guilt-ridden inspectors obsessive murder investigation puts his own children in danger.</desc>
-  </programme>
-  <programme channel="astro.358.suntv" start="20261215233000 +0000" stop="20261216000500 +0000">
-    <title lang="zh">Rasipalan</title>
-    <desc>An astrologer predicts the future for people belonging to various sun signs.</desc>
   </programme>
   <programme channel="astro.358.suntv" start="20261216000500 +0000" stop="20261216003000 +0000">
     <title lang="zh">Vanakkam Thamizha</title>
@@ -64475,10 +64042,6 @@
   <programme channel="astro.67.adithya" start="20261217143000 +0000" stop="20261217153000 +0000">
     <title lang="zh">Natchathira Comedy</title>
     <desc>Stay tuned to catch back-to-back comedy clips of popular comedy artists like Vadivelu, Santhanam, Vivek, Gowndamani, Senthil, Karunas etc.</desc>
-  </programme>
-  <programme channel="astro.478.sunnews" start="20261215234000 +0000" stop="20261216001000 +0000">
-    <title lang="zh">News</title>
-    <desc>The host covers the live political and top socio-economic headlines and various updates from India and worldwide.</desc>
   </programme>
   <programme channel="astro.478.sunnews" start="20261216001000 +0000" stop="20261216004000 +0000">
     <title lang="zh">News</title>
@@ -66852,10 +66415,6 @@
     <title lang="zh">Blades of the Guardians: Wind Rises in the Desert</title>
     <desc>Fugitive bounty hunter Dao Ma escorts the most wanted fugitive across the desert to Changan, only to be drawn into a plot that threatens war between the imperial court and the martial world.</desc>
   </programme>
-  <programme channel="astro.203.tvbjade" start="20261215230900 +0000" stop="20261216001300 +0000">
-    <title lang="zh">Good Morning Hong Kong and Global View Ep16</title>
-    <desc>This news bulletin keeps you ahead with breaking HK and international news, current affairs, finance, sports, weather and traffic updates.</desc>
-  </programme>
   <programme channel="astro.203.tvbjade" start="20261216001300 +0000" stop="20261216011000 +0000">
     <title lang="zh">Old Time Buddy Ep13</title>
     <desc>This classic drama depicts how two friends live through different fortunes in showbiz, and their relationships with two superstar actresses.</desc>
@@ -67380,10 +66939,6 @@
     <title lang="zh">Mission Possessable Ep04</title>
     <desc>Triad boss Ko Tin falls into a coma after an ambush and his soul possesses traffic cop Ka Yau. Together, they uncover the truth, but can Ko Tin stop his daughter from seeking revenge?</desc>
   </programme>
-  <programme channel="astro.424.ctiasia" start="20261215230300 +0000" stop="20261216000300 +0000">
-    <title lang="zh">CTI News</title>
-    <desc>Watch CTI news bulletin for Taiwans breaking news and current affairs.</desc>
-  </programme>
   <programme channel="astro.424.ctiasia" start="20261216000300 +0000" stop="20261216010300 +0000">
     <title lang="zh">CTI News</title>
     <desc>Watch CTI news bulletin for Taiwans breaking news and current affairs.</desc>
@@ -67700,10 +67255,6 @@
     <title lang="zh">Entertainment News</title>
     <desc>Working round the clock this Cantonese entertainment news program features the hottest events, awards, shows, interviews and live.</desc>
   </programme>
-  <programme channel="astro.383.tvbxinghe" start="20261215231000 +0000" stop="20261216001000 +0000">
-    <title lang="zh">The Last Breakthrough Ep22</title>
-    <desc>Nick Cheung, Sonija Kwok, Raymond Lam star in this drama that revolves around the efforts of a group of volunteer doctors who work for The Life Force.</desc>
-  </programme>
   <programme channel="astro.383.tvbxinghe" start="20261216001000 +0000" stop="20261216011000 +0000">
     <title lang="zh">Broken Trust Ep02</title>
     <desc>Kent Cheng returns with Edwin Siu for a heartwarming comedy. Kent Cheng plays a wealthy, Chin Tai Hoi yet emotionally distant patriarch who seeks redemption by reconnecting with his estranged family.</desc>
@@ -67859,10 +67410,6 @@
   <programme channel="astro.383.tvbxinghe" start="20261217141000 +0000" stop="20261217151000 +0000">
     <title lang="zh">Presumed Accidents Ep10</title>
     <desc>A wealthy antique store owner discovers some shocking secrets about his own past, after he finds himself connected to an investigator seeking answers about hers.</desc>
-  </programme>
-  <programme channel="astro.384.tvbsasia" start="20261215230300 +0000" stop="20261216000300 +0000">
-    <title lang="zh">All About Health Ep3182</title>
-    <desc>How well do you know your body? What should you eat to be healthy and energetic? Are health tips available online reliable? Tune in to this programme as the hosts give you all the answers!</desc>
   </programme>
   <programme channel="astro.384.tvbsasia" start="20261216000300 +0000" stop="20261216010300 +0000">
     <title lang="zh">Shao Kangs War Room</title>
@@ -68099,10 +67646,6 @@
   <programme channel="astro.187.celestialclassicmovies" start="20261217140000 +0000" stop="20261217154500 +0000">
     <title lang="zh">The Spiritual Boxer</title>
     <desc>A young man and his sifu earn a living as pseudo-ghost catchers until his sifu is arrested and an honest gal becomes his new companion.</desc>
-  </programme>
-  <programme channel="astro.382.phoenixchinesechannel" start="20261215235900 +0000" stop="20261216000300 +0000">
-    <title lang="zh">Phoenix Weather Forecast</title>
-    <desc>Check the Phoenix Weather Forecasts for the major cities around the world.</desc>
   </programme>
   <programme channel="astro.382.phoenixchinesechannel" start="20261216000300 +0000" stop="20261216010000 +0000">
     <title lang="zh">Phoenix Morning Express</title>
@@ -68431,10 +67974,6 @@
   <programme channel="astro.382.phoenixchinesechannel" start="20261217150300 +0000" stop="20261217153300 +0000">
     <title lang="zh">Asian Financial Insight</title>
     <desc>This new financial program focuses on the daily dynamics of the capital market, as well as discuss hot political and economic events.</desc>
-  </programme>
-  <programme channel="astro.43.phoenixinfonews" start="20261216000000 +0000" stop="20261216000300 +0000">
-    <title lang="zh">Phoenix Weather Forecast</title>
-    <desc>Check the Phoenix Weather Forecasts for the major cities around the world.</desc>
   </programme>
   <programme channel="astro.43.phoenixinfonews" start="20261216000300 +0000" stop="20261216010000 +0000">
     <title lang="zh">Phoenix Morning Express</title>
@@ -68988,10 +68527,6 @@
     <title lang="zh">Tayangan Perdana HAK</title>
     <desc>Watch the first 17 minutes of HAK: Tuntut atau Tunduk. Hakim, an operations officer at a public market, desperately needs money as he prepares for the birth of his first child.</desc>
   </programme>
-  <programme channel="astro.385.cctv4" start="20261215233300 +0000" stop="20261216000300 +0000">
-    <title lang="zh">Focus Today</title>
-    <desc>The programme traces the latest development of the current affairs around China.</desc>
-  </programme>
   <programme channel="astro.385.cctv4" start="20261216000300 +0000" stop="20261216010300 +0000">
     <title lang="zh">Global News</title>
     <desc>This news programme returns to deliver more comprehensive local and international coverage with commentaries from experts that show you the bigger picture.</desc>
@@ -69259,14 +68794,6 @@
   <programme channel="astro.385.cctv4" start="20261217150700 +0000" stop="20261217155300 +0000">
     <title lang="zh">Miliang and Maiqing Ep21</title>
     <desc>This broad selection of drama series genres includes romance, military and family connections, captured in Chinas great classics.</desc>
-  </programme>
-  <programme channel="astro.161.kbsworld" start="20261215231500 +0000" stop="20261216001000 +0000">
-    <title lang="zh">The Jingbirok: a Memoir of Imjin War Ep34</title>
-    <desc>This drama covers the political scenes of the mid-Joseon era from pre-Japanese invasion until the Battle at Noryang where General Lee Soon Shin died.</desc>
-  </programme>
-  <programme channel="astro.161.kbsworld" start="20261216001000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">National Heritage Pilgrimage De O Ep67</title>
-    <desc>This show takes viewers on a visual tour of the Korean Peninsula to explore, preserve, and re-interpret the countrys rich tangible and intangible heritage.</desc>
   </programme>
   <programme channel="astro.161.kbsworld" start="20261216001500 +0000" stop="20261216003000 +0000">
     <title lang="zh">The Seasons W</title>
@@ -69715,10 +69242,6 @@
   <programme channel="astro.266.k-plus" start="20261217144000 +0000" stop="20261217155500 +0000">
     <title lang="zh">Who Knows Your Secret? Ep03</title>
     <desc>Soo-jung confronts a suspicious man who has been lurking around. Gi-dong finds a huge present box in the pension which is occupied by a guest.</desc>
-  </programme>
-  <programme channel="astro.391.hitsmovies" start="20261215220000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">The International</title>
-    <desc>An Interpol agent Owen attempts to expose a high-profile financial institutions role in an international arms dealing ring.</desc>
   </programme>
   <programme channel="astro.391.hitsmovies" start="20261216001500 +0000" stop="20261216023000 +0000">
     <title lang="zh">The Frighteners</title>
@@ -71228,10 +70751,6 @@
     <title lang="zh">L Buletin Bernama</title>
     <desc>Laporan terkini berita dari dalam dan luar negara.</desc>
   </programme>
-  <programme channel="astro.426.cgtn" start="20261215233300 +0000" stop="20261216000300 +0000">
-    <title lang="zh">The World Today Ep378</title>
-    <desc>Catch up live coverage, in-depth reporting, expert analysis and sustained coverage as The World Today keeps viewers up-to-date with all the worlds top stories as they happen.</desc>
-  </programme>
   <programme channel="astro.426.cgtn" start="20261216000300 +0000" stop="20261216010300 +0000">
     <title lang="zh">Global Business Ep35</title>
     <desc>Global Business brings you the latest economic data, business trends and policies, showing you whats moving markets in both developed and emerging economies.</desc>
@@ -71536,10 +71055,6 @@
     <title lang="zh">The World Today Ep406</title>
     <desc>Catch up live coverage, in-depth reporting, expert analysis and sustained coverage as The World Today keeps viewers up-to-date with all the worlds top stories as they happen.</desc>
   </programme>
-  <programme channel="astro.336.cnn" start="20261215230200 +0000" stop="20261216000200 +0000">
-    <title lang="zh">The Brief With Jim Sciutto</title>
-    <desc>The best CNN reporting from correspondents across the world, to guide global audiences through the fast-paced news cycle with insight and analysis.</desc>
-  </programme>
   <programme channel="astro.336.cnn" start="20261216000200 +0000" stop="20261216010200 +0000">
     <title lang="zh">Erin Burnett OutFront</title>
     <desc>Erin Burnett stays ahead of the headlines, delivering a show thats in-depth and informative.</desc>
@@ -71739,10 +71254,6 @@
   <programme channel="astro.336.cnn" start="20261217144700 +0000" stop="20261217150200 +0000">
     <title lang="zh">World Sport</title>
     <desc>Daily sports show features major stories and issues making news in the world of sports.</desc>
-  </programme>
-  <programme channel="astro.366.bbcnews" start="20261215230200 +0000" stop="20261216000200 +0000">
-    <title lang="zh">BBC World News America</title>
-    <desc>The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
   </programme>
   <programme channel="astro.366.bbcnews" start="20261216000200 +0000" stop="20261216003200 +0000">
     <title lang="zh">BBC News</title>
@@ -72116,10 +71627,6 @@
     <title lang="zh">BBC News Now</title>
     <desc>All the big stories, live as they happen, presented by Lucy Hockings.</desc>
   </programme>
-  <programme channel="astro.374.aljazeeraenglish" start="20261215233200 +0000" stop="20261216000200 +0000">
-    <title lang="zh">Inside Story</title>
-    <desc>Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
-  </programme>
   <programme channel="astro.374.aljazeeraenglish" start="20261216000200 +0000" stop="20261216010200 +0000">
     <title lang="zh">Newshour</title>
     <desc>Latest news and in-depth analysis from around the world.</desc>
@@ -72491,10 +71998,6 @@
   <programme channel="astro.295.cna" start="20261217140200 +0000" stop="20261217150200 +0000">
     <title lang="zh">Singapore Tonight</title>
     <desc>Live From business to politics, health to technology, the latest news from Singapore and analysis of the impact.</desc>
-  </programme>
-  <programme channel="astro.423.cnbcasia" start="20261215233200 +0000" stop="20261216000200 +0000">
-    <title lang="zh">Squawk Box Asia</title>
-    <desc>Squawk Box Asia is CNBCs flagship show that sets the news agenda and takes viewers through the pre-game and the opening of Asias business trading day, covering the top market moving stories.</desc>
   </programme>
   <programme channel="astro.423.cnbcasia" start="20261216000200 +0000" stop="20261216003200 +0000">
     <title lang="zh">Squawk Box Asia</title>
@@ -73067,10 +72570,6 @@
   <programme channel="astro.461.abcaustralia" start="20261217144200 +0000" stop="20261217150700 +0000">
     <title lang="zh">If Youre Listening</title>
     <desc>A Russian satellite spent two days stalking a satellite linked to Ukraine. Now Western intelligence warns Russia could launch a nuclear-armed satellite within weeks.</desc>
-  </programme>
-  <programme channel="astro.483.lovenature" start="20261215232000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">Africas Wild Horizons S2 Ep02</title>
-    <desc>Africas spectacular biodiversity extends across a vast, numerous network of ecosystems. Explore the continents incredible landscape and the unique wildlife that call its many different environments home.</desc>
   </programme>
   <programme channel="astro.483.lovenature" start="20261216001500 +0000" stop="20261216011000 +0000">
     <title lang="zh">Supersenses S1 Ep01</title>
@@ -73668,10 +73167,6 @@
     <title lang="zh">Awesome Backpackers S2 Ep04</title>
     <desc>This time, the two travelers head to Clark, a city emerging as a popular family travel destination.</desc>
   </programme>
-  <programme channel="astro.452.bbcearth" start="20261215235500 +0000" stop="20261216002500 +0000">
-    <title lang="zh">Food Factory S5 Ep21</title>
-    <desc>Food for Tots is tasked with preparing 10,000 fresh and healthy lunches for 400 hundred childcare centres across the Toronto area. Homestyle Deserts has to work through the night on carrot cakes.</desc>
-  </programme>
   <programme channel="astro.452.bbcearth" start="20261216002500 +0000" stop="20261216005500 +0000">
     <title lang="zh">Food Factory S5 Ep22</title>
     <desc>A squad of Ohio taco artists is determined to win an annual food truck competition.</desc>
@@ -73860,10 +73355,6 @@
     <title lang="zh">Secrets of the Superfactories S2 Ep05</title>
     <desc>We open the doors to one of the worlds most advanced electric taxis.How do American footballs withstand the equivalent force of 200 newtons?</desc>
   </programme>
-  <programme channel="astro.144.history" start="20261215231000 +0000" stop="20261216000500 +0000">
-    <title lang="zh">Ancient Aliens S16 Ep244</title>
-    <desc>The ancient Sumerians founded the worlds first civilization and credited their achievements to the Anunnaki gods. Were these powerful beings actually extraterrestrial visitors?</desc>
-  </programme>
   <programme channel="astro.144.history" start="20261216000500 +0000" stop="20261216010000 +0000">
     <title lang="zh">Swamp People S15 Ep09</title>
     <desc>Midway through gator season, hunters settle old scores as Willie chases Renegade, a nasty gator true to his name, and Ronnie pulls double duty when Timmy arrives with his arm in a sling.</desc>
@@ -74035,10 +73526,6 @@
   <programme channel="astro.144.history" start="20261217145500 +0000" stop="20261217155000 +0000">
     <title lang="zh">The Death Coast Ep08</title>
     <desc>With time running out, the team returns to Le Chameau in search of its elusive stern. A series of finds threatens the plan, forcing the team to make one final push.</desc>
-  </programme>
-  <programme channel="astro.587.cgtndocumentary" start="20261215234000 +0000" stop="20261216001000 +0000">
-    <title lang="zh">A Year in the Countryside Ep03</title>
-    <desc>A documentary series featuring historical and archaeological exploration.</desc>
   </programme>
   <programme channel="astro.587.cgtndocumentary" start="20261216001000 +0000" stop="20261216011000 +0000">
     <title lang="zh">Crunch and Munch in Macao Ep01</title>
@@ -74920,10 +74407,6 @@
     <title lang="zh">Misi Studi SPM Kimia Ep05</title>
     <desc>Every episode covers different subjects and each topic may have different needs, hence there will be different segmentspop-up info.</desc>
   </programme>
-  <programme channel="astro.386.ceria" start="20261216000000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">Super Wings S8: Electric Heroes Ep06</title>
-    <desc>The Super Wings return with new electric powers, futuristic designs, and a spaceport base. Joined by new teammates, they race around the world in seconds while facing unexpected challenges.</desc>
-  </programme>
   <programme channel="astro.386.ceria" start="20261216001500 +0000" stop="20261216003000 +0000">
     <title lang="zh">Robocar POLI S5 Ep06</title>
     <desc>New friends visit to Brooms Town! Who is the drone losing his memory in the storm and landing on the beach? Tintin, a heavy vehicle who wears glasses and has large pincer fingers.</desc>
@@ -75676,10 +75159,6 @@
     <title lang="zh">Beyblade X Ep110</title>
     <desc>A young boy who aims to be a professional Beyblade player. He aims to get to X Tower, where professional Beyblade players gather</desc>
   </programme>
-  <programme channel="astro.371.cartoonnetwork" start="20261215234800 +0000" stop="20261216001800 +0000">
-    <title lang="zh">Mr Bean: the Animated Series Ep117</title>
-    <desc>Mr Bean discovers the great outdoors is not always so great.</desc>
-  </programme>
   <programme channel="astro.371.cartoonnetwork" start="20261216001800 +0000" stop="20261216004800 +0000">
     <title lang="zh">Unikitty Ep25</title>
     <desc>A news program put on badly by Unikitty and the gang!</desc>
@@ -75899,10 +75378,6 @@
   <programme channel="astro.371.cartoonnetwork" start="20261217144800 +0000" stop="20261217151800 +0000">
     <title lang="zh">Adventure Time Ep207</title>
     <desc>Football and BMO strike a bargain.</desc>
-  </programme>
-  <programme channel="astro.465.moonbug" start="20261215235800 +0000" stop="20261216002700 +0000">
-    <title lang="zh">Minibods</title>
-    <desc>Who will be the winner? Newt is desperate to win a gold star in the gym challenges and Lulu wants to be first in line at the funfair.</desc>
   </programme>
   <programme channel="astro.465.moonbug" start="20261216002700 +0000" stop="20261216004900 +0000">
     <title lang="zh">Geckos Garage</title>
@@ -76199,10 +75674,6 @@
   <programme channel="astro.465.moonbug" start="20261217151900 +0000" stop="20261217155500 +0000">
     <title lang="zh">Minibods</title>
     <desc>Its party time with Pogo! Hes excited for Jeffs party, but they have very different ideas of what makes a party fun.</desc>
-  </programme>
-  <programme channel="astro.566.blippiandfriends" start="20261216000000 +0000" stop="20261216001900 +0000">
-    <title lang="zh">Blippi Wonders</title>
-    <desc>Blippi learns how to have a healthy day! He learns about sunscreen, pizza-making and the benefits of sleep!</desc>
   </programme>
   <programme channel="astro.566.blippiandfriends" start="20261216001900 +0000" stop="20261216004100 +0000">
     <title lang="zh">Blippi Wonders</title>
@@ -76564,10 +76035,6 @@
     <title lang="zh">Meekah</title>
     <desc>Meekah gets creative! She adds color to her black and white slime and learns to draw a cool firetruck!</desc>
   </programme>
-  <programme channel="astro.131.axn" start="20261215234000 +0000" stop="20261216002500 +0000">
-    <title lang="zh">NCIS: ORIGINS S2 Ep17</title>
-    <desc>Wheeler takes command when a car bomb goes off outside NIS headquarters. Also, the truth about Franks distaste for lawyers is revealed.</desc>
-  </programme>
   <programme channel="astro.131.axn" start="20261216002500 +0000" stop="20261216012000 +0000">
     <title lang="zh">HUDSON  REX S7 Ep06</title>
     <desc>When the president of a beekeeping association is found stung to death, a foreboding note leads the team to investigate who was willing to kill to be the new queen bee.</desc>
@@ -76735,10 +76202,6 @@
   <programme channel="astro.131.axn" start="20261217144500 +0000" stop="20261217154000 +0000">
     <title lang="zh">PRIVATE EYES S2 Ep10</title>
     <desc>After being hired by a boxer to prove a fight was fixed, Shade is sucker-punched when he meets the boxers manager.</desc>
-  </programme>
-  <programme channel="astro.524.hitsnow" start="20261215231000 +0000" stop="20261216001000 +0000">
-    <title lang="zh">Matlock S2 Ep09</title>
-    <desc>Olympia and Matty each put together their own collateral for Julian, hoping to regain his trust after he makes a shocking discovery.</desc>
   </programme>
   <programme channel="astro.524.hitsnow" start="20261216001000 +0000" stop="20261216011000 +0000">
     <title lang="zh">Sheriff Country S2 Ep07</title>
@@ -77260,10 +76723,6 @@
     <title lang="zh">Law  Order Special Victims Unit S13 Ep08</title>
     <desc>Benson and Rollins investigate whether a psychiatric patient was raped in her hospital ward, which ultimately leads to a possible predator close to her home.</desc>
   </programme>
-  <programme channel="astro.338.tlc" start="20261215234800 +0000" stop="20261216001300 +0000">
-    <title lang="zh">Fast Food Mania S1 Ep06</title>
-    <desc>Fast food can be found in some of the most surprising and unique locations on Earth.</desc>
-  </programme>
   <programme channel="astro.338.tlc" start="20261216001300 +0000" stop="20261216003800 +0000">
     <title lang="zh">Big Sky Kitchen With Eduardo Garcia S2 Ep01</title>
     <desc>Good work deserves a delicious farm meal so Chef Eduardo Garcia turns Montana whole wheat into rustic pappardelle pasta covered with a savory tomato.</desc>
@@ -77479,10 +76938,6 @@
   <programme channel="astro.338.tlc" start="20261217145300 +0000" stop="20261217154800 +0000">
     <title lang="zh">A Killer Among Friends S1 Ep05</title>
     <desc>A killer leaves a college student dead in an infamous LA tunnel linked to the Manson murders, sparking rumours of occult connections.</desc>
-  </programme>
-  <programme channel="astro.91.asianfoodnetwork" start="20261215235500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">Delicious Japan S1 Ep07</title>
-    <desc>Li Xinying visits Uenos Ameyoko, sampling street food and century-old Western-style cuisine and warm hospitality in the bustling shopping street.</desc>
   </programme>
   <programme channel="astro.91.asianfoodnetwork" start="20261216002000 +0000" stop="20261216005000 +0000">
     <title lang="zh">Delicious Japan S1 Ep08</title>
@@ -77972,10 +77427,6 @@
     <title lang="zh">Hoarders S16 Ep03</title>
     <desc>Terri, a woman of very few words, speaks with sincerity and pride. She is now retired after successful careers as an EMI for 40 years and a fire department EMT for 10 years.</desc>
   </programme>
-  <programme channel="astro.198.hgtv" start="20261215235500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">House Hunters International S206 Ep04</title>
-    <desc>A Seattle woman chases more diversity in life and love with a fresh start in vibrant Merida, Mexico.</desc>
-  </programme>
   <programme channel="astro.198.hgtv" start="20261216002000 +0000" stop="20261216004500 +0000">
     <title lang="zh">House Hunters S269 Ep03</title>
     <desc>A doctor in North Carolina is looking to be the first one in her family to buy a home, but her little sisters worried shell never find a house.</desc>
@@ -78247,10 +77698,6 @@
   <programme channel="astro.198.hgtv" start="20261217152000 +0000" stop="20261217154500 +0000">
     <title lang="zh">House Hunters S269 Ep05</title>
     <desc>A Virginia entrepreneur wants a grand home to match her success, but her mother thinks she should look for something smaller and more practical.</desc>
-  </programme>
-  <programme channel="astro.235.arena" start="20261216000000 +0000" stop="20261216001000 +0000">
-    <title lang="zh">Klinik STL 2026</title>
-    <desc>Program komuniti Klinik Sepak Takraw League 2026.</desc>
   </programme>
   <programme channel="astro.235.arena" start="20261216001000 +0000" stop="20261216015500 +0000">
     <title lang="zh">Hoki Piala TNB 2026: Tempat ke-34</title>
@@ -78735,10 +78182,6 @@
   <programme channel="astro.487.arenabola2" start="20261217120000 +0000" stop="20261217140000 +0000">
     <title lang="zh">AFC Champions League Two 202627: Al Rayyan lwn Al Faisaly</title>
     <desc>AFC Champions League Two 202627: Al Rayyan SC lwn Al Faisaly dari Stadium Ahmad bin Ali, Rawdat Al Jahhaniya, Qatar.</desc>
-  </programme>
-  <programme channel="astro.543.grandstand" start="20261215220000 +0000" stop="20261216001000 +0000">
-    <title lang="zh">MotoGP Indonesia: MotoGP Race</title>
-    <desc>MotoGP 2026: Indonesia: MotoGP Race, Round 17 Pertamina Grand Prix of Indonesia, from Pertamina Mandalika International Circuit, Indonesia.</desc>
   </programme>
   <programme channel="astro.543.grandstand" start="20261216001000 +0000" stop="20261216011000 +0000">
     <title lang="zh">MotoGP 2026: Indonesia Highlights</title>
@@ -79263,10 +78706,6 @@
   <programme channel="astro.539.football" start="20261217110000 +0000" stop="20261217140000 +0000">
     <title lang="zh">DFB: Leverkusen vs Leipzig</title>
     <desc>DFB-Pokal 202627: Round of 16: Bayer Leverkusen vs RB Leipzig, from BayArena, Leverkusen, Germany.</desc>
-  </programme>
-  <programme channel="astro.540.badminton" start="20261215231500 +0000" stop="20261216001500 +0000">
-    <title lang="zh">BWF Indonesia Open: Finals</title>
-    <desc>Catch the latest news and highlights of BWF World Tour Super 1000: POLYTRON Indonesia Open 2026: Finals.</desc>
   </programme>
   <programme channel="astro.540.badminton" start="20261216001500 +0000" stop="20261216050000 +0000">
     <title lang="zh">BWF World Tour: SF 2</title>
@@ -80523,14 +79962,6 @@
   <programme channel="astro.287.dwenglish" start="20261217150000 +0000" stop="20261217153000 +0000">
     <title lang="zh">DW News</title>
     <desc>News, information and analysis of German and European topics.</desc>
-  </programme>
-  <programme channel="astro.289.france24" start="20261216000000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">News</title>
-    <desc>An international news bulletin, presented live from the newsroom.</desc>
-  </programme>
-  <programme channel="astro.289.france24" start="20261216001500 +0000" stop="20261216002100 +0000">
-    <title lang="zh">Business</title>
-    <desc>All the inside news on world business and the essential information to understand the positive and negative aspects of globalization.</desc>
   </programme>
   <programme channel="astro.289.france24" start="20261216002100 +0000" stop="20261216003000 +0000">
     <title lang="zh">Focus</title>
@@ -82071,10 +81502,6 @@
   <programme channel="astro.622.astro30" start="20261217130000 +0000" stop="20261217150000 +0000">
     <title lang="zh">Misteri Jalan Lama Restored HD</title>
     <desc>Misteri Jalan Lama mengisahkan perjalanan dua beradik ketika hendak pulang ke kampung tetapi telah memasuki alam lain.</desc>
-  </programme>
-  <programme channel="astro.267.aniplus" start="20261215234000 +0000" stop="20261216001000 +0000">
-    <title lang="zh">Is it Wrong to Try to Pick up Girls in a Dungeon? IV Ep14</title>
-    <desc>Surrounded by blue flames and water, Lilis party is cornered by Amphisbaena until Ouka, Welf and Aisha launch a special attack. A singing voice then signals the start of their counterattack.</desc>
   </programme>
   <programme channel="astro.267.aniplus" start="20261216001000 +0000" stop="20261216004000 +0000">
     <title lang="zh">PERSONA5 the Animation Ep21</title>
@@ -85764,14 +85191,6 @@
     <title lang="zh">Sayang</title>
     <desc>Pelajar kolej swasta, Noni sering dikawal ketat oleh abangnya, Herman dan tidak boleh keluar bersosial seperti temannya yang lain. Herman mula bertindak menjadi ketua keluarga setelah kematian bapa mereka setahun yang lalu. Noni menghadiri satu majlis hari jadi dan terjadi sesuatu yang membuatkan Herman semakin ketat mengawal gerak geri Noni.</desc>
   </programme>
-  <programme channel="unifi.tvsarawak" start="20261216000000 +0000" stop="20261216000500 +0000">
-    <title lang="zh">DL World News</title>
-    <desc>Delivers timely and in-depth coverage of key global events, focusing on international politics, economics, and societal changes, with a spotlight on the latest developments impacting the world today.</desc>
-  </programme>
-  <programme channel="unifi.tvsarawak" start="20261216000500 +0000" stop="20261216001500 +0000">
-    <title lang="zh">TVS Music</title>
-    <desc>TVS Music is a compilation of songs that celebrates the rich and diverse musical talents of the region, featuring a mix of contemporary hits and culturally inspired tracks from local artists.</desc>
-  </programme>
   <programme channel="unifi.tvsarawak" start="20261216001500 +0000" stop="20261216003000 +0000">
     <title lang="zh">Fail 420</title>
     <desc>A crime documentary on scam cases reported to Sarawaks Police Commercial Unit, revealing modus operandi, victim profiles, true-event reenactments, and expert advice on detecting and avoiding scams.</desc>
@@ -86568,10 +85987,6 @@
     <title lang="zh">The Practical Guide to Love</title>
     <desc>Based on webtoon, the series follows a woman who goes on a blind date, meets two charming guys, and navigates her feelings to discover true love.</desc>
   </programme>
-  <programme channel="unifi.tvbjade" start="20261215230500 +0000" stop="20261216000500 +0000">
-    <title lang="zh">Good Morning Hong Kong and Global View</title>
-    <desc>Report important news about Hong Kong, cross-strait, and international affairs.</desc>
-  </programme>
   <programme channel="unifi.tvbjade" start="20261216000500 +0000" stop="20261216010500 +0000">
     <title lang="zh">OLD TIME BUDDY</title>
     <desc>A light comic memoir of the four hottest movies stars in the sixties through the nineties. Bosom friends Yuen Ng Chun Yu and Ki Lo Ka Leung try their luck in the show business together. But it turns out that only Yuen is destined to stardom. He is given the chance to often costar with the two hottest actresses, Fong Hsuan Jessica Hester and Chu Cheung Ho Yee. But ill-fate Ki remains a nobody still. Ki secretly admires Fong. He is broken-heart when he learns that Fong falls for Yuen. He then dates Chu, but is again met with opposition. Chus mother intervenes and the two lovers are forced to go separate ways. Not long after, Fong also breaks up with Yuen. When Ki eventually becomes popular, the black and white movie industry starts to find its way downhill. Worse still, Ki is badly defamed when the secret of his father being a murderer is disclosed. He suspects Yuen to be behind this and they become enemies. Thirty years later, Yuen, Ki, Fong and Chu meet again. Will time help unravel their misunderstanding?</desc>
@@ -86823,10 +86238,6 @@
   <programme channel="unifi.tvbjade" start="20261217152000 +0000" stop="20261217155500 +0000">
     <title lang="zh">News Roundup</title>
     <desc>Reporting major news from Hong Kong, across the Taiwan Strait, and around the world, as well as sports updates, keeping you informed about important events and trends in the world of sports.</desc>
-  </programme>
-  <programme channel="unifi.cctv-4" start="20261215233500 +0000" stop="20261216000500 +0000">
-    <title lang="zh">Focus Today</title>
-    <desc>Traces the current affairs from china and the world</desc>
   </programme>
   <programme channel="unifi.cctv-4" start="20261216000500 +0000" stop="20261216010500 +0000">
     <title lang="zh">Global News</title>
@@ -87091,10 +86502,6 @@
   <programme channel="unifi.cctv-4" start="20261217150900 +0000" stop="20261217155500 +0000">
     <title lang="zh">Gao Shan Qing Qu</title>
     <desc>Inspired by July 1 Medal recipient Huang Dafa, the drama follows his decades-long struggle while serving as Party branch secretary of Caowangba Village in Zunyi, Guizhou. Facing severe, generational water shortages in the mountainous region, Huang Dafa leads villagers over 36 years of relentless effortovercoming engineering setbacks, lack of funds, and treacherous terrainto carve a 9,400-meter lifeline canal along sheer cliffs, ultimately bringing clean water and prosperity to the community.</desc>
-  </programme>
-  <programme channel="unifi.phoenixhongkongchannel" start="20261216000000 +0000" stop="20261216000300 +0000">
-    <title lang="zh">PHOENIX WEATHER FORECAST</title>
-    <desc>Phoenixs engaging young presenter tracks weather movements and forecasts upcoming conditions in her upbeat, lively presentation coupled with music, folklore and traditional wisdom pertaining to different weather conditions in various times of the year, making Weather Forecast a true delight regardless of rain or shine.</desc>
   </programme>
   <programme channel="unifi.phoenixhongkongchannel" start="20261216000300 +0000" stop="20261216010000 +0000">
     <title lang="zh">PHOENIX MORNING EXPRESS</title>
@@ -87788,10 +87195,6 @@
     <title lang="zh">Rekka</title>
     <desc>A young man, known for helping couples elope, is forced by a gangster to kidnap a politicians daughter after he stops the wedding of a girl who didnt want to marry him.</desc>
   </programme>
-  <programme channel="unifi.sonyyay!" start="20261215235500 +0000" stop="20261216000800 +0000">
-    <title lang="zh">Sab Jholmaal Hai</title>
-    <desc>A hilarious animal chase comedy about the secret life and adventures of a dog, a parrot and twin bobcats living with Ms Katkar.</desc>
-  </programme>
   <programme channel="unifi.sonyyay!" start="20261216000800 +0000" stop="20261216004000 +0000">
     <title lang="zh">Gopal Bhar</title>
     <desc>Gopal Bhar is appointed as a jester in King Krishnachandras court. His wit and humour are well-known and his exploits always have a significant social message.</desc>
@@ -88280,10 +87683,6 @@
     <title lang="zh">Kalyug</title>
     <desc>A newly married couple is caught on camera during their honeymoon. When the wife commits suicide after the video is released on internet, the husband sets out to seek revenge.</desc>
   </programme>
-  <programme channel="unifi.hbo" start="20261215221000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">Allied</title>
-    <desc>When an Intelligence Officer learns that his wife may be working with the enemy in secret, he has only 3 days to prove her innocence and save his family.</desc>
-  </programme>
   <programme channel="unifi.hbo" start="20261216001500 +0000" stop="20261216014500 +0000">
     <title lang="zh">The Secret Life Of Pets</title>
     <desc>When a pampered terrier and his owners newly adopted pet get lost in New York City, they must put aside their differences to survive the journey back home.</desc>
@@ -88471,10 +87870,6 @@
   <programme channel="unifi.hbohits" start="20261217130500 +0000" stop="20261217143000 +0000">
     <title lang="zh">Gray Matter</title>
     <desc>16-year-old Aurora longs for a normal life - but must first learn to control her psychic powers.</desc>
-  </programme>
-  <programme channel="unifi.hbofamily" start="20261215234600 +0000" stop="20261216002000 +0000">
-    <title lang="zh">Crashbox</title>
-    <desc>An outrageously insane new game show of puzzles and brainteasers for kids to play on television.</desc>
   </programme>
   <programme channel="unifi.hbofamily" start="20261216002000 +0000" stop="20261216004200 +0000">
     <title lang="zh">The Life  Times Of Juniper Lee</title>
@@ -88952,10 +88347,6 @@
     <title lang="zh">42</title>
     <desc>The story of how two men stood against racism and how heroism is not always about achievements on the field of play.</desc>
   </programme>
-  <programme channel="unifi.hitsmovies" start="20261215220000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">The International</title>
-    <desc>An Interpol agent Owen attempts to expose a high-profile financial institutions role in an international arms dealing ring.</desc>
-  </programme>
   <programme channel="unifi.hitsmovies" start="20261216001500 +0000" stop="20261216023000 +0000">
     <title lang="zh">The Frighteners</title>
     <desc>In the sleepy little town of Fairwater, a monstrous evil has awakened and evil so powerful that its reach extends from beyond the grave!</desc>
@@ -89267,10 +88658,6 @@
   <programme channel="unifi.warnertv" start="20261217131000 +0000" stop="20261217145500 +0000">
     <title lang="zh">The 15:17 To Paris</title>
     <desc>Americans discover a terrorist plot on a Paris-bound train.</desc>
-  </programme>
-  <programme channel="unifi.hitsnow" start="20261215230500 +0000" stop="20261216000500 +0000">
-    <title lang="zh">Matlock</title>
-    <desc>Olympia and Matty each put together their own collateral for Julian, hoping to regain his trust after he makes a shocking discovery.</desc>
   </programme>
   <programme channel="unifi.hitsnow" start="20261216000500 +0000" stop="20261216010500 +0000">
     <title lang="zh">Sheriff Country</title>
@@ -89804,10 +89191,6 @@
     <title lang="zh">Law  Order: Special Victims Unit</title>
     <desc>Benson and Rollins investigate whether a psychiatric patient was raped in her hospital ward, which ultimately leads to a possible predator close to her home.</desc>
   </programme>
-  <programme channel="unifi.kplus" start="20261215235500 +0000" stop="20261216002500 +0000">
-    <title lang="zh">My Military Valentine</title>
-    <desc>Young-ok is questioned by her superiors about her whereabouts. Lloyd claims himself to be her alibi.</desc>
-  </programme>
   <programme channel="unifi.kplus" start="20261216002500 +0000" stop="20261216011000 +0000">
     <title lang="zh">My Military Valentine</title>
     <desc>Lloyd is taken aback by Young-oks choice of location for their date. The couple takes Mi-rae on a picnic, but Mi-rae goes missing.</desc>
@@ -89935,10 +89318,6 @@
   <programme channel="unifi.kplus" start="20261217144000 +0000" stop="20261217155500 +0000">
     <title lang="zh">Who Knows Your Secret?</title>
     <desc>Soo-jung confronts a suspicious man who has been lurking around. Gi-dong finds a huge present box in the pension which is occupied by a guest.</desc>
-  </programme>
-  <programme channel="unifi.animax" start="20261215234000 +0000" stop="20261216001000 +0000">
-    <title lang="zh">BLACK CLOVER</title>
-    <desc>Finral advances to the next round and has to fight against Langris with Leopold and Hamon, who have to destroy crystal.</desc>
   </programme>
   <programme channel="unifi.animax" start="20261216001000 +0000" stop="20261216004000 +0000">
     <title lang="zh">FRUITS BASKET</title>
@@ -90256,10 +89635,6 @@
     <title lang="zh">WIND BREAKER</title>
     <desc>During the fight against Togame, Sakura is baffled by a feeling that is not just the thrill of facing a strong opponent.</desc>
   </programme>
-  <programme channel="unifi.rockentertainment" start="20261215233500 +0000" stop="20261216002500 +0000">
-    <title lang="zh">Leverage: Redemption</title>
-    <desc>The Leverage team takes on a greedy riverboat casino owner, before he can bulldoze the homes of longtime New Orleans natives for his planned expansion.</desc>
-  </programme>
   <programme channel="unifi.rockentertainment" start="20261216002500 +0000" stop="20261216011500 +0000">
     <title lang="zh">Leverage: Redemption</title>
     <desc>One member of the team seeks redemption and justice by convincing Leverage to con a developer out of an entire luxury apartment building.</desc>
@@ -90528,10 +89903,6 @@
     <title lang="zh">The Dark Tower</title>
     <desc>The ultimate battle for existence begins! Armed with deadly aim, Roland the Last Gunslinger crosses realities to defend the mythical Dark Tower from the sinister Man in Black. If the tower falls, the universe crumbles into absolute darkness!</desc>
   </programme>
-  <programme channel="unifi.bbcearth" start="20261215235000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">Food Factory</title>
-    <desc>Food for Tots is tasked with preparing 10,000 fresh and healthy lunches for 400 hundred childcare centres across the Toronto area. Homestyle Deserts has to work through the night on carrot cakes.</desc>
-  </programme>
   <programme channel="unifi.bbcearth" start="20261216002000 +0000" stop="20261216005000 +0000">
     <title lang="zh">Food Factory</title>
     <desc>A squad of Ohio taco artists is determined to win an annual food truck competition.</desc>
@@ -90724,10 +90095,6 @@
     <title lang="zh">Life Below Zero</title>
     <desc>The everyday struggles of living in the secluded state of Alaska where one wrong decision could cost you your life.</desc>
   </programme>
-  <programme channel="unifi.lovenature" start="20261215232500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">Africas Wild Horizons</title>
-    <desc>The Namib Desert is a land of extremes, from icy ocean to baking sand. It takes toughness and adaptation to live in this desert, and only a special few can. From the sidewinding adder to the fog-collecting beetle, each animal has their tricks for survival in the Namib.</desc>
-  </programme>
   <programme channel="unifi.lovenature" start="20261216002000 +0000" stop="20261216011500 +0000">
     <title lang="zh">Supersenses</title>
     <desc>Vision - its how ninety-five percent of animals interpret the world. Every species on Earth is a chapter in the fascinating story of sight. This episode follows that story from blurry beginnigs to mind-blowing hexnocular vision.</desc>
@@ -90903,10 +90270,6 @@
   <programme channel="unifi.lovenature" start="20261217145000 +0000" stop="20261217154500 +0000">
     <title lang="zh">Wildlife ER</title>
     <desc>Follow vet Tim as he races to save rescued koala Ashley, then meet a flying fox with an extra digit who needs some TLC from vet Martine. Calculate the odds for a run-over kangaroo joey with vet Emily, then celebrate the release of 50 lorikeets.</desc>
-  </programme>
-  <programme channel="unifi.hgtv" start="20261215235500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">House Hunters International</title>
-    <desc>A Seattle woman chases more diversity in life and love with a fresh start in vibrant Mrida, Mexico.</desc>
   </programme>
   <programme channel="unifi.hgtv" start="20261216002000 +0000" stop="20261216004500 +0000">
     <title lang="zh">House Hunters</title>
@@ -91180,10 +90543,6 @@
     <title lang="zh">House Hunters</title>
     <desc>A Virginia entrepreneur wants a grand home to match her success, but her mother thinks she should look for something smaller and more practical.</desc>
   </programme>
-  <programme channel="unifi.bbclifestyle" start="20261215235500 +0000" stop="20261216002500 +0000">
-    <title lang="zh">Hemsley  Hemsley - Healthy and Delicious</title>
-    <desc>Jasmine and Melissa show when throwing a party nutrition doesnt have to take a back seat.</desc>
-  </programme>
   <programme channel="unifi.bbclifestyle" start="20261216002500 +0000" stop="20261216005500 +0000">
     <title lang="zh">Donals Real Time Recipes</title>
     <desc>Three tasty chicken dinners. Roast chicken with a delicious homemade gravy followed by a chicken cordon bleu and finally a smoky Thai chicken curry.</desc>
@@ -91367,10 +90726,6 @@
   <programme channel="unifi.bbclifestyle" start="20261217143000 +0000" stop="20261217153000 +0000">
     <title lang="zh">The Great British Bake Off</title>
     <desc>Its Free-From Week! Gluten-free, dairy-free or vegan... the bakes might be free from a few things, but who proves that different is still delicious? And wholl be free from the tent?</desc>
-  </programme>
-  <programme channel="unifi.asianfoodnetwork" start="20261215235000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">Delicious Japan</title>
-    <desc>Li Xinying visits Uenos Ameyoko, sampling street food and century-old Western-style cuisine and warm hospitality in the bustling shopping street.</desc>
   </programme>
   <programme channel="unifi.asianfoodnetwork" start="20261216001500 +0000" stop="20261216004500 +0000">
     <title lang="zh">Delicious Japan</title>
@@ -92048,10 +91403,6 @@
     <title lang="zh">Spirit Riding Free</title>
     <desc>When Snips claims not to be afraid of ghosts, the PALs decide to give him a fun Halloween scare hell never forget!</desc>
   </programme>
-  <programme channel="unifi.moonbugkids" start="20261215235800 +0000" stop="20261216002700 +0000">
-    <title lang="zh">Minibods</title>
-    <desc>Who will be the winner? Newt is desperate to win a gold star in the gym challenges  Lulu wants to be first in line at the funfair.</desc>
-  </programme>
   <programme channel="unifi.moonbugkids" start="20261216002700 +0000" stop="20261216004900 +0000">
     <title lang="zh">Geckos Garage</title>
     <desc>Join the trucks for a day of fun  games! From playing with a new bouncy castle to a snowy adventure, every day is an exciting journey.</desc>
@@ -92347,10 +91698,6 @@
   <programme channel="unifi.moonbugkids" start="20261217151900 +0000" stop="20261217155500 +0000">
     <title lang="zh">Minibods</title>
     <desc>Its party time with Pogo! Hes excited for Jeffs party, but they have very different ideas of what makes a party fun.</desc>
-  </programme>
-  <programme channel="unifi.nickjr." start="20261216000000 +0000" stop="20261216002500 +0000">
-    <title lang="zh">Paw Patrol</title>
-    <desc>Skye, Liberty, Everest and Ranger Aspen head off on a road trip in the Adventure RV to attend a desert concert by their favorite Pop Star, Sierra Sparkle.  Theres a new Meditation Dome in Adventure Bay, and Priya is teaching her very first class!</desc>
   </programme>
   <programme channel="unifi.nickjr." start="20261216002500 +0000" stop="20261216005000 +0000">
     <title lang="zh">Paw Patrol</title>
@@ -92867,14 +92214,6 @@
   <programme channel="unifi.nickjr." start="20261217153000 +0000" stop="20261217155000 +0000">
     <title lang="zh">DORA</title>
     <desc>Dora, Boots, and Mami search for magical gems and a secret pyramid with their new friend, Patli!  Dora and friends save their Abuelas in time to celebrate Abuela Adventure Day!</desc>
-  </programme>
-  <programme channel="unifi.cbeebies" start="20261216000000 +0000" stop="20261216000700 +0000">
-    <title lang="zh">Bluey</title>
-    <desc>Bluey and Bingo build a very special cubby for their stuffed toy Kimjim.</desc>
-  </programme>
-  <programme channel="unifi.cbeebies" start="20261216000700 +0000" stop="20261216001500 +0000">
-    <title lang="zh">Bluey</title>
-    <desc>Dad thinks he needs to do some exercise, but Bingo pretends to be Boss Blueys new employee in the middle of Dads backyard workout.</desc>
   </programme>
   <programme channel="unifi.cbeebies" start="20261216001500 +0000" stop="20261216003000 +0000">
     <title lang="zh">Andys Safari Adventures</title>
@@ -93956,10 +93295,6 @@
     <title lang="zh">Supertato</title>
     <desc>The Cobs have finally had enough of Evil Peas ungratefulness and team up with Supertato.</desc>
   </programme>
-  <programme channel="unifi.nickelodeon" start="20261215235800 +0000" stop="20261216002300 +0000">
-    <title lang="zh">The Marsupilamis</title>
-    <desc>The Twins Halloween Movie night takes a spooky turn when the Marsups are mistaken for spirits by their friends.  Rosas fired by the Mayor when she arrives with her mother to utter chaos and mess.</desc>
-  </programme>
   <programme channel="unifi.nickelodeon" start="20261216002300 +0000" stop="20261216004800 +0000">
     <title lang="zh">The Patrick Star Show</title>
     <desc>Not realizing what day it is, the Star family plans a summer beach day on Christmas, then arrives to find the beach frozen. When the family all ends up stuck inside their snowbound home, since its too late for them to buy gifts, they share Christmas stories instead.</desc>
@@ -94416,10 +93751,6 @@
     <title lang="zh">The Marsupilamis</title>
     <desc>The Twins and Marsupilamis want to play in the park, but Rosa is guarding the entrance so they need to find another way in.  Marcel sneaks into the Chahuta and the Marsups give him a fright!</desc>
   </programme>
-  <programme channel="unifi.cartoonnetwork" start="20261215235300 +0000" stop="20261216002300 +0000">
-    <title lang="zh">Mr Bean: The Animated Series</title>
-    <desc>Ep117, Ep118 - An old photo album causes Bean to reminisce about his lovely summers at scout camp as a boy, and sets him planning a night under the stars with Teddy.</desc>
-  </programme>
   <programme channel="unifi.cartoonnetwork" start="20261216002300 +0000" stop="20261216005300 +0000">
     <title lang="zh">Unikitty</title>
     <desc>Ep25, Ep26 - Unikitty and the gang put on the Unikingdom News Show Super Good Morning Time Program Action Information Show!</desc>
@@ -94639,10 +93970,6 @@
   <programme channel="unifi.cartoonnetwork" start="20261217145300 +0000" stop="20261217152300 +0000">
     <title lang="zh">Adventure Time</title>
     <desc>Ep207, Ep212 - Football and BMO strike a bargain that may prove too difficult for one of them to keep.</desc>
-  </programme>
-  <programme channel="unifi.bbcworldnews" start="20261215230300 +0000" stop="20261216000300 +0000">
-    <title lang="zh">BBC World News America</title>
-    <desc>The BBC presents in-depth reports on the major international and US news of the day presented from Washington DC.</desc>
   </programme>
   <programme channel="unifi.bbcworldnews" start="20261216000300 +0000" stop="20261216003300 +0000">
     <title lang="zh">BBC News</title>
@@ -95000,10 +94327,6 @@
     <title lang="zh">Verified Live</title>
     <desc>Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
   </programme>
-  <programme channel="unifi.aljazeera" start="20261215233300 +0000" stop="20261216000300 +0000">
-    <title lang="zh">Inside Story</title>
-    <desc>Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
-  </programme>
   <programme channel="unifi.aljazeera" start="20261216000300 +0000" stop="20261216010300 +0000">
     <title lang="zh">Newshour</title>
     <desc>Latest news and in-depth analysis from around the world.</desc>
@@ -95243,10 +94566,6 @@
   <programme channel="unifi.aljazeera" start="20261217143300 +0000" stop="20261217150300 +0000">
     <title lang="zh">Al Jazeera Explains</title>
     <desc>Al Jazeera Explains goes beyond the headlines to bring clarity, context and the bigger picture to the stories shaping the world today.</desc>
-  </programme>
-  <programme channel="unifi.cgtn" start="20261215233300 +0000" stop="20261216000300 +0000">
-    <title lang="zh">The World Today</title>
-    <desc>The World Today is the core rolling service of CGTN. keep viewers up-to-date with all the worlds top stories as they happen.</desc>
   </programme>
   <programme channel="unifi.cgtn" start="20261216000300 +0000" stop="20261216010300 +0000">
     <title lang="zh">Global Business</title>
@@ -95695,14 +95014,6 @@
   <programme channel="unifi.cna" start="20261217140300 +0000" stop="20261217150300 +0000">
     <title lang="zh">Singapore Tonight</title>
     <desc>From business to politics, health to technology, the latest news from Singapore and analysis of the impact.</desc>
-  </programme>
-  <programme channel="unifi.euronews" start="20261215234500 +0000" stop="20261216000300 +0000">
-    <title lang="zh">News</title>
-    <desc>The leading news stories of the moment.</desc>
-  </programme>
-  <programme channel="unifi.euronews" start="20261216000300 +0000" stop="20261216001500 +0000">
-    <title lang="zh">The European debrief</title>
-    <desc>Live headlines,breaking news, analysis and interviews from Europes News Centre.</desc>
   </programme>
   <programme channel="unifi.euronews" start="20261216001500 +0000" stop="20261216003300 +0000">
     <title lang="zh">News</title>
@@ -96792,14 +96103,6 @@
     <title lang="zh">If Youre Listening - Is Putin preparing for the first space war?</title>
     <desc>A Russian satellite spent two days stalking a satellite linked to Ukraine. Now Western intelligence warns Russia could launch a nuclear-armed satellite within weeks. NATO says it will defend its territory, including in space.</desc>
   </programme>
-  <programme channel="unifi.dw" start="20261215233300 +0000" stop="20261216000300 +0000">
-    <title lang="zh">Global Us</title>
-    <desc>Global Us</desc>
-  </programme>
-  <programme channel="unifi.dw" start="20261216000300 +0000" stop="20261216000500 +0000">
-    <title lang="zh">DW News</title>
-    <desc>DW News</desc>
-  </programme>
   <programme channel="unifi.dw" start="20261216000500 +0000" stop="20261216003300 +0000">
     <title lang="zh">The Day</title>
     <desc>The Day</desc>
@@ -97279,10 +96582,6 @@
   <programme channel="unifi.dw" start="20261217150300 +0000" stop="20261217153300 +0000">
     <title lang="zh">DW News</title>
     <desc>DW News</desc>
-  </programme>
-  <programme channel="unifi.nhkworld-japan" start="20261216000000 +0000" stop="20261216000500 +0000">
-    <title lang="zh">Dining with the Chef mini</title>
-    <desc>Featured recipe: Cherry Blossom-shaped Crab Rice. Learn about Japanese home cooking with Master Chef Saito, based on traditional Japanese cooking techniques in five minutes!</desc>
   </programme>
   <programme channel="unifi.nhkworld-japan" start="20261216000500 +0000" stop="20261216003500 +0000">
     <title lang="zh">NHK Newsline</title>
@@ -100338,9 +99637,6 @@
   <programme channel="livetvmax.610.美亞電影台" start="20261217124500 +0000" stop="20261217142000 +0000">
     <title lang="zh">龍的心普</title>
   </programme>
-  <programme channel="livetvmax.611.龍華電影" start="20261215215500 +0000" stop="20261216001500 +0000">
-    <title lang="zh">愛的禮讚普</title>
-  </programme>
   <programme channel="livetvmax.611.龍華電影" start="20261216001500 +0000" stop="20261216021500 +0000">
     <title lang="zh">臨時劫案護</title>
   </programme>
@@ -101036,12 +100332,6 @@
   </programme>
   <programme channel="myvideo.民視新聞" start="20261217135500 +0000" stop="20261217153000 +0000">
     <title lang="zh">台灣向前行</title>
-  </programme>
-  <programme channel="myvideo.BBCCBeebies" start="20261216000000 +0000" stop="20261216000700 +0000">
-    <title lang="zh">妙妙犬布麗第3季</title>
-  </programme>
-  <programme channel="myvideo.BBCCBeebies" start="20261216000700 +0000" stop="20261216001500 +0000">
-    <title lang="zh">妙妙犬布麗第3季</title>
   </programme>
   <programme channel="myvideo.BBCCBeebies" start="20261216001500 +0000" stop="20261216003000 +0000">
     <title lang="zh">安迪的野生動物冒險之旅</title>
@@ -101853,9 +101143,6 @@
   <programme channel="myvideo.BBCCBeebies" start="20261217154500 +0000" stop="20261217155200 +0000">
     <title lang="zh">馬鈴薯超人</title>
   </programme>
-  <programme channel="myvideo.BBCEARTH" start="20261215234500 +0000" stop="20261216001500 +0000">
-    <title lang="zh">食品工廠第5季</title>
-  </programme>
   <programme channel="myvideo.BBCEARTH" start="20261216001500 +0000" stop="20261216004500 +0000">
     <title lang="zh">食品工廠第5季</title>
   </programme>
@@ -101999,9 +101286,6 @@
   </programme>
   <programme channel="myvideo.BBCEARTH" start="20261217145500 +0000" stop="20261217155000 +0000">
     <title lang="zh">零下極限生活第12季</title>
-  </programme>
-  <programme channel="myvideo.BBCLifestyle" start="20261215235000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">赫母斯利姐妹-健康又美味第1季</title>
   </programme>
   <programme channel="myvideo.BBCLifestyle" start="20261216002000 +0000" stop="20261216005000 +0000">
     <title lang="zh">多諾的即時料理第2季</title>
@@ -102311,9 +101595,6 @@
   </programme>
   <programme channel="myvideo.民視" start="20261217141500 +0000" stop="20261217151500 +0000">
     <title lang="zh">姊妹亮起來</title>
-  </programme>
-  <programme channel="myvideo.FRANCE24" start="20261216000000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">News</title>
   </programme>
   <programme channel="myvideo.FRANCE24" start="20261216001500 +0000" stop="20261216003000 +0000">
     <title lang="zh">A PROPOS</title>
@@ -102944,9 +102225,6 @@
   </programme>
   <programme channel="elta.sports.max9" start="20261217040000 +0000" stop="20261217100000 +0000">
     <title lang="zh">非賽事直播時段 英超：全台獨家 每輪精選直播</title>
-  </programme>
-  <programme channel="topmso.150" start="20261215231600 +0000" stop="20261216000900 +0000">
-    <title lang="zh">巴西福音舞曲系列：：Fran Nobrega</title>
   </programme>
   <programme channel="topmso.150" start="20261216000900 +0000" stop="20261216010000 +0000">
     <title lang="zh">隱形的世界：世界音樂博覽會 WOMEX 2018</title>
@@ -104193,10 +103471,6 @@
     <title lang="zh">新聞世界通第246集</title>
     <desc>這個節目是台灣公共電視新聞部所製播的，它致力於提供每日準確且即時的新聞內容，同時也呈現了多元的觀點</desc>
   </programme>
-  <programme channel="homeplus.大愛" start="20261216000000 +0000" stop="20261216002500 +0000">
-    <title lang="zh">看美善學美善美善劇場第749集</title>
-    <desc>京都富商的二女兒今井阿淺波琉飾在大阪創立礦碳公司銀行生命保險公司等一系列活動，並竭盡全力設立日本第一所女子大學的故事阿淺的人物原型是被稱爲明治時代女中豪傑的實業家廣岡淺子這是晨間劇故事首次從幕府末代拉開序幕，引發熱議同時出演的還有宮崎葵寺島忍玉木宏等演員</desc>
-  </programme>
   <programme channel="homeplus.大愛" start="20261216002500 +0000" stop="20261216003000 +0000">
     <title lang="zh">慈濟充滿愛第196集</title>
     <desc>紀錄全球慈濟人的善行義舉，讓世界充滿愛的溫暖</desc>
@@ -105400,10 +104674,6 @@
   <programme channel="homeplus.客家電視台" start="20261217150000 +0000" stop="20261217153000 +0000">
     <title lang="zh">國際新聞-客觀世界第343集</title>
     <desc>是一個專注於國際時事的新聞節目，以客觀中立的角度報導全球各地的重要新聞事件節目內容涵蓋政治經濟社會文化等多方面的議題，旨在向觀眾傳遞真實可信的消息，讓觀眾全面了解世界各地的動態，增進對國際事務的理解和視野</desc>
-  </programme>
-  <programme channel="homeplus.BBCEarth" start="20261215234500 +0000" stop="20261216001500 +0000">
-    <title lang="zh">食品工廠第5季:第21集</title>
-    <desc>寶寶食品外燴餐廳接到任務，要為多倫多地區400家托兒中心準備10,000份新鮮又健康的午餐家常風格甜點坊必須夜以繼日趕工，製作紅蘿蔔蛋糕</desc>
   </programme>
   <programme channel="homeplus.BBCEarth" start="20261216001500 +0000" stop="20261216004500 +0000">
     <title lang="zh">食品工廠第5季:第22集</title>
@@ -111305,10 +110575,6 @@
     <title lang="zh">盲探</title>
     <desc>重案組破案之神莊士敦（劉德華飾）四年前意外失明，離職後以偵查懸賞舊案拿獎金維生他耗時九個月鎖定旺角腐蝕性液體傷害案嫌疑犯，豈料行動中身陷險境，幸得身手了得的女警何家彤（鄭秀文飾）及時相救，成功脫險彤對莊出神入化的查案手法一見難忘，二人開始合作查案，彤更拜託莊為她尋找已失蹤十多年的學妹小敏莊運用奇特的瞎想，找出兩名嫌疑犯，其中一人是當年彤的鄰居阿祖，懷疑他為情殺害了小敏；另一人是懷疑與十多年前多宗女性失蹤案有關的連環殺手線索一一浮現，然而就在莊與彤全力追查之際，案情急轉直下，使兩人身陷絕境，真相更是出乎意料</desc>
   </programme>
-  <programme channel="homeplus.HBO" start="20261215224000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">飆速駭客</title>
-    <desc>駭客寇爾被捲入一場價值百萬美元的劫案，突然之間就成了黑手黨的目標他所寫的每一行程式，隨時可能成為他的最後遺作</desc>
-  </programme>
   <programme channel="homeplus.HBO" start="20261216001500 +0000" stop="20261216004500 +0000">
     <title lang="zh">好萊塢好好看第1季:第1199集</title>
     <desc>好萊塢好好看每週將播出三部強檔電影的拍攝花絮及演員和導演的訪問</desc>
@@ -111400,10 +110666,6 @@
   <programme channel="homeplus.HBO" start="20261217130000 +0000" stop="20261217151500 +0000">
     <title lang="zh">怪獸與牠們的產地</title>
     <desc>1926年，霍格華茲怪獸與牠們的產地教科書的作者紐特斯卡曼德在全然不知紐約魔法世界的緊張情勢逐漸升高之際，在世界巡迴的最後一站來到這個城市，打算研究及解救一些奇獸，紐特斯將牠們放在他低調偽裝的皮箱裡的隱藏空間然而對此事毫無所知的莫魔美國的麻瓜雅各柯沃斯基卻不慎放走紐斯特的怪獸，即將對紐約市造成災難，這嚴重違反了保密規章，前正氣師蒂娜金坦因而跳出來干預，她認為這是奪回她的地位的好機會然而在美國魔法國會魔法安全部的神秘部長波西瓦葛雷夫對紐斯特和蒂娜產生懷疑時，一切開始急轉直下</desc>
-  </programme>
-  <programme channel="homeplus.東森洋片台" start="20261215215000 +0000" stop="20261216001000 +0000">
-    <title lang="zh">刺客密令</title>
-    <desc>世界頂尖的契約殺手安娜，誓言要找出殺害傳奇刺客穆迪的幕後黑手，要他血債血償！她與神祕殺手林布蘭展開一場致命的貓捉老鼠遊戲</desc>
   </programme>
   <programme channel="homeplus.東森洋片台" start="20261216001000 +0000" stop="20261216024000 +0000">
     <title lang="zh">每天回家老婆都在裝死</title>
@@ -111608,10 +110870,6 @@
   <programme channel="homeplus.AXN" start="20261217130000 +0000" stop="20261217140000 +0000">
     <title lang="zh">聯邦調查局FBI第8季:第9集</title>
     <desc>紐約辦公室聯手對抗民兵與生化武器季末致命病原體遭竊，OA被迫執行秘密任務，竟導致他面臨永久解僱危機...</desc>
-  </programme>
-  <programme channel="homeplus.緯來電影台" start="20261215223500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">鍾馗誅妖傳</title>
-    <desc>唐朝時期妖怪肆虐，天神因而封印妖王沐風的妖力，使其無法作亂妖王的伴侶，千年花妖風四娘，為了解除封印，便到處尋找捉妖天師鍾馗的下落面對強妖來襲，鍾馗為了保護百姓，想出一招險記來對付風四娘</desc>
   </programme>
   <programme channel="homeplus.緯來電影台" start="20261216002000 +0000" stop="20261216023500 +0000">
     <title lang="zh">小孩不笨</title>
@@ -112948,10 +112206,6 @@
   <programme channel="homeplus.DAZN2" start="20261217120000 +0000" stop="20261217140000 +0000">
     <title lang="zh">企業排球聯賽 高雄台電 vs 義力營造</title>
     <desc>DAZN提供體育迷可通過國際媒體集團的轉播服務，觀看一系列著名的國際體育盛事</desc>
-  </programme>
-  <programme channel="homeplus.BBCLifestyle" start="20261215235000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">赫母斯利姐妹-健康又美味第1季:第8集</title>
-    <desc>潔絲敏與梅莉莎告訴大家舉辦派對時如何營養不倒退</desc>
   </programme>
   <programme channel="homeplus.BBCLifestyle" start="20261216002000 +0000" stop="20261216005000 +0000">
     <title lang="zh">多諾的即時料理第2季:第4集</title>
@@ -116901,10 +116155,6 @@
     <title lang="zh">114年中正盃柔道錦標賽1126賽程</title>
     <desc>114年中正盃柔道錦標賽1126賽程</desc>
   </programme>
-  <programme channel="homeplus.大愛二台" start="20261215233500 +0000" stop="20261216002500 +0000">
-    <title lang="zh">白袍的約定第11集</title>
-    <desc>洪宏典出身貧苦，努力向學考上醫科成為醫師，精湛醫術人稱接指名醫因父親的往生他重新追尋人生價值，認識慈濟志工加入義診讓他尋回當醫生的初衷，全心投入南區人醫會吳森是位小兒科醫生，原本家境富裕的他因幫親人作保，使他欠下大筆負債，自此心存恨意在參與慈濟義診過程及志工關懷下，吳森走出陰霾，從此在義診活動中經常都可以看見他的身影葉添浩是整型外科醫生，忙碌的工作讓他對為人改變外貌的整型事業變得商業產生質疑專注投入人醫會後，他的行醫腳步遍布海內外，不僅對美有了新的詮釋，也改變了他的人生規劃</desc>
-  </programme>
   <programme channel="homeplus.大愛二台" start="20261216002500 +0000" stop="20261216011500 +0000">
     <title lang="zh">白袍的約定第12集</title>
     <desc>洪宏典出身貧苦，努力向學考上醫科成為醫師，精湛醫術人稱接指名醫因父親的往生他重新追尋人生價值，認識慈濟志工加入義診讓他尋回當醫生的初衷，全心投入南區人醫會吳森是位小兒科醫生，原本家境富裕的他因幫親人作保，使他欠下大筆負債，自此心存恨意在參與慈濟義診過程及志工關懷下，吳森走出陰霾，從此在義診活動中經常都可以看見他的身影葉添浩是整型外科醫生，忙碌的工作讓他對為人改變外貌的整型事業變得商業產生質疑專注投入人醫會後，他的行醫腳步遍布海內外，不僅對美有了新的詮釋，也改變了他的人生規劃</desc>
@@ -117216,10 +116466,6 @@
   <programme channel="homeplus.大愛二台" start="20261217154000 +0000" stop="20261217154500 +0000">
     <title lang="zh">高僧行誼第1786集</title>
     <desc>大師寫下諸多的論疏，後人編輯成肇論智慧從經典而來，我們要把經典鋪在路上，讓人人更走好這條菩薩道透過對談深入瞭解，歷代高僧一生悲願度眾的菩薩道路，讓高僧的德行與行誼，不再是遙不可及的記憶</desc>
-  </programme>
-  <programme channel="homeplus.好消息二台" start="20261216000000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">經典音樂河第343集</title>
-    <desc>經典音樂河節目將播放優美的古典音樂，帶領觀眾沉浸在音樂的世界中，感受音樂的情感和力量，尋找心靈的慰藉和啟迪</desc>
   </programme>
   <programme channel="homeplus.好消息二台" start="20261216001500 +0000" stop="20261216003000 +0000">
     <title lang="zh">為祢唱新歌第44集</title>
@@ -119801,10 +119047,6 @@
     <title lang="zh">Money Mind</title>
     <desc>Money Mind</desc>
   </programme>
-  <programme channel="homeplus.LOVENATURE4K" start="20261215232000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">非洲視野第2季:第2集</title>
-    <desc>納米比沙漠是最極端的地方，由冰洋到黃沙，需要驚人的堅韌和適應力才能生存，只有特別存在的少數能做到由響尾蝰蛇到納米比沙漠甲蟲，每種動物都為求存而各顯神通</desc>
-  </programme>
   <programme channel="homeplus.LOVENATURE4K" start="20261216001500 +0000" stop="20261216011000 +0000">
     <title lang="zh">動物超感官第1集</title>
     <desc>視野對生存尤關重要這是百分之九十五的動物瞭解世界的方法眼睛是如此重要，從難以置信地簡單到令人費解地複雜，它們已經獨立地進化了近百次</desc>
@@ -120205,10 +119447,6 @@
     <title lang="zh">背包客最讚第2季:第4集</title>
     <desc>兩位韓國背包客深入克拉克歷史與阿埃塔族生活，體驗多元文化與冒險旅程</desc>
   </programme>
-  <programme channel="homeplus.Discovery科學頻道" start="20261215233200 +0000" stop="20261216001700 +0000">
-    <title lang="zh">地底大探險第5集</title>
-    <desc>羅布尼爾森前往科羅拉多州一探恐龍的足跡，接著到莫諾湖調查據說來自外太空的神秘微生物</desc>
-  </programme>
   <programme channel="homeplus.Discovery科學頻道" start="20261216001700 +0000" stop="20261216003600 +0000">
     <title lang="zh">食品職人第2季:第4集</title>
     <desc>艾伊達介紹四種堅果美味：鹽味烤花生花生抹醬純素起司蛋糕和核桃餅乾</desc>
@@ -120489,10 +119727,6 @@
     <title lang="zh">胡迪尼的魔術第4集</title>
     <desc>在胡迪尼表演過的眾多魔術裡，最危險的莫過於活埋地底，胡迪尼的姪孫喬治哈汀在調查這項魔術的同時，也繼續調查胡迪尼是否當過間諜</desc>
   </programme>
-  <programme channel="homeplus.DMAX" start="20261215233700 +0000" stop="20261216002300 +0000">
-    <title lang="zh">汽車收藏大瘦身第3集</title>
-    <desc>查克和瑞克找了一位囤車族，決定將兩輛55年龐帝克，改裝成一輛完整的改裝車</desc>
-  </programme>
   <programme channel="homeplus.DMAX" start="20261216002300 +0000" stop="20261216011200 +0000">
     <title lang="zh">速度當道第2集</title>
     <desc>諾亞開設經典車工坊，讓車子好看，對他們來說是一定要的，讓車子性能好，則是他們的專長在經典車工坊這兒，有遠見的工匠大師團隊，經手各式各樣的車，改造成為量身特製的高性能勁車，你要贏得車展就另請高明，若你要贏得車展又能衝第一，來找他們就對了今天因無速限高速公路而生，老邁的911，得到了馬力和性能升級，以供在賽道上嘶吼所需一輛機械增壓，8百匹馬力的凱迪拉克，接受肌肉車的大變身，全員出動，油門催到底，要改造成賽道怪獸</desc>
@@ -120712,10 +119946,6 @@
   <programme channel="homeplus.DMAX" start="20261217144500 +0000" stop="20261217152500 +0000">
     <title lang="zh">野地造屋第2季:第4集</title>
     <desc>藝術家凱特泰勒想要在人跡罕至的森林裡，建造一間巨大的秸稈泥屋，但這項工程所需的時間與勞力遠超出她的預期，甚至影響到她的健康，憑藉堅強的毅力，她終於初步完成自己的最高傑作，與丈夫順利入住</desc>
-  </programme>
-  <programme channel="homeplus.EVE" start="20261215232800 +0000" stop="20261216001100 +0000">
-    <title lang="zh">愛上這樣的我第3季:第5集</title>
-    <desc>手汗嚴重的詹姆斯, 27歲了還沒有任何戀愛經驗, 長相漂亮的布莉安患有白斑症, 每次都要擦厚厚的粉來掩飾, 還有因車禍雙腿截肢的麥可, 他們都希望能透過盲目約會, 找到真愛</desc>
   </programme>
   <programme channel="homeplus.EVE" start="20261216001100 +0000" stop="20261216005400 +0000">
     <title lang="zh">多妻家庭第10季:第11集</title>
@@ -122300,14 +121530,6 @@
   <programme channel="homeplus.WarnerTV" start="20261217130000 +0000" stop="20261217144500 +0000">
     <title lang="zh">15-17巴黎列車</title>
     <desc>電影講述三名去歐洲度假的美國好友，在開往巴黎的列車上奮不顧身制伏恐怖分子，奇蹟般地拯救了車上五百多名乘客的性命</desc>
-  </programme>
-  <programme channel="homeplus.Cbeebies" start="20261216000000 +0000" stop="20261216000700 +0000">
-    <title lang="zh">妙妙犬布麗第3季:第38集</title>
-    <desc>布莉和賓果為她們的金金玩偶打造了一個特別的祕密基地</desc>
-  </programme>
-  <programme channel="homeplus.Cbeebies" start="20261216000700 +0000" stop="20261216001500 +0000">
-    <title lang="zh">妙妙犬布麗第3季:第39集</title>
-    <desc>爸爸認為自己需要做點運動，當他在後院鍛鍊時，賓果假扮成布麗老闆的新員工</desc>
   </programme>
   <programme channel="homeplus.Cbeebies" start="20261216001500 +0000" stop="20261216003000 +0000">
     <title lang="zh">安迪的野生動物冒險之旅第8集</title>
@@ -125230,9 +124452,6 @@
   <programme channel="hami.FTVFirst" start="20261217140000 +0000" stop="20261217150000 +0000">
     <title lang="zh">愛普E107</title>
   </programme>
-  <programme channel="hami.ClassicMusic" start="20261215222200 +0000" stop="20261216000500 +0000">
-    <title lang="zh">卡門</title>
-  </programme>
   <programme channel="hami.ClassicMusic" start="20261216000500 +0000" stop="20261216003300 +0000">
     <title lang="zh">柴可夫斯基-序曲幻想羅密歐與朱麗葉</title>
   </programme>
@@ -125448,15 +124667,6 @@
   </programme>
   <programme channel="hami.CTVJingCai" start="20261217140000 +0000" stop="20261217150000 +0000">
     <title lang="zh">七夕花普</title>
-  </programme>
-  <programme channel="hami.DaVinci" start="20261216000000 +0000" stop="20261216000900 +0000">
-    <title lang="zh">動物電視台－座頭鯨普</title>
-  </programme>
-  <programme channel="hami.DaVinci" start="20261216000900 +0000" stop="20261216002100 +0000">
-    <title lang="zh">動物電視台－松鼠普</title>
-  </programme>
-  <programme channel="hami.DaVinci" start="20261216002100 +0000" stop="20261216002400 +0000">
-    <title lang="zh">神奇小百科－豹為何有斑點？普</title>
   </programme>
   <programme channel="hami.DaVinci" start="20261216002400 +0000" stop="20261216003300 +0000">
     <title lang="zh">小小愛因斯坦：小沙坑－大自然普</title>
@@ -126148,9 +125358,6 @@
   <programme channel="hami.GTV" start="20261217140000 +0000" stop="20261217150000 +0000">
     <title lang="zh">故鄉好滋味-78普</title>
   </programme>
-  <programme channel="hami.FTVVariety" start="20261215224400 +0000" stop="20261216001100 +0000">
-    <title lang="zh">綜藝大集合-第1140集普</title>
-  </programme>
   <programme channel="hami.FTVVariety" start="20261216001100 +0000" stop="20261216014500 +0000">
     <title lang="zh">台灣那麼旺-第317集普</title>
   </programme>
@@ -126342,9 +125549,6 @@
   </programme>
   <programme channel="hami.FTVDrama" start="20261217145000 +0000" stop="20261217151200 +0000">
     <title lang="zh">我的老師叫小賀-第337集普</title>
-  </programme>
-  <programme channel="hami.StudioClassroom" start="20261215235600 +0000" stop="20261216002100 +0000">
-    <title lang="zh">空中英語教室-1216普</title>
   </programme>
   <programme channel="hami.StudioClassroom" start="20261216002100 +0000" stop="20261216004500 +0000">
     <title lang="zh">大家說英語-1216普</title>
@@ -128029,9 +127233,6 @@
   <programme channel="hami.Cinemax" start="20261217130000 +0000" stop="20261217143000 +0000">
     <title lang="zh">趁她還記得護</title>
   </programme>
-  <programme channel="hami.CATCHPLAY" start="20261215220000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">傷城雙語護</title>
-  </programme>
   <programme channel="hami.CATCHPLAY" start="20261216001500 +0000" stop="20261216004500 +0000">
     <title lang="zh">航海王雙語530普</title>
   </programme>
@@ -128427,9 +127628,6 @@
   </programme>
   <programme channel="hami.CNEX" start="20261217141000 +0000" stop="20261217150500 +0000">
     <title lang="zh">飛虎傳奇－虎躍鷹揚普</title>
-  </programme>
-  <programme channel="hami.TravelChannel" start="20261215232400 +0000" stop="20261216000800 +0000">
-    <title lang="zh">蠻野一家第6季:全家齊心普</title>
   </programme>
   <programme channel="hami.TravelChannel" start="20261216000800 +0000" stop="20261216004900 +0000">
     <title lang="zh">頂級游泳水潭祕境第1季:帛琉水母湖普</title>
@@ -130063,9 +129261,6 @@
   <programme channel="hami.GinxTV" start="20261217140000 +0000" stop="20261217150000 +0000">
     <title lang="zh">火箭聯盟：火力全開 輔第6集</title>
   </programme>
-  <programme channel="hami.Nickelodeon" start="20261215235500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">長尾豹馬修一家親 第1季S1122普</title>
-  </programme>
   <programme channel="hami.Nickelodeon" start="20261216002000 +0000" stop="20261216004500 +0000">
     <title lang="zh">派大星秀 第6季S6608普</title>
   </programme>
@@ -130479,9 +129674,6 @@
   </programme>
   <programme channel="hami.EltaSportsMAX4" start="20261217040000 +0000" stop="20261217100000 +0000">
     <title lang="zh">非賽事直播時段運科轉播精彩時刻</title>
-  </programme>
-  <programme channel="hami.RockEntertainment" start="20261215233000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">偷天任務:救贖3護</title>
   </programme>
   <programme channel="hami.RockEntertainment" start="20261216002000 +0000" stop="20261216011000 +0000">
     <title lang="zh">偷天任務:救贖4護</title>
@@ -131134,9 +130326,6 @@
   <programme channel="hami.CARTOONITO" start="20261217140000 +0000" stop="20261217150000 +0000">
     <title lang="zh">兔巴哥大工程普</title>
   </programme>
-  <programme channel="hami.HGTV" start="20261215235000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">國際房屋獵人第206季:美里達多元文化與夢幻家園普</title>
-  </programme>
   <programme channel="hami.HGTV" start="20261216001500 +0000" stop="20261216004000 +0000">
     <title lang="zh">房屋獵人第269季:醫生出診找房普</title>
   </programme>
@@ -131391,9 +130580,6 @@
   </programme>
   <programme channel="hami.博斯網球台" start="20261217110000 +0000" stop="20261217140000 +0000">
     <title lang="zh">2026 ATP年終賽 決賽 ZVE vs ALC普</title>
-  </programme>
-  <programme channel="hami.LiveABC" start="20261215235900 +0000" stop="20261216002100 +0000">
-    <title lang="zh">ABC互動英語-20261216普</title>
   </programme>
   <programme channel="hami.LiveABC" start="20261216002100 +0000" stop="20261216004600 +0000">
     <title lang="zh">Live互動英語-20261216普</title>
@@ -131790,21 +130976,6 @@
   </programme>
   <programme channel="hami.PiliPuppetry" start="20261217133900 +0000" stop="20261217145700 +0000">
     <title lang="zh">劍影魔蹤19</title>
-  </programme>
-  <programme channel="hami.CMusic" start="20261216000100 +0000" stop="20261216000500 +0000">
-    <title lang="zh">Rani: Glass Arr. Knoth for Solo Violin, Piano  Strings普</title>
-  </programme>
-  <programme channel="hami.CMusic" start="20261216000500 +0000" stop="20261216000900 +0000">
-    <title lang="zh">Berlin: White Christmas Arr. for Solo Violin and Strings普</title>
-  </programme>
-  <programme channel="hami.CMusic" start="20261216000900 +0000" stop="20261216001400 +0000">
-    <title lang="zh">Renaissance Main Theme from The White Lotus, Series 2 Arr. Metcalfe for Guitar, String Quintet  Percussion普</title>
-  </programme>
-  <programme channel="hami.CMusic" start="20261216001400 +0000" stop="20261216001900 +0000">
-    <title lang="zh">Caprice No. 24普</title>
-  </programme>
-  <programme channel="hami.CMusic" start="20261216001900 +0000" stop="20261216002500 +0000">
-    <title lang="zh">On the Nature of Daylight普</title>
   </programme>
   <programme channel="hami.CMusic" start="20261216002500 +0000" stop="20261216002900 +0000">
     <title lang="zh">Sonata for Violin, 4. Presto普</title>
@@ -134128,9 +133299,6 @@
   <programme channel="hami.CMusic" start="20261217155400 +0000" stop="20261217155800 +0000">
     <title lang="zh">White Christmas from Monte Bianco普</title>
   </programme>
-  <programme channel="hami.NickJr" start="20261216000000 +0000" stop="20261216002500 +0000">
-    <title lang="zh">汪汪隊立大功S121201普</title>
-  </programme>
   <programme channel="hami.NickJr" start="20261216002500 +0000" stop="20261216005000 +0000">
     <title lang="zh">汪汪隊立大功S121203普</title>
   </programme>
@@ -134517,9 +133685,6 @@
   </programme>
   <programme channel="hami.NickJr" start="20261217153000 +0000" stop="20261217155000 +0000">
     <title lang="zh">DoraS4407普</title>
-  </programme>
-  <programme channel="hami.Lifetime" start="20261215230500 +0000" stop="20261216002500 +0000">
-    <title lang="zh">澳洲頂級廚師 第18季S1855普</title>
   </programme>
   <programme channel="hami.Lifetime" start="20261216002500 +0000" stop="20261216014000 +0000">
     <title lang="zh">澳洲頂級廚師 第18季S1856普</title>
@@ -135663,9 +134828,6 @@
   </programme>
   <programme channel="hami.CrimeInvestigation" start="20261217144500 +0000" stop="20261217153500 +0000">
     <title lang="zh">儲物狂 第16季S163護</title>
-  </programme>
-  <programme channel="hami.AsianFoodNetwork" start="20261215234500 +0000" stop="20261216001000 +0000">
-    <title lang="zh">日本好好吃第1季:發現上野洋食文化普</title>
   </programme>
   <programme channel="hami.AsianFoodNetwork" start="20261216001000 +0000" stop="20261216004000 +0000">
     <title lang="zh">日本好好吃第1季:谷中銀座老街的美味普</title>
@@ -138057,9 +137219,6 @@
   <programme channel="nowtv.hbo.hits" start="20261217133000 +0000" stop="20261217150000 +0000">
     <title lang="zh">午夜再三來嚇</title>
   </programme>
-  <programme channel="nowtv.hbo.family" start="20261215234200 +0000" stop="20261216000400 +0000">
-    <title lang="zh">魔法少女Juniper 第3季第6集 -Out Of The Past</title>
-  </programme>
   <programme channel="nowtv.hbo.family" start="20261216000400 +0000" stop="20261216003500 +0000">
     <title lang="zh">魔法少女Juniper 第3季第7集 -Sealed With A Fist</title>
   </programme>
@@ -138414,9 +137573,6 @@
   <programme channel="nowtv.cinemax" start="20261217140000 +0000" stop="20261217154000 +0000">
     <title lang="zh">骯髒天使</title>
   </programme>
-  <programme channel="nowtv.hbo.signature" start="20261215224500 +0000" stop="20261216001500 +0000">
-    <title lang="zh">有閒階級</title>
-  </programme>
   <programme channel="nowtv.hbo.signature" start="20261216001500 +0000" stop="20261216011500 +0000">
     <title lang="zh">失業大軍</title>
   </programme>
@@ -138500,9 +137656,6 @@
   </programme>
   <programme channel="nowtv.hbo.signature" start="20261217115500 +0000" stop="20261217140000 +0000">
     <title lang="zh">外父大人</title>
-  </programme>
-  <programme channel="nowtv.hbo" start="20261215221000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">伴諜同盟</title>
   </programme>
   <programme channel="nowtv.hbo" start="20261216001500 +0000" stop="20261216014500 +0000">
     <title lang="zh">Pet Pet 當家</title>
@@ -139155,15 +138308,6 @@
   <programme channel="nowtv.tvn" start="20261217131500 +0000" stop="20261217143000 +0000">
     <title lang="zh">未婚男女的效率戀愛 第9集</title>
   </programme>
-  <programme channel="nowtv.kbs.world" start="20261215231000 +0000" stop="20261216000500 +0000">
-    <title lang="zh">懲毖錄 第34集</title>
-  </programme>
-  <programme channel="nowtv.kbs.world" start="20261216000500 +0000" stop="20261216001000 +0000">
-    <title lang="zh">National Heritage Pilgrimage De O 第67集</title>
-  </programme>
-  <programme channel="nowtv.kbs.world" start="20261216001000 +0000" stop="20261216002500 +0000">
-    <title lang="zh">The Seasons W</title>
-  </programme>
   <programme channel="nowtv.kbs.world" start="20261216002500 +0000" stop="20261216010000 +0000">
     <title lang="zh">媽媽發瘋了 第47集</title>
   </programme>
@@ -139761,9 +138905,6 @@
   <programme channel="nowtv.animal.planet" start="20261217150000 +0000" stop="20261217155500 +0000">
     <title lang="zh">鱷魚拍檔這一家 第3季第8集 -賓蒂的驚喜</title>
   </programme>
-  <programme channel="nowtv.discovery.science" start="20261215233200 +0000" stop="20261216001700 +0000">
-    <title lang="zh">地底大探險 第1季第5集 -恐龍的遺跡</title>
-  </programme>
   <programme channel="nowtv.discovery.science" start="20261216001700 +0000" stop="20261216003600 +0000">
     <title lang="zh">食品職人 第2季第4集 -瘋狂堅果</title>
   </programme>
@@ -139971,9 +139112,6 @@
   <programme channel="nowtv.discovery.science" start="20261217143300 +0000" stop="20261217151900 +0000">
     <title lang="zh">胡迪尼的魔術 第1季第4集 -活埋地底</title>
   </programme>
-  <programme channel="nowtv.dmax" start="20261215233700 +0000" stop="20261216002300 +0000">
-    <title lang="zh">汽車收藏大瘦身 第1季第3集 -搭檔的要求</title>
-  </programme>
   <programme channel="nowtv.dmax" start="20261216002300 +0000" stop="20261216011200 +0000">
     <title lang="zh">速度當道 第1季第2集 -挑戰911</title>
   </programme>
@@ -140139,9 +139277,6 @@
   <programme channel="nowtv.dmax" start="20261217144500 +0000" stop="20261217152500 +0000">
     <title lang="zh">野地造屋 第2季第4集 -樹林小居</title>
   </programme>
-  <programme channel="nowtv.tlc" start="20261215234500 +0000" stop="20261216001000 +0000">
-    <title lang="zh">狂愛速食 第1季第6集 -驚奇地點</title>
-  </programme>
   <programme channel="nowtv.tlc" start="20261216001000 +0000" stop="20261216003500 +0000">
     <title lang="zh">大天空廚房 第2季第1集 -西部義大利麵</title>
   </programme>
@@ -140303,9 +139438,6 @@
   </programme>
   <programme channel="nowtv.tlc" start="20261217145000 +0000" stop="20261217154500 +0000">
     <title lang="zh">朋友圈裡的兇手 第1季第5集 -虛假友誼</title>
-  </programme>
-  <programme channel="nowtv.bbc.earth" start="20261215234500 +0000" stop="20261216001500 +0000">
-    <title lang="zh">食品工廠 第5季第21集</title>
   </programme>
   <programme channel="nowtv.bbc.earth" start="20261216001500 +0000" stop="20261216004500 +0000">
     <title lang="zh">食品工廠 第5季第22集</title>
@@ -141399,9 +140531,6 @@
   <programme channel="nowtv.now.business.news.channel" start="20261217152100 +0000" stop="20261217153000 +0000">
     <title lang="zh">華僑銀行香港 呈獻: 理財有方</title>
   </programme>
-  <programme channel="nowtv.bbc.lifestyle" start="20261215235000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">赫母斯利姐妹-健康又美味 第1季第8集 -派對食物</title>
-  </programme>
   <programme channel="nowtv.bbc.lifestyle" start="20261216002000 +0000" stop="20261216005000 +0000">
     <title lang="zh">多諾的即時料理 第2季第4集</title>
   </programme>
@@ -141539,9 +140668,6 @@
   </programme>
   <programme channel="nowtv.bbc.lifestyle" start="20261217142500 +0000" stop="20261217152500 +0000">
     <title lang="zh">英國烘焙大賽 第17季第7集 -無添加派對週</title>
-  </programme>
-  <programme channel="nowtv.axn" start="20261215233500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">海狼特警: 起源 第2季第17集 -Rule 13</title>
   </programme>
   <programme channel="nowtv.axn" start="20261216002000 +0000" stop="20261216011500 +0000">
     <title lang="zh">哈德遜與華斯 第7季第6集 -Bee-Deviled</title>
@@ -141813,9 +140939,6 @@
   <programme channel="nowtv.hits" start="20261217140000 +0000" stop="20261217150000 +0000">
     <title lang="zh">法網遊龍：特案組 第13季第8集 -合理推測</title>
   </programme>
-  <programme channel="nowtv.rock.entertainment" start="20261215233000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">偷天任務: 救贖 第1季第3集 -河上浮沉任務</title>
-  </programme>
   <programme channel="nowtv.rock.entertainment" start="20261216002000 +0000" stop="20261216011000 +0000">
     <title lang="zh">偷天任務: 救贖 第1季第4集 -高塔任務</title>
   </programme>
@@ -142070,12 +141193,6 @@
   </programme>
   <programme channel="nowtv.cti.asia.channel" start="20261217140000 +0000" stop="20261217150000 +0000">
     <title lang="zh">小明星大跟班</title>
-  </programme>
-  <programme channel="nowtv.shenzhen.tv" start="20261215233500 +0000" stop="20261216000500 +0000">
-    <title lang="zh">深視新聞</title>
-  </programme>
-  <programme channel="nowtv.shenzhen.tv" start="20261216000500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">科創最前沿</title>
   </programme>
   <programme channel="nowtv.shenzhen.tv" start="20261216002000 +0000" stop="20261216003000 +0000">
     <title lang="zh">灣區財經</title>
@@ -142628,9 +141745,6 @@
   </programme>
   <programme channel="nowtv.cctv.4" start="20261217150000 +0000" stop="20261217155000 +0000">
     <title lang="zh">電視劇</title>
-  </programme>
-  <programme channel="nowtv.gba.satellite.tv" start="20261216000000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">笑口組</title>
   </programme>
   <programme channel="nowtv.gba.satellite.tv" start="20261216001500 +0000" stop="20261216010500 +0000">
     <title lang="zh">城事特搜</title>
@@ -145233,9 +144347,6 @@
   <programme channel="nowtv.now.sports.652" start="20261217120000 +0000" stop="20261217140000 +0000">
     <title lang="zh">請留意下場播映賽事</title>
   </programme>
-  <programme channel="nowtv.now668" start="20261215230000 +0000" stop="20261216000500 +0000">
-    <title lang="zh">早着先機 第29集</title>
-  </programme>
   <programme channel="nowtv.now668" start="20261216000500 +0000" stop="20261216011000 +0000">
     <title lang="zh">早着先機 第29集</title>
   </programme>
@@ -145364,12 +144475,6 @@
   </programme>
   <programme channel="nowtv.now668" start="20261217150000 +0000" stop="20261217155500 +0000">
     <title lang="zh">賽後你點睇 第29集</title>
-  </programme>
-  <programme channel="hoy77" start="20261216000000 +0000" stop="20261216002500 +0000">
-    <title lang="zh">Cable早晨</title>
-  </programme>
-  <programme channel="hoy78.HOY.Infotainment" start="20261216000000 +0000" stop="20261216002500 +0000">
-    <title lang="zh">Cable 早晨</title>
   </programme>
   <programme channel="hoy77" start="20261216002500 +0000" stop="20261216003000 +0000">
     <title lang="zh">走過2026</title>
@@ -146014,10 +145119,6 @@
   <programme channel="hoy77" start="20261217153000 +0000" stop="20261217154500 +0000">
     <title lang="zh">HOY娛樂</title>
   </programme>
-  <programme channel="RTHKTV31.hk" start="20261215233500 +0000" stop="20261216000500 +0000">
-    <title lang="zh">灣區全媒睇</title>
-    <desc>第一千三百一十二集</desc>
-  </programme>
   <programme channel="RTHKTV31.hk" start="20261216000500 +0000" stop="20261216003000 +0000">
     <title lang="zh">凝聚香港</title>
     <desc>第一千一百七十二集</desc>
@@ -146077,13 +145178,6 @@
   <programme channel="RTHKTV31.hk" start="20261216063000 +0000" stop="20261216073000 +0000">
     <title lang="zh">故鄉，別來無恙</title>
     <desc>第七集：董家希在劇場工作得到認同</desc>
-  </programme>
-  <programme channel="RTHKTV32.hk" start="20261216000000 +0000" stop="20261216001000 +0000">
-    <title lang="zh">新聞簡報</title>
-  </programme>
-  <programme channel="RTHKTV32.hk" start="20261216001000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">生活．健康．資訊</title>
-    <desc>生活．健康．資訊</desc>
   </programme>
   <programme channel="RTHKTV32.hk" start="20261216002000 +0000" stop="20261216003000 +0000">
     <title lang="zh">國寶時刻</title>
@@ -146167,9 +145261,6 @@
   <programme channel="RTHKTV32.hk" start="20261216070000 +0000" stop="20261216073000 +0000">
     <title lang="zh">大局觀</title>
     <desc>深港聯動</desc>
-  </programme>
-  <programme channel="RTHKTV33.hk" start="20261215232100 +0000" stop="20261216001600 +0000">
-    <title lang="zh">兵自風中來 20</title>
   </programme>
   <programme channel="RTHKTV33.hk" start="20261216001600 +0000" stop="20261216004600 +0000">
     <title lang="zh">門楣之上</title>
@@ -146275,9 +145366,6 @@
   </programme>
   <programme channel="RTHKTV34.hk" start="20261216073000 +0000" stop="20261216075700 +0000">
     <title lang="zh">非洲面孔-生命浪潮：桑給巴爾海藻之死</title>
-  </programme>
-  <programme channel="RTHKTV35.hk" start="20261216000000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">The World Today</title>
   </programme>
   <programme channel="RTHKTV35.hk" start="20261216001500 +0000" stop="20261216010000 +0000">
     <title lang="zh">Global Business</title>
@@ -147323,10 +146411,6 @@
     <title lang="zh">SUPER九點半神劇 - 武則天 58 粵普</title>
     <desc>劉氏依媚娘計劃服毒嫁禍王皇后，卻因李忠說出真相而失敗李治目睹媚娘與李恪共舞，誤會二人有情，妒意更深</desc>
   </programme>
-  <programme channel="mytvsuper.super獎門人" start="20261215235100 +0000" stop="20261216001300 +0000">
-    <title lang="zh">遊戲天王 8</title>
-    <desc>E02為節目擔任嘉賓，不知天高地厚的Otto斗膽轉動主持林曉峰專用的猜垃圾轉盤，對方自然不會放過他Eddie在擺尾王要寫出無綫電視的綫字，蘭茜親身為他開光，會否有助他想出正確寫法？陳敏之在吹毛王把羽毛吹離跑道，最後羽毛更被吳家樂變走蠟燭王環節，長期戴墨鏡出現的Eddie以真面目示人，必會帶來驚喜弱不禁風的趙學而成為人肉夾波波機，會否成為第一位空手而回的嘉賓呢？</desc>
-  </programme>
   <programme channel="mytvsuper.super獎門人" start="20261216001300 +0000" stop="20261216005800 +0000">
     <title lang="zh">我愛香港 11</title>
     <desc>陳豪與田蕊妮分率屯門隊與葵青隊玩遊戲，雙方成員包括胡定欣羅蘭姐；蔣志光馬蹄露等視帝視后出馬，在有姿勢有實際傳達答案事半功倍；還有隊員模仿坐在按摩椅的舒爽表情，觀眾看得笑不攏嘴！</desc>
@@ -147618,10 +146702,6 @@
   <programme channel="mytvsuper.super獎門人" start="20261217150500 +0000" stop="20261217155000 +0000">
     <title lang="zh">我愛香港 12</title>
     <desc>李克勤帶領陳凱琳胡諾言等上水隊友出戰；西貢隊則有毛舜筠黎耀祥聯同八時入席一眾手足陳國邦馬貫東等接招遊戲中，克勤面對兩難的處境，可否化險為夷？祥仔形體演繹含笑半步釘，全場鼓掌！</desc>
-  </programme>
-  <programme channel="mytvsuper.觀眾票選追劇馬拉松" start="20261215235300 +0000" stop="20261216001600 +0000">
-    <title lang="zh">愛．回家之開心速遞 1947</title>
-    <desc>道德之前在偏遠地區購置了一幅土地，一直無法賣出，卻要繳納差餉及地租，加重了其經濟負擔，唯有盡量節省開支道德與容儀的結婚紀念日將至，道德要為籌備慶祝事宜大破慳囊，幸而獲鐵面陳免費送贈酒店的豪華晚餐禮券另一方面，道德有腰患問題，剛來學校醫療室替工的周姑娘邀請道德前往她的家中，答應免費為道德作治療道德萬萬沒想到，那些免費的著數竟會令他得不償失</desc>
   </programme>
   <programme channel="mytvsuper.觀眾票選追劇馬拉松" start="20261216001600 +0000" stop="20261216003900 +0000">
     <title lang="zh">愛．回家之開心速遞 1948</title>
@@ -148039,10 +147119,6 @@
     <title lang="zh">愛．回家之開心速遞 1958</title>
     <desc>Elaine違反公司的規定遭客人投訴，此事驚動力蓮Elaine被力蓮處罰，更要從女裝部調到電器部工作，無法扮靚的日子令她大感痛苦Andy設法幫Elaine內部調職，終讓她成為行政部一員，並趁機向Elaine展示自己身為行政部第二把交椅的權勢，提升他於Elaine心目中的地位Elaine與Andy朝夕共對，關係如膠似漆，怎料她竟突然提出分手</desc>
   </programme>
-  <programme channel="mytvsuper.super識食" start="20261215235100 +0000" stop="20261216001300 +0000">
-    <title lang="zh">小滋女孩 11</title>
-    <desc>作為閨蜜，女孩子一定少不了大吃大喝的私密地點大安區一間堅持用天然食材的小店，餐點別出心裁，以油脂少的穀飼豬入饌由老房子改建的食肆，採用台灣在地小農的食材，腐乳蛋沙拉鮮蔬三明治清爽健康身處101大樓旁的時尚酒店餐廳，主持一邊隨意打卡，一邊品嚐超可愛的小101造型香檳塔！置身比利時人主理的甜品店，招牌比利時巧克力蛋糕不得不試！主持享用高貴但價錢不貴的法式大餐，推介石斑魚佐青梅醬</desc>
-  </programme>
   <programme channel="mytvsuper.super識食" start="20261216001300 +0000" stop="20261216003500 +0000">
     <title lang="zh">小滋女孩 12</title>
     <desc>今集兩位小滋女孩要公開台北饕客的私藏秘笈內湖區有台灣唯一一間的熟成牛肉麵店，招牌牛三寶湯汁濃郁甘甜客人在日式串燒店的吧台上選中是日新鮮食材後，直接料理送到口中內湖區有海鮮控不能錯過供應高價海鮮食材的火鍋餐廳有專售雞料理的串燒店嚴選台灣本土食材，雞上心值得推介有餐廳酒吧主打日本和美國融合菜式，入口即化的鰭邊肉握和超脆軟殼蟹壽司是不錯之選</desc>
@@ -148342,10 +147418,6 @@
   <programme channel="mytvsuper.super識食" start="20261217152600 +0000" stop="20261217154800 +0000">
     <title lang="zh">小滋女孩 14</title>
     <desc>作為閨蜜，女孩子一定少不了大吃大喝的私密地點大安區一間堅持用天然食材的小店，餐點別出心裁，以油脂少的穀飼豬入饌由老房子改建的食肆，採用台灣在地小農的食材，腐乳蛋沙拉鮮蔬三明治清爽健康身處101大樓旁的時尚酒店餐廳，主持一邊隨意打卡，一邊品嚐超可愛的小101造型香檳塔！置身比利時人主理的甜品店，招牌比利時巧克力蛋糕不得不試！主持享用高貴但價錢不貴的法式大餐，推介石斑魚佐青梅醬</desc>
-  </programme>
-  <programme channel="mytvsuper.super.fun" start="20261215235100 +0000" stop="20261216001200 +0000">
-    <title lang="zh">嫁到這世界邊端2 4</title>
-    <desc>為了愛情無私付出，可以去到幾盡？港女毛毛24歲失婚育有一女的過去，嚇退不少追求者，直至在交友網站遇上修讀設計的瑞典大學生Johan，旋即譜出異地戀曲Johan帶着廿萬旅費來港尋愛，決心留港追逐設計夢毛毛更答應裸婚，讓他獲得居留權但婚後十二年，丈夫長期失業，毛毛獨力撐起頭家，箇中辛酸有苦自知！是甚麼令她不離不棄支持愛郎？毛毛如今苦盡甘來，已隨丈夫返回瑞典當少奶奶，兩口子還補拍婚紗照大曬恩愛！</desc>
   </programme>
   <programme channel="mytvsuper.super.fun" start="20261216001200 +0000" stop="20261216003500 +0000">
     <title lang="zh">粵講粵鬼 2</title>
@@ -148858,10 +147930,6 @@
     <title lang="zh">一九九七年勁歌金曲第四季季選 1</title>
     <desc>本季季選候選歌曲多達41首，而得獎歌曲只有13首，分別是郭富城戰場上的快樂聖誕鄭伊健全城效應陳潔儀等了又等陳曉東心的接觸謝霆鋒無聲仿有聲劉德華真生命許志安星河感覺楊千嬅手信彭羚變王菲我也不想這樣鄭秀文親密關係黎明你令愛了不起及張學友陳嘉露花與琴的流星；眾歌星除演繹得獎歌曲之外，亦會大玩遊戲而今季傑出新人獎為紀炎炎</desc>
   </programme>
-  <programme channel="mytvsuper.super驚" start="20261215235300 +0000" stop="20261216001600 +0000">
-    <title lang="zh">兄弟幫:踏上靈異之路 248</title>
-    <desc>殯儀題材小說作家梁鳳縈原本是報章副刊記者，到底她如何踏上這靈異創作之路？鳳縈直言自己雖然害怕靈異事件，但卻又充滿好奇心，當年由報紙旅遊版轉往靈異版，實非其所願，到底有甚麼苦衷？她要親身進行靈探，第一次經歷有多可怕？在進行靈探時又有甚麼需要注意？其後在台灣與司徒法正師傅親眼目睹懷疑是靈體的東西，第一次親眼目睹靈體有甚麼感受？因工作關係變得更有膽色，莫非已經見怪不怪？</desc>
-  </programme>
   <programme channel="mytvsuper.super驚" start="20261216001600 +0000" stop="20261216005900 +0000">
     <title lang="zh">直播靈接觸 Sr. 3 27</title>
     <desc>資深藝人謝雪心演出粵劇經驗豐富，也遇過不少詭異經歷在戲棚後台更換戲服時疑撞正靈體，及後即發高燒出外登台入住酒店，半夜驚遇鬼敲窗耍水袖等恐怖畫面孤身望着愛琴海練聲，忽被多隻大狗圍住，細看下發現牠們瞪着其身後？心姐亦引述某前輩踏台板演出審案情節，拍打驚堂木時怪風吹起，飾犯人的花旦隨即出現異樣，更道出遇害冤情思浩另憶述赴馬來西亞拍攝節目，碰上亡魂申冤之事；還有升降機遇已故雀友約牌局的異聞</desc>
@@ -149179,10 +148247,6 @@
   <programme channel="mytvsuper.super驚" start="20261217153400 +0000" stop="20261217155700 +0000">
     <title lang="zh">兄弟幫:數字占卜 254</title>
     <desc>Bob與Jin請來精通數字占卜法的美女趙彤，為大家簡介這套占卜法原來數字占卜源自易經，主要是利用個人的出生年月日，身份證號碼電話號碼及車牌號碼等多組數字計算運程趙彤何以會對數字占卜發生興趣而赴台學藝？兩岸三地的身份證號碼結構都不盡相同，她在計算運程時又需要作甚麼調整？洞悉別人的命運有時也會帶來尷尬，是怎麼一回事？趙彤還會為Bob和Jin占算運程，到底有多準繩？</desc>
-  </programme>
-  <programme channel="mytvsuper.super煲劇" start="20261215234900 +0000" stop="20261216001300 +0000">
-    <title lang="zh">愛生事家庭 9</title>
-    <desc>劉明與少堂返學途中，少堂說肚餓，劉明不惜跑過對面馬路，買橙回來給少堂吃，少堂感動不已少堂回校後，上作文課，少堂把早上之感受寫下來，竟然與朱自清的背影相同，老師認為少堂抄襲，向劉明投訴，劉明因此教訓少堂一頓少堂受冤枉，又得不到家人的信任，心情抑鬱，劉明等擔心少堂會因而自閉，憂心不已，阿寶獻計，眾人佈局，欲助少堂回復自信，但少堂實在太戇直，令眾人計劃失敗，劉明忍不住責罵少堂</desc>
   </programme>
   <programme channel="mytvsuper.super煲劇" start="20261216001300 +0000" stop="20261216003300 +0000">
     <title lang="zh">男親女愛 100</title>
@@ -149608,10 +148672,6 @@
     <title lang="zh">愛生事家庭 11</title>
     <desc>少斑與眾女同學談暗戀對象，莊莉莉言語間暗示對象是劉明，被眾同學嘲笑少斑回家，將莉莉暗戀劉明一事告知家人，各人俱當是笑話，一笑置之，獨劉明心中泛起漣漪翌日，劉明上課時，果發現莉莉不時痴痴地注視他，劉明大感失措，心中更認定莉莉一定是真的暗戀他，但原來莉莉只是因為劉明樣貌似她行船的爸爸，所以對他有親切感而已劉明自以為被女學生暗戀，大感煩惱，向家人求助，眾人決定在莉莉面前上演一齣好戲！</desc>
   </programme>
-  <programme channel="mytvsuper.super亞視劇" start="20261215233000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">雪花神劍 7</title>
-    <desc>羅玄在煉丹房鑽研血龜症藥方，時而聶小鳳誕下孿生女嬰羅玄洞悉小鳳偷偷練功以天蠶絲封鎖其琵琶骨，禁制她習武小鳳棄女兒不顧偷走，卻誤中陷阱幸得萬天成相救小鳳誣蔑羅玄因怕名聲盡毀將其軟禁，天成半信半疑</desc>
-  </programme>
   <programme channel="mytvsuper.super亞視劇" start="20261216001500 +0000" stop="20261216005800 +0000">
     <title lang="zh">碧血青天楊家將 25</title>
     <desc>仁宗中毒，昏迷不醒靈兒誤會文廣出賣她，拒救仁宗，包拯向她曉以大義，靈兒把黑水神宮令牌交給展昭，向青妍換取解藥仁宗醒後感悔意，相約青妍和靈兒相見太師擔心龐妃地位不保，設計暗殺青妍母女，靈兒傷重</desc>
@@ -149819,14 +148879,6 @@
   <programme channel="mytvsuper.super亞視劇" start="20261217143300 +0000" stop="20261217152000 +0000">
     <title lang="zh">仙鶴神針 4</title>
     <desc>君武與青鸞使計揭穿飛鳳的謊言後，二人往冰火島途中，遇上白雲飛及玉簫仙子，四人結伴上路玄清率眾尋歸元秘笈，朋海設陷阱暗算眾人君武遇險，得曹雄相救，二人結拜為兄弟雲飛奪得秘笈，卻與君武困於洞內</desc>
-  </programme>
-  <programme channel="mytvsuper.真情super煲" start="20261215234400 +0000" stop="20261216000500 +0000">
-    <title lang="zh">真情 702</title>
-    <desc>容姨清晨到大嶼山替子浩向大佛求福，在長梯三步一跪又五體投地式禱告，阿家等十分痛心容姨求得下下簽，說家人有血光之災她們在廟內碰上齡高一家來祈福，容姨下跪道歉阿瓊和亞萊也相對無言眾人在碼頭等候渡輪，各懷心事子浩對小敏假稱已殺死亞南，令她傷痛欲絕，子浩趁機要求與小敏復合，更欲強暴她，小敏掙扎時抓傷了子浩，被推落地而感肚痛，兩腳間有血流出，更望子浩成全她和亞南生死與共，子浩著急地抱起她找診所，在路上截車求載他倆一程，他此刻心急如焚，恐怕小敏流產，有生命危險</desc>
-  </programme>
-  <programme channel="mytvsuper.真情super煲" start="20261216000500 +0000" stop="20261216002500 +0000">
-    <title lang="zh">真情 697</title>
-    <desc>小敏夢中浮現出與子浩一起的片段而驚醒，恐怕子浩會傷害亞南，亞南反勸她無需憂心阿海等正準備往上海了解子浩的情況，清華到李家接他們往機場出門前，清華接到電話通知他子浩已逃脫，他們因此無需北上，容姨卻加倍擔心子浩投靠手下及舊同學阿森，請他代安排赴台灣及將公司資金套現齡高等接亞萊出院，阿瓊再因要陪伴容姨而缺席子浩乘船欲赴台灣，船家卻因超載而不肯開船，要求有錢的才可留下，子浩這時方發現袋中全是白紙船隻在大海中遇上公安船，形勢危急，子浩跳海逃亡</desc>
   </programme>
   <programme channel="mytvsuper.真情super煲" start="20261216002500 +0000" stop="20261216004600 +0000">
     <title lang="zh">真情 698</title>
@@ -150703,9 +149755,6 @@
   <programme channel="mytvsuper.黃金翡翠台" start="20261217142000 +0000" stop="20261217151000 +0000">
     <title lang="zh">秋瑾 數碼修復版 13 粵</title>
     <desc>秋瑾到達日本，找到宿舍，但一班中國學生吳樾等對秋瑾卻存有敵視態度，只有胡適南較為友善吳樾等卻欲陷害胡適南將他趕離宿舍，卻為秋瑾識穿，二人更為不和，此時秋瑾卻意外地重遇林寬逸之前往日本找秋瑾，翠鳳苦苦哀求逸之留下，但逸之心意已決逸之到達日本後，進入秋瑾就讀之學校讀書，適逢秋瑾正與馮自由競爭中國學生會主席，二人票數相同，逸之投馮自由一票，使馮自由當選逸之與繁子來往頻密，秋瑾恐逸之欲欺騙繁子，往找逸之，要逸之停止與繁子來往，並要他立即退學逸之胸有成竹，依言退學</desc>
-  </programme>
-  <programme channel="mytvsuper.翡翠台" start="20261215234500 +0000" stop="20261216001000 +0000">
-    <title lang="zh">香港早晨粵 及 交通消息粵</title>
   </programme>
   <programme channel="mytvsuper.翡翠台" start="20261216001000 +0000" stop="20261216004000 +0000">
     <title lang="zh">香港早晨粵 及 交通消息粵</title>
@@ -152845,14 +151894,6 @@
     <title lang="zh">娛樂新聞報道粵</title>
     <desc>每晚緊貼香港娛樂圈的消息，以至世界各地的影視娛樂新聞，報道藝人最新動態劇集和電影宣傳演唱會精華頒獎禮盛況等，甚至遠赴外地採訪娛樂盛事追蹤各地影星，專訪觀眾熟悉的歌影視紅人，讓大家瞬間掌握影視娛樂圈的動態和最新消息</desc>
   </programme>
-  <programme channel="mytvsuper.戲曲台" start="20261215235100 +0000" stop="20261216000900 +0000">
-    <title lang="zh">追夫 羅家英,李寶瑩</title>
-    <desc>折子戲名為追夫，主要演員有羅家英李寶瑩，剪輯自1979年的歡樂滿東華</desc>
-  </programme>
-  <programme channel="mytvsuper.戲曲台" start="20261216000900 +0000" stop="20261216002500 +0000">
-    <title lang="zh">山伯臨終 鄭少秋</title>
-    <desc>折子戲名為山伯臨終，主要演員有鄭少秋，剪輯自1979年的歡樂滿東華</desc>
-  </programme>
   <programme channel="mytvsuper.戲曲台" start="20261216002500 +0000" stop="20261216004700 +0000">
     <title lang="zh">降伏美人心 梁醒波,李香琴</title>
     <desc>折子戲名為降伏美人心，主要演員有梁醒波李香琴阮兆輝，剪輯自1978年的歡樂今宵賀台慶</desc>
@@ -153669,13 +152710,6 @@
     <title lang="zh">紫釵記之劍合釵圓 周慧敏,伍衛國</title>
     <desc>折子戲名為劍合釵圓，屬於紫釵記的其中一折，主要演員有周慧敏伍衛國，剪輯自1992年的歡樂今宵</desc>
   </programme>
-  <programme channel="mytvsuper.super.kids.channel" start="20261215234800 +0000" stop="20261216000200 +0000">
-    <title lang="zh">可愛巧虎島 第13季 54 粵</title>
-  </programme>
-  <programme channel="mytvsuper.super.kids.channel" start="20261216000200 +0000" stop="20261216002700 +0000">
-    <title lang="zh">Hands Up 1027 粵</title>
-    <desc>甜品公主做好一些冬甩，來歡迎到訪奇幻甜品城堡的小助手，但正正因為用上了部份奇幻食材，故希望他們可幫忙重新收集四位小助手先後踏進果園摘水果，都較喜愛挑戰從下方避開障礙物，可是這條路線卻是不容易通過的！啫喱隊顧此失彼，既要小心屁股觸碰到鈴鐺，又要怕額頭直接撞到障礙物，引致最終未能於限時內完成任務地壺遊戲，布甸隊輕輕一推就成功收集香芋雪糕，其後卻連番失手，還有可能收集到較遠的啤梨嗎？</desc>
-  </programme>
   <programme channel="mytvsuper.super.kids.channel" start="20261216002700 +0000" stop="20261216005300 +0000">
     <title lang="zh">櫻桃小丸子 1380 粵日</title>
     <desc>小丸子和小玉應小渚邀請去她家一起造書籤，在場的還有冬田與前田，幸好結果比小丸子想像中愉快小丸子看見花輪罕有地發呆，細問之下得知他希望再與媽媽一起造花冠，但這願望卻不容易實現</desc>
@@ -154124,26 +153158,6 @@
   <programme channel="mytvsuper.super.kids.channel" start="20261217152800 +0000" stop="20261217155500 +0000">
     <title lang="zh">忍者亂太郎 16 粵日</title>
     <desc>校長被大壺蓋著頭部無法脫下，卻為了面子而謊稱是為了修煉小丸跟小松田去他哥哥的扇子店做兼職，豈料小松田的哥哥被毒菇忍者擄走了山田老師回家探望妻子,卻把原定帶回去的手信遺下了在飯堂</desc>
-  </programme>
-  <programme channel="mytvsuper.zoomoo" start="20261216000000 +0000" stop="20261216000500 +0000">
-    <title lang="zh">動物ABC 5</title>
-    <desc>誰在那裡?閃電剛發現了另一隻很棒的生物,他可以把牠收錄到自己的動物字母表中!</desc>
-  </programme>
-  <programme channel="mytvsuper.zoomoo" start="20261216000500 +0000" stop="20261216001000 +0000">
-    <title lang="zh">動物ABC 6</title>
-    <desc>誰在那裡?閃電剛發現了另一隻很棒的生物,他可以把牠收錄到自己的動物字母表中!</desc>
-  </programme>
-  <programme channel="mytvsuper.zoomoo" start="20261216001000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">動物ABC 7</title>
-    <desc>誰在那裡?閃電剛發現了另一隻很棒的生物,他可以把牠收錄到自己的動物字母表中!</desc>
-  </programme>
-  <programme channel="mytvsuper.zoomoo" start="20261216001500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">聲聲相識 75</title>
-    <desc>奧寶寶擁有世上最嘈雜的睡房.在裡面睡覺的時候,神奇的動物卻在外面發出一些非常奇怪的聲音.你能幫助奧寶寶找出是誰發出如此可怕的噪音嗎?</desc>
-  </programme>
-  <programme channel="mytvsuper.zoomoo" start="20261216002000 +0000" stop="20261216002500 +0000">
-    <title lang="zh">聲聲相識 77</title>
-    <desc>奧寶寶擁有世上最嘈雜的睡房.在裡面睡覺的時候,神奇的動物卻在外面發出一些非常奇怪的聲音.你能幫助奧寶寶找出是誰發出如此可怕的噪音嗎?</desc>
   </programme>
   <programme channel="mytvsuper.zoomoo" start="20261216002500 +0000" stop="20261216003000 +0000">
     <title lang="zh">聲聲相識 78</title>
@@ -155169,10 +154183,6 @@
     <title lang="zh">小毛孩動腦筋1 18</title>
     <desc>在小毛孩動腦筋考驗你的動物知識- 一個獨一無二的遊戲節目!</desc>
   </programme>
-  <programme channel="mytvsuper.nickelodeon" start="20261215235500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">長尾豹馬修一家親 英普</title>
-    <desc>萬聖節電影之夜發生了帶有靈異色彩的插曲,因為長尾豹們被朋友們誤認為是幽靈.市長和母親來到公園時發現既混亂又骯髒,蘿莎因此被市長開除了.</desc>
-  </programme>
   <programme channel="mytvsuper.nickelodeon" start="20261216002000 +0000" stop="20261216004500 +0000">
     <title lang="zh">The Patrick Star Show</title>
     <desc>Not realizing what day it is, the Star family plans a summer beach day on Christmas, then arrives to find the beach frozen. When the family all ends up stuck inside their snowbound home, since its too late for them to buy gifts, they share Christmas stor</desc>
@@ -155628,10 +154638,6 @@
   <programme channel="mytvsuper.nickelodeon" start="20261217151500 +0000" stop="20261217154000 +0000">
     <title lang="zh">長尾豹馬修一家親 英普</title>
     <desc>潔德和米卡想盡辦法要帶長尾豹們去公園,卻一直受到蘿莎阻擋,讓他們不得不找別的方法進去.  馬塞趁沒人在家時,偷偷跑進茶壺塔,長尾豹讓他嚇了一大跳.</desc>
-  </programme>
-  <programme channel="mytvsuper.nick.jr" start="20261216000000 +0000" stop="20261216002500 +0000">
-    <title lang="zh">Paw Patrol</title>
-    <desc>Skye, Liberty, Everest and Ranger Aspen head off on a road trip in the Adventure RV to attend a desert concert by their favorite Pop Star, Sierra Sparkle.  Theres a new Meditation Dome in Adventure</desc>
   </programme>
   <programme channel="mytvsuper.nick.jr" start="20261216002500 +0000" stop="20261216005000 +0000">
     <title lang="zh">Paw Patrol</title>
@@ -156244,10 +155250,6 @@
     <title lang="zh">一點靈犀化彩虹</title>
     <desc>漢成帝鍾情民女姚緯青，封她為后青誕下太子，太后卻命王玉章刺殺太子章妻乃青的繼母，她得悉後決犠牲親兒與太子對調青被誣衊與御醫有染，被逼投河，幸不死太子長大與母相認章悔悟助帝除奸，青一家終團聚</desc>
   </programme>
-  <programme channel="mytvsuper.thrill" start="20261215224000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">The Ice Cream Truck</title>
-    <desc>全職媽媽Mary因丈夫調職,獨自提前搬入美國南方新居打點一切小鎮的寧靜雖令她愜意,怪事卻接連發生,多名年輕人相繼離奇失蹤每當黃昏,一輛老舊冰淇淋車便會響起歡快的童謠Mary震驚地發現,看似溫文儒..</desc>
-  </programme>
   <programme channel="mytvsuper.thrill" start="20261216001500 +0000" stop="20261216015000 +0000">
     <title lang="zh">Red Rain AKA Love Rain</title>
     <desc>富二代Gab遭父母斷絕經濟支援,被迫在深夜便利店打工暴雨夜,一名渾身濕透的白衣女子走入店中,Gab正欲上前慰問,女子卻如煙霧般憑空消失自那夜起,Gab噩夢纏身,精神瀕臨崩潰為求自救,他開始追查神..</desc>
@@ -156347,10 +155349,6 @@
   <programme channel="mytvsuper.thrill" start="20261217130000 +0000" stop="20261217143000 +0000">
     <title lang="zh">Rooftop</title>
     <desc>幾位朋友邀請保羅參加在學校天台舉行的秘密派對當保羅因一場惡作劇而意外身亡時,這群朋友決定隱瞞此事,並承諾會永遠保密保羅誓要復仇,並變成厲鬼把他們嚇翻,讓他們為自己的行為負責</desc>
-  </programme>
-  <programme channel="mytvsuper.天映經典頻道" start="20261215222500 +0000" stop="20261216001000 +0000">
-    <title lang="zh">江山美人</title>
-    <desc>正德皇帝江南遇李鳳,兩人互生情愫.臨別前正德聲言回京後會立即迎娶李鳳.一年後,當他派人接李鳳回宮時,她已病重,無法承受長途跋涉.雖然最終及時趕到,卻在心愛之人的懷裡離世</desc>
   </programme>
   <programme channel="mytvsuper.天映經典頻道" start="20261216001000 +0000" stop="20261216015000 +0000">
     <title lang="zh">黑鷹</title>
@@ -156796,10 +155794,6 @@
     <title lang="zh">水怪2黑木林</title>
     <desc>弟弟杜家豪在上水鎮被水猴子殘殺,民國女法醫清伶為了探尋真相便前往上水鎮探尋原因在這詭異的村莊,關於水猴子復仇的詛咒接二連三發生清伶携槍勇闖水怪禁地黑木林,而她力憑科學文明剷除水猴子的封建迷信,..</desc>
   </programme>
-  <programme channel="mytvsuper.kix" start="20261215223500 +0000" stop="20261216002000 +0000">
-    <title lang="zh">黑白潛行</title>
-    <desc>警校生阿山奉命臥底監獄,接近犯罪集團二把手阿天,暗中搜集其犯罪證據阿天出獄後,阿山協助他以鐵血手段一路廝殺,最終登上社團話事人之位然而,阿山頻繁與警方接觸的行跡逐漸敗露,臥底身份被社團識破,瞬間陷..</desc>
-  </programme>
   <programme channel="mytvsuper.kix" start="20261216002000 +0000" stop="20261216013500 +0000">
     <title lang="zh">武松鬥殺西門慶</title>
     <desc>豪傑武松因揭發嫂子潘金蓮與西門慶的奸情而遭陷害,被迫刺配流放當得知兄長武大郎慘遭毒殺後,武松悲憤回鄉討回公道,卻發現官府貪贓枉法,拒絕嚴懲真兇面對黑白顛倒的世道,怒火中燒的武松決意血戰獅子樓,親手..</desc>
@@ -156919,10 +155913,6 @@
   <programme channel="mytvsuper.kix" start="20261217130000 +0000" stop="20261217144000 +0000">
     <title lang="zh">Night Walk</title>
     <desc>法蘭克與女友到中東旅行時,女友慘遭殺害,他更被誣陷為兇手入獄在死牢中結識一名獄友,並在對方暗中協助下策劃越獄,誓要揭開真相,將真正的兇手繩之以法然而,唯一的盟友卻在行動前夕離奇身亡,法蘭克唯有孤注..</desc>
-  </programme>
-  <programme channel="mytvsuper.love.nature.hd" start="20261215232000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">非洲視野 2</title>
-    <desc>納米比沙漠是最極端的地方,由冰洋到黃沙,需要驚人的堅韌和適應力才能生存,只有特別存在的少數能做到.由響尾蝰蛇到納米比沙漠甲蟲,每種動物都為求存而各顯神通.</desc>
   </programme>
   <programme channel="mytvsuper.love.nature.hd" start="20261216001500 +0000" stop="20261216011000 +0000">
     <title lang="zh">動物超感官 第一季 1 英普</title>
@@ -157099,10 +156089,6 @@
   <programme channel="mytvsuper.love.nature.hd" start="20261217144500 +0000" stop="20261217154000 +0000">
     <title lang="zh">野生動物急診室 6</title>
     <desc>跟隨獸醫蒂姆爭分奪秒地救治無尾熊艾希莉,並拜會一隻需要獸醫馬丁額外照顧的狐蝠,因為牠多了一隻手指.與獸醫艾米莉一起照顧遭遇車禍的袋鼠幼寶寶,並評估牠們的生存機會,然後慶祝50隻吸蜜鸚鵡重返野外.</desc>
-  </programme>
-  <programme channel="mytvsuper.love.nature.4k" start="20261215232000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">非洲視野 2</title>
-    <desc>納米比沙漠是最極端的地方,由冰洋到黃沙,需要驚人的堅韌和適應力才能生存,只有特別存在的少數能做到.由響尾蝰蛇到納米比沙漠甲蟲,每種動物都為求存而各顯神通.</desc>
   </programme>
   <programme channel="mytvsuper.love.nature.4k" start="20261216001500 +0000" stop="20261216011000 +0000">
     <title lang="zh">動物超感官 第一季 1 英普</title>
@@ -157471,10 +156457,6 @@
   <programme channel="mytvsuper.global.trekker" start="20261217151000 +0000" stop="20261217155500 +0000">
     <title lang="zh">成名之旅 7</title>
     <desc>訪問茱莉亞蘿勃茲所演的風月俏佳人服裝設計師瑪莉蓮凡斯傲氣蓋天製作人史蒂芬胡利荷里活報道的史葛芬伯格等人.</desc>
-  </programme>
-  <programme channel="mytvsuper.rock綜藝娛樂" start="20261215233000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">偷天任務:救贖 3</title>
-    <desc>偷天團隊Leverage對付了一名貪婪的河上賭場老闆,阻止他為了擴建計畫而推平紐奧良當地老居民的家園.</desc>
   </programme>
   <programme channel="mytvsuper.rock綜藝娛樂" start="20261216002000 +0000" stop="20261216011000 +0000">
     <title lang="zh">偷天任務:救贖 4</title>
@@ -158689,9 +157671,6 @@
   <programme channel="mytvsuper.france.24" start="20261217140000 +0000" stop="20261217150000 +0000">
     <title lang="zh">France 24 News</title>
   </programme>
-  <programme channel="mytvsuper.dw" start="20261216000000 +0000" stop="20261216000200 +0000">
-    <title lang="zh">DW News</title>
-  </programme>
   <programme channel="mytvsuper.dw" start="20261216000200 +0000" stop="20261216003000 +0000">
     <title lang="zh">The Day</title>
   </programme>
@@ -159798,15 +158777,6 @@
   <programme channel="mytvsuper.mytv.super直播足球7台" start="20261217100000 +0000" stop="20261217130000 +0000">
     <title lang="zh">暫時未有節目播映</title>
     <desc>暫時未有節目播映</desc>
-  </programme>
-  <programme channel="gdtv.广东珠江" start="20261215230000 +0000" stop="20261216000500 +0000">
-    <title lang="zh">今日关注重播</title>
-  </programme>
-  <programme channel="gdtv.广东民生" start="20261215230500 +0000" stop="20261216001500 +0000">
-    <title lang="zh">DV现场</title>
-  </programme>
-  <programme channel="gdtv.广东体育" start="20261215231330 +0000" stop="20261216001800 +0000">
-    <title lang="zh">重播亚运赛场:2026年亚运会选播0920之一女排14决赛中国vs越南</title>
   </programme>
   <programme channel="gdtv.广东卫视" start="20261215234700 +0000" stop="20261216005000 +0000">
     <title lang="zh">手枪队10</title>
@@ -161492,10 +160462,6 @@
     <title lang="zh">美食強人</title>
     <desc>Big Feast Duel</desc>
   </programme>
-  <programme channel="tvba-plusna.tvb.pearl.drama" start="20261215233000 +0000" stop="20261216002000 +0000">
-    <title lang="zh">回到三國</title>
-    <desc>Three Kingdoms RPG</desc>
-  </programme>
   <programme channel="tvba-plusna.tvb.pearl.drama" start="20261216002000 +0000" stop="20261216011500 +0000">
     <title lang="zh">寶寶大過天</title>
     <desc>Plan B</desc>
@@ -161671,9 +160637,6 @@
   <programme channel="tvba-plusna.tvb.pearl.drama" start="20261217143500 +0000" stop="20261217153000 +0000">
     <title lang="zh">誇世代</title>
     <desc>My Ages Apart</desc>
-  </programme>
-  <programme channel="tvb.kungfu" start="20261215233000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">翻生武林</title>
   </programme>
   <programme channel="tvb.kungfu" start="20261216001500 +0000" stop="20261216010000 +0000">
     <title lang="zh">飛虎3壯志英雄</title>
@@ -164815,9 +163778,6 @@
   <programme channel="charm.china.wuxingtiyu" start="20261216150000 +0000" stop="20261216154000 +0000">
     <title lang="zh">2026世界一级方程式锦标赛日本站大奖赛</title>
   </programme>
-  <programme channel="charm.china.dongfangcaijing" start="20261216000000 +0000" stop="20261216001500 +0000">
-    <title lang="zh">文化访谈录322</title>
-  </programme>
   <programme channel="charm.china.dongfangcaijing" start="20261216001500 +0000" stop="20261216003000 +0000">
     <title lang="zh">文化访谈录278</title>
   </programme>
@@ -164952,9 +163912,6 @@
   </programme>
   <programme channel="charm.china.dongfangcaijing" start="20261216152400 +0000" stop="20261216153000 +0000">
     <title lang="zh">外籍人士看浦东</title>
-  </programme>
-  <programme channel="charm.china.zhongguotianqi" start="20261216000000 +0000" stop="20261216001000 +0000">
-    <title lang="zh">气象科普短片晨味时节等</title>
   </programme>
   <programme channel="charm.china.zhongguotianqi" start="20261216001000 +0000" stop="20261216003000 +0000">
     <title lang="zh">气象服务时段节气茶</title>
@@ -165165,9 +164122,6 @@
   </programme>
   <programme channel="charm.china.kuailechuidiao" start="20261216131500 +0000" stop="20261216140000 +0000">
     <title lang="zh">垂钓学院深水细线冬钓鲫</title>
-  </programme>
-  <programme channel="charm.china.xinshijue" start="20261216000000 +0000" stop="20261216002300 +0000">
-    <title lang="zh">长城长城5融通</title>
   </programme>
   <programme channel="charm.china.xinshijue" start="20261216002300 +0000" stop="20261216002800 +0000">
     <title lang="zh">日食记酸菜酱大骨</title>
@@ -165943,10 +164897,6 @@
   <programme channel="charm.hami.靖天育樂台" start="20261217143000 +0000" stop="20261217150000 +0000">
     <title lang="zh">北海道深度之旅112普</title>
     <desc>類別: 綜合</desc>
-  </programme>
-  <programme channel="charm.hami.麥卡貝綜藝" start="20261215234000 +0000" stop="20261216001000 +0000">
-    <title lang="zh">野人Vlog07</title>
-    <desc>類別: 綜藝</desc>
   </programme>
   <programme channel="charm.hami.麥卡貝綜藝" start="20261216001000 +0000" stop="20261216004000 +0000">
     <title lang="zh">下班去吃飯24ft.熊仔</title>
@@ -169717,15 +168667,6 @@
     <title lang="zh">暫時未有節目播映</title>
     <desc>暫時未有節目播映</desc>
   </programme>
-  <programme channel="gdtv.广东珠江" start="20261217150500 +0000" stop="20261217160500 +0000">
-    <title lang="zh">王牌剧场:义海6</title>
-  </programme>
-  <programme channel="gdtv.广东民生" start="20261217145500 +0000" stop="20261217154500 +0000">
-    <title lang="zh">DV现场</title>
-  </programme>
-  <programme channel="gdtv.广东体育" start="20261217155530 +0000" stop="20261217164530 +0000">
-    <title lang="zh">重播点燃21城烟火2026粤超联赛全景回顾</title>
-  </programme>
   <programme channel="gdtv.广东卫视" start="20261217154500 +0000" stop="20261217163500 +0000">
     <title lang="zh">正义之战</title>
   </programme>
@@ -169740,6 +168681,15 @@
   </programme>
   <programme channel="gdtv.广东影视" start="20261217144500 +0000" stop="20261217162000 +0000">
     <title lang="zh">剧无霸经典剧场:雳剑37-39</title>
+  </programme>
+  <programme channel="gdtv.广东珠江" start="20261217150500 +0000" stop="20261217160500 +0000">
+    <title lang="zh">王牌剧场:义海6</title>
+  </programme>
+  <programme channel="gdtv.广东民生" start="20261217145500 +0000" stop="20261217154500 +0000">
+    <title lang="zh">DV现场</title>
+  </programme>
+  <programme channel="gdtv.广东体育" start="20261217155530 +0000" stop="20261217164530 +0000">
+    <title lang="zh">重播点燃21城烟火2026粤超联赛全景回顾</title>
   </programme>
   <programme channel="tvba-plusna.tvb1" start="20261217153000 +0000" stop="20261217160000 +0000">
     <title lang="zh">愛．回家之三代同糖</title>
@@ -169885,4 +168835,4 @@
     <title lang="zh">骰子時代：東京之王</title>
   </programme>
 </tv>
-<!-- Last processed: Wed Dec 16 12:02:31 PM CST 2026 -->
+<!-- Last processed: Wed Dec 16 12:28:05 PM CST 2026 -->
