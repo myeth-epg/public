@@ -63,10 +63,10 @@
 <channel id="pw.TW.年代新聞台.tbc" group-title="TW-I"><display-name lang="TW">[TW-I] 21 年代新聞台</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/年代新聞台.png"></icon></channel>
 <channel id="pw.TW.年代新聞台.tbc" group-title="TW-I"><display-name lang="TW">[TW-I] 21 年代新聞台 (a)</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/年代新聞台.png"></icon></channel>
 <channel id="pw.TW.年代新聞台.tbc" group-title="TW-I"><display-name lang="TW">[TW-I] 21 年代新聞台 (b)</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/年代新聞台.png"></icon></channel>
-<channel id="homeplus.緯來體育台.tbc" group-title="TW-I"><display-name lang="TW">[TW-I] 22 緯來體育台</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/緯來體育台.png"></icon></channel>
-<channel id="homeplus.緯來體育台.tbc" group-title="TW-I"><display-name lang="TW">[TW-I] 22 緯來體育台 (a)</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/緯來體育台.png"></icon></channel>
-<channel id="homeplus.緯來體育台.tbc" group-title="TW-I"><display-name lang="TW">[TW-I] 22 緯來體育台 (b)</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/緯來體育台.png"></icon></channel>
-<channel id="homeplus.緯來體育台.tbc" group-title="TW-I"><display-name lang="TW">[TW-I] 22 緯來體育台 (c)</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/緯來體育台.png"></icon></channel>
+<channel id="homeplus.緯來體育台" group-title="TW-I"><display-name lang="TW">[TW-I] 22 緯來體育台</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/緯來體育台.png"></icon></channel>
+<channel id="homeplus.緯來體育台" group-title="TW-I"><display-name lang="TW">[TW-I] 22 緯來體育台 (a)</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/緯來體育台.png"></icon></channel>
+<channel id="homeplus.緯來體育台" group-title="TW-I"><display-name lang="TW">[TW-I] 22 緯來體育台 (b)</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/緯來體育台.png"></icon></channel>
+<channel id="homeplus.緯來體育台" group-title="TW-I"><display-name lang="TW">[TW-I] 22 homeplus.緯來體育台 (c)</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/homeplus.緯來體育台.png"></icon></channel>
 <channel id="homeplus.緯來育樂台" group-title="TW-I"><display-name lang="TW">[TW-I] 23 緯來育樂台</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/緯來育樂台.png"></icon></channel>
 <channel id="homeplus.緯來育樂台" group-title="TW-I"><display-name lang="TW">[TW-I] 23 緯來育樂台 (a)</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/緯來育樂台.png"></icon></channel>
 <channel id="homeplus.緯來育樂台" group-title="TW-I"><display-name lang="TW">[TW-I] 23 緯來育樂台 (b)</display-name><icon src="https://raw.githubusercontent.com/myeth-epg/icon/main/緯來育樂台.png"></icon></channel>
@@ -210776,5 +210776,117 @@
     <title lang="zh">2nd ODI: India v Sri Lanka One-Day International Cricket</title>
     <desc>Highlights from the second One Day International match between India and Sri Lanka, where professional cricket teams compete against each other.</desc>
   </programme>
+    <programme channel="homeplus.緯來體育台" start="20261217050000 +0000" stop="20261217052900 +0000">
+    <title lang="zh">2026-2027 NBA Daily第54集</title>
+    <desc>2026-2027 NBA Daily</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217052900 +0000" stop="20261217070900 +0000">
+    <title lang="zh">115學年度HBL高中籃球甲級聯賽 LIVE錦和高中VS三重商工第63集</title>
+    <desc>115學年度HBL高中籃球甲級聯賽 LIVE錦和高中VS三重商工</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217070900 +0000" stop="20261217084900 +0000">
+    <title lang="zh">115學年度HBL高中籃球甲級聯賽 LIVE能仁家商VS彰縣成功第64集</title>
+    <desc>115學年度HBL高中籃球甲級聯賽 LIVE能仁家商VS彰縣成功</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217084900 +0000" stop="20261217102900 +0000">
+    <title lang="zh">115學年度HBL高中籃球甲級聯賽 LIVE東泰高中VS基隆商工第65集</title>
+    <desc>115學年度HBL高中籃球甲級聯賽 LIVE東泰高中VS基隆商工</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217102900 +0000" stop="20261217120000 +0000">
+    <title lang="zh">115學年度HBL高中籃球甲級聯賽 LIVE南湖高中VS松山高中第66集</title>
+    <desc>115學年度HBL高中籃球甲級聯賽 LIVE南湖高中VS松山高中</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217120000 +0000" stop="20261217123000 +0000">
+    <title lang="zh">2026緯來運動STUDIO LIVE</title>
+    <desc>緯來運動STUDIO為您呈現最多元豐富精采的內容，讓您掌握世界體壇的第一手消息歡迎老朋友新朋友一同加入體育世界！</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217123000 +0000" stop="20261217130000 +0000">
+    <title lang="zh">2026-2027 NBA Daily第55集</title>
+    <desc>2026-2027 NBA Daily</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217130000 +0000" stop="20261217153000 +0000">
+    <title lang="zh">2026-2027 NBA籃球賽勇士VS溜馬第149集</title>
+    <desc>2026-2027 NBA籃球賽勇士VS溜馬</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217153000 +0000" stop="20261217160000 +0000">
+    <title lang="zh">2026緯來運動STUDIO</title>
+    <desc>緯來運動STUDIO為您呈現最多元豐富精采的內容，讓您掌握世界體壇的第一手消息歡迎老朋友新朋友一同加入體育世界！</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217160000 +0000" stop="20261217180000 +0000">
+    <title lang="zh">2026-2027 TPBL職業籃球戰神VS特攻-1217補賽第4集</title>
+    <desc>2026-2027 TPBL職業籃球戰神VS特攻-1217補賽</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217180000 +0000" stop="20261217183000 +0000">
+    <title lang="zh">2026緯來運動STUDIO</title>
+    <desc>緯來運動STUDIO為您呈現最多元豐富精采的內容，讓您掌握世界體壇的第一手消息歡迎老朋友新朋友一同加入體育世界！</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217183000 +0000" stop="20261217210000 +0000">
+    <title lang="zh">2026-2027 NBA籃球賽勇士VS騎士第137集</title>
+    <desc>2026-2027 NBA籃球賽勇士VS騎士</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217210000 +0000" stop="20261217213000 +0000">
+    <title lang="zh">2026-2027 NBA Daily第53集</title>
+    <desc>2026-2027 NBA Daily</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217213000 +0000" stop="20261217220000 +0000">
+    <title lang="zh">2026-2027 NBA Daily第54集</title>
+    <desc>2026-2027 NBA Daily</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217220000 +0000" stop="20261217223000 +0000">
+    <title lang="zh">2026-2027 NBA Daily第55集</title>
+    <desc>2026-2027 NBA Daily</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217223000 +0000" stop="20261217230000 +0000">
+    <title lang="zh">2026棒球週報第49集</title>
+    <desc>棒球週報將針對各種大型賽事推出不同類型的特別專題，深入球員私底下的生活與訓練，帶給觀眾更加新鮮有趣的內容</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217230000 +0000" stop="20261217233000 +0000">
+    <title lang="zh">2026緯來運動STUDIO</title>
+    <desc>緯來運動STUDIO為您呈現最多元豐富精采的內容，讓您掌握世界體壇的第一手消息歡迎老朋友新朋友一同加入體育世界！</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261217233000 +0000" stop="20261218000000 +0000">
+    <title lang="zh">2026-2027 NBA Daily第55集</title>
+    <desc>2026-2027 NBA Daily</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261218000000 +0000" stop="20261218023000 +0000">
+    <title lang="zh">2026-2027 NBA籃球賽 LIVE獨行俠VS七六人第152集</title>
+    <desc>2026-2027 NBA籃球賽 LIVE獨行俠VS七六人</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261218023000 +0000" stop="20261218050000 +0000">
+    <title lang="zh">2026-2027 NBA籃球賽勇士VS溜馬第149集</title>
+    <desc>2026-2027 NBA籃球賽勇士VS溜馬</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261218050000 +0000" stop="20261218052900 +0000">
+    <title lang="zh">2026-2027 NBA Daily第55集</title>
+    <desc>2026-2027 NBA Daily</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261218052900 +0000" stop="20261218070900 +0000">
+    <title lang="zh">115學年度HBL高中籃球甲級聯賽 LIVE三重商工VS基隆商工第69集</title>
+    <desc>115學年度HBL高中籃球甲級聯賽 LIVE三重商工VS基隆商工</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261218070900 +0000" stop="20261218084900 +0000">
+    <title lang="zh">115學年度HBL高中籃球甲級聯賽 LIVE彰縣成功VS松山高中第70集</title>
+    <desc>115學年度HBL高中籃球甲級聯賽 LIVE彰縣成功VS松山高中</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261218084900 +0000" stop="20261218102900 +0000">
+    <title lang="zh">115學年度HBL高中籃球甲級聯賽 LIVE南山高中VS東泰高中第71集</title>
+    <desc>115學年度HBL高中籃球甲級聯賽 LIVE南山高中VS東泰高中</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261218102900 +0000" stop="20261218120000 +0000">
+    <title lang="zh">115學年度HBL高中籃球甲級聯賽 LIVE光復高中VS南湖高中第72集</title>
+    <desc>115學年度HBL高中籃球甲級聯賽 LIVE光復高中VS南湖高中</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261218120000 +0000" stop="20261218123000 +0000">
+    <title lang="zh">2026緯來運動STUDIO LIVE</title>
+    <desc>緯來運動STUDIO為您呈現最多元豐富精采的內容，讓您掌握世界體壇的第一手消息歡迎老朋友新朋友一同加入體育世界！</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261218123000 +0000" stop="20261218130000 +0000">
+    <title lang="zh">2026-2027 NBA Daily第56集</title>
+    <desc>2026-2027 NBA Daily</desc>
+  </programme>
+  <programme channel="homeplus.緯來體育台" start="20261218130000 +0000" stop="20261218153000 +0000">
+    <title lang="zh">2026-2027 NBA籃球賽獨行俠VS七六人第152集</title>
+    <desc>2026-2027 NBA籃球賽獨行俠VS七六人</desc>
+  </programme>
+  
 </tv>
-<!-- Last processed: Thu Dec 17 05:20:59 PM CST 2026 -->
