@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- epg.d.xml built from epg.channels.D.xml + epg.aa.xml (dio.<channelname>) on 2026-12-26T23:45:52.905Z -->
+<!-- epg.d.xml built from epg.channels.D.xml + epg.aa.xml (dio.<channelname>) on 2026-12-27T00:53:47.459Z -->
 <tv>
 <channel id="dio.東森電影ʜᴅ" group-title="❤️ 喜愛"><display-name lang="TW">東森電影ʜᴅ</display-name><icon src="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/EBC3.png" /></channel>
 <channel id="dio.緯來電影ʜᴅ" group-title="❤️ 喜愛"><display-name lang="TW">緯來電影ʜᴅ</display-name><icon src="https://raw.githubusercontent.com/pgw308/TV/refs/heads/main/LOGO/緯來電影.png" /></channel>
@@ -61,10 +61,6 @@
 <channel id="dio.台視" group-title="❤️ 喜愛"><display-name lang="TW">台視</display-name><icon src="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TTV.png" /></channel>
 <channel id="dio.台視綜合" group-title="❤️ 喜愛"><display-name lang="TW">台視綜合</display-name><icon src="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TTV1.png" /></channel>
 <channel id="dio.台視新聞" group-title="❤️ 喜愛"><display-name lang="TW">台視新聞</display-name><icon src="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TTV2.png" /></channel>
-<programme channel="dio.東森電影ʜᴅ" start="20261226181500 +0000" stop="20261226201000 +0000">
-    <title lang="zh">進擊的巨人完結篇後篇</title>
-    <desc>艾連發動地鳴意圖毀滅世界無數的巨人們開始進擊，所到之處皆被夷為平地米卡莎阿爾敏約翰柯尼漢吉萊納亞妮皮可和身負重傷瀕臨死亡的里維殘存下來的戰士們為了阻止艾連挺身而出，迎接最終的戰役</desc>
-  </programme>
 <programme channel="dio.東森電影ʜᴅ" start="20261226201000 +0000" stop="20261226223500 +0000">
     <title lang="zh">新解釋・三國志</title>
     <desc>距今1800年前，中國大陸處於魏蜀吳三國群雄割據的時代在這亂世中，為重返太平盛世，被後人視為英雄的蜀國武將．劉備崛起，在劉備與各國武將們奔騰的熱血時代，終於發生了赤壁之戰，這是一場魏國80萬大軍對上蜀國與吳國的3萬聯軍的兵力懸殊之戰</desc>
@@ -177,10 +173,6 @@
     <title lang="zh">九品芝麻官</title>
     <desc>包龍星乃一糊塗芝麻官一次參加婚宴，提督之子垂涎新娘美色，欲設計迷姦，惟事敗竟殺其夫家上下，更反誣告新娘與人私通星決替其翻案，但反被指受賄入獄，自身難保</desc>
   </programme>
-<programme channel="dio.緯來電影ʜᴅ" start="20261226174000 +0000" stop="20261226202500 +0000">
-    <title lang="zh">唐人街探案3</title>
-    <desc>繼曼谷紐約之後，東京再出大案唐人街神探唐仁（王寶強 飾）秦風（劉昊然 飾）受偵探野田昊（妻夫木聰 飾）邀請前往破案CRIMASTER世界偵探排行榜中的偵探們聞訊也前往東京，加入挑戰，而排名第一Q的現身，讓這個大案更加撲朔迷離，一場亞洲最強神探之間的較量即將爆笑展開</desc>
-  </programme>
 <programme channel="dio.緯來電影ʜᴅ" start="20261226202500 +0000" stop="20261226231500 +0000">
     <title lang="zh">唐人街探案</title>
     <desc>本該是一趟完美泰國行，卻變成殺人行不行少年秦風警校落榜，包袱款款，要去海外散散心，並找了號稱唐人街第一神探的表舅唐仁來做陪一晚上花天酒地，才睜開眼睛，卻是哀天叫地，一樁離奇謀殺，唐仁被指為兇手，鐵血警探拘捕在即，更有兩光匪幫追殺在後，連唐人街教父都來湊一腳，他們要如何在時限內找出真相？多路人馬連環套，荒誕骨牌效應一連串，最不正經，地動天驚，恐怖殺人，笑能死人</desc>
@@ -276,10 +268,6 @@
 <programme channel="dio.緯來電影ʜᴅ" start="20261228145500 +0000" stop="20261228164500 +0000">
     <title lang="zh">香港第一凶宅</title>
     <desc>阿輝黃秋生與阿芝黎姿是一對恩愛夫妻，阿輝是一名警察，正在放長假，兩人原準備去日本旅行，但在臨行前接到阿芝母親的電話，告訴阿芝家裡出事了，兩人遂放棄旅行計劃，來到位於元朗鄉村的舊宅</desc>
-  </programme>
-<programme channel="dio.LS•TIME•龍祥時代" start="20261226175000 +0000" stop="20261226200500 +0000">
-    <title lang="zh">買兇拍人</title>
-    <desc>Bart在殺手界中薄有名氣，收入不俗，工餘還炒賣樓宇和投資股票可是好景不常，金融風暴後，Bart成了負資產一族及大閘蟹，令Bart夫妻陷入經濟危機多個長期客戶亦不會像昔日花上數十萬去買兇殺人，令Bart苦惱不已名媛馬太對Bart要求多多，請Bart殺人之餘，還要拍下殺人過程，以盡消心頭之恨後來Bart在酒吧中遇見喜愛拍攝的全，假裝有人要殺全，全求Bart不要殺他，Bart提出如全肯幫忙拍攝，就可放他一馬自此二人一拍即合，成為殺手導演二人組</desc>
   </programme>
 <programme channel="dio.LS•TIME•龍祥時代" start="20261226200500 +0000" stop="20261226222500 +0000">
     <title lang="zh">刀馬旦</title>
@@ -466,9 +454,6 @@
 <programme channel="dio.CATCHPLAY電影台" start="20261228145500 +0000" stop="20261228155500 +0000">
     <title lang="zh">玩命關頭2：飆風再起輔15</title>
   </programme>
-<programme channel="dio.龍華電影" start="20261226174500 +0000" stop="20261226195500 +0000">
-    <title lang="zh">龍虎風雲輔12</title>
-  </programme>
 <programme channel="dio.龍華電影" start="20261226195500 +0000" stop="20261226215000 +0000">
     <title lang="zh">困獸輔15</title>
   </programme>
@@ -529,9 +514,61 @@
 <programme channel="dio.龍華電影" start="20261228150000 +0000" stop="20261228160000 +0000">
     <title lang="zh">虎穴屠龍之轟天陷阱輔12</title>
   </programme>
-<programme channel="dio.天映經典" start="20261226192500 +0000" stop="20261226210500 +0000">
-    <title lang="zh">無法無天飛車黨</title>
-    <desc>文員郭靜中,偕妻子陳美娟妹嘉莉,乘搭渡輪往離島渡假.同船而往者,有喜以飛車尋求刺激的飛車黨此次前往離島,所有飛仔都各自帶備一部電單車.飛車黨之首叫尊尼,是個冷酷青年.其弟米高愛闖禍搗亂,亦是飛車黨之一員.米高在船上見到性感的嘉莉,竟出手調戲</desc>
+<programme channel="dio.天映經典" start="20261226220000 +0000" stop="20261226230500 +0000">
+    <title lang="zh">大刺客</title>
+    <desc>這部史詩式電影的故事背景發生在六國時代,聲名遠播的刺客聶政決定隱退江湖.但當客卿嚴遂一家被殺害後,嚴遂找來隱居的劍客聶政相助,並游說他一起參予終極的復仇行動.</desc>
+  </programme>
+<programme channel="dio.天映經典" start="20261226230500 +0000" stop="20261227004500 +0000">
+    <title lang="zh">布衣神相</title>
+    <desc>東瀛甲派忍者血洗武當,並命人污衊於無敵門掌門獨孤無敵.雲飛揚練成天蠶神功後,決意為武當報仇,挑戰獨孤無敵,但卻被打敗至重傷.幸得布衣神相李布衣所助,傷患得以復原,才能逃避忍者的追殺.</desc>
+  </programme>
+<programme channel="dio.天映經典" start="20261227004500 +0000" stop="20261227022000 +0000">
+    <title lang="zh">人蛇鼠</title>
+    <desc>莊家農場獨子莊士德海外歸來,接手由胡麟管理的產業.胡一直與德之表妹曼玲勾結,圖取莊家產業,並欲利用曼玲美色迷惑德!怎知在阿芬飼養的小蛇西西幫助下,反令德與芬結成夫婦.後來胡買來一條專咬人的野老鼠,欲將德之初生嬰兒咬死,西西為救嬰兒,與野鼠作殊死搏鬥...</desc>
+  </programme>
+<programme channel="dio.天映經典" start="20261227022000 +0000" stop="20261227040000 +0000">
+    <title lang="zh">出籠馬騮</title>
+    <desc>故事描述,程小東因誤殺罪入獄,一死囚臨終前交予他半爿銅牌,囑他尋找另半爿銅牌,當會知其妙用.後程在獄中結識侯朝聲,一同逃獄逃亡期間二人得悉銅牌牽涉到一段江湖恩怨,且始知彼此身上均有半爿銅牌,一湊合即出現長白之巔,猛虎之嶺八個字,另有山脈圖絞,二人憑線索去到長白山猛虎嶺找出通臂拳秘笈,遂苦練</desc>
+  </programme>
+<programme channel="dio.天映經典" start="20261227040000 +0000" stop="20261227053500 +0000">
+    <title lang="zh">82家房客</title>
+    <desc>延續經典喜劇72家房客的成功,本片講述一羣住在香港唐樓的租客被發展商強行迫遷的故事.有些租客願意接受金錢賠償,但有些卻堅決反對.收購計劃最終又會否破壞鄰里間的和諧?</desc>
+  </programme>
+<programme channel="dio.天映經典" start="20261227053500 +0000" stop="20261227074000 +0000">
+    <title lang="zh">長輩</title>
+    <desc>家境富裕的大財主立帶男為填房,為了避免那不可靠的侄子奪取家產,他在病重前立下遺囑,更要求帶男將遺囑交給省城的另一侄子.當帶男這個年輕長輩遇上侄子及他的兒子時,更鬧出一連串的笑話.惠英紅更藉此奪第一屆香港電影金像獎影后.</desc>
+  </programme>
+<programme channel="dio.天映經典" start="20261227074000 +0000" stop="20261227092000 +0000">
+    <title lang="zh">黑靈官</title>
+    <desc>人稱黑靈官的宮天龍,押解殺人犯關雲飛時遇上大風雪,被迫在宮天龍家留宿.當晚關雲飛獲同夥所救,逃脫前更砍殺宮天龍之母及幼妹.其後,宮天龍因押解囚犯不利,被打入大牢.宮天龍出獄後,誓要殺死關雲飛為家人報仇.</desc>
+  </programme>
+<programme channel="dio.天映經典" start="20261227092000 +0000" stop="20261227111000 +0000">
+    <title lang="zh">洪拳小子</title>
+    <desc>關風義的洪拳造詣極高,經過師兄黃漢的介紹,在布廠當雜工.黃漢時常告誡關風義,萬不得已,別顯露自己懂武功,以免招惹麻煩.但年少氣盛的關風義並沒有將師兄的話聽進去,最後更因捲入兩家敵對布廠的鬥爭中而身陷險境.</desc>
+  </programme>
+<programme channel="dio.天映經典" start="20261227111000 +0000" stop="20261227130000 +0000">
+    <title lang="zh">女子公寓</title>
+    <desc>故事背景為一幢女子公寓,房東陳太太痛恨男人,嚴禁男性進入,不幸,女房客卻多靠男性而活歌女尤淑文由台北飛到香港,找尋失蹤的妹妹尤經作曲家王德生介紹到居所樓上之女子公寓居住...</desc>
+  </programme>
+<programme channel="dio.天映經典" start="20261227130000 +0000" stop="20261227144500 +0000">
+    <title lang="zh">楚留香</title>
+    <desc>某天,俠盜楚留香歡宴好友無花和尚,神水宮的宮南燕突然來到,指稱楚盜去神水宮的天一神水,且用以毒殺多人.在楚留香極力否認下,宮南燕表示他需於一個月內找出真凶,否則必將置其於死地.楚留香為證明自身清白,決意著手調查此事件...</desc>
+  </programme>
+<programme channel="dio.天映經典" start="20261227144500 +0000" stop="20261227165000 +0000">
+    <title lang="zh">少林寺</title>
+    <desc>當時前往少林寺習武者眾多,清廷已命令民間不得練武,一直尋找機會將之除掉.少林弟子決定從木人巷闖出寺去抗爭,以少林絕學了卻了自己的仇恨,但發現清兵已對少林寺展開偷襲行動,於是決意不惜一切要保護少林寺.</desc>
+  </programme>
+<programme channel="dio.天映經典" start="20261227165000 +0000" stop="20261227182000 +0000">
+    <title lang="zh">俠士行</title>
+    <desc>嚴太師遇刺斃命,護衛范義追擊刺客至窮巷,見他踏鏢逾牆逸去,而鏢乃寇英之器,范遂遍城貼滿通緝寇的畫像.寇取得遇害縣官宋化龍身上的公文,得以入城,卻仍為范捉拿,幸得酒店店主的女兒雪娘,自認寇是其表哥,寇才倖免被捕寇向雪道出自己的身份及真相.其後,范遭假扮成寇的寨主賀西雷襲擊,而救回他的竟是</desc>
+  </programme>
+<programme channel="dio.天映經典" start="20261227182000 +0000" stop="20261227195500 +0000">
+    <title lang="zh">弟子也瘋狂</title>
+    <desc>方世玉洪熙官與胡惠乾三位俗家弟子初入少林,拜於南院戒嗔大師門下習武.然而,三人常與出家弟子悟清較勁切磋,寺中從此喧嚷不絕,連方丈見此情景亦不免啼笑皆非.</desc>
+  </programme>
+<programme channel="dio.天映經典" start="20261227195500 +0000" stop="20261227220000 +0000">
+    <title lang="zh">梁山伯與祝英台</title>
+    <desc>祝英台女扮男裝入學堂求學,並與同窗梁山伯結下至死不渝的深情厚愛.山伯得知英台真實身份後,立即前往祝家提親,豈料英台早已被許配他人,二人被迫含淚分離.山伯因悲痛過度,一病不起,最終含恨離世.英台驚聞噩耗,悲痛欲絕,哭祭山伯墳前,更縱身躍入墓中,以身殉情.</desc>
   </programme>
 <programme channel="dio.天映經典" start="20261227220000 +0000" stop="20261227220500 +0000">
     <title lang="zh">梁山伯與祝英台</title>
@@ -762,10 +799,6 @@
   </programme>
 <programme channel="dio.美亞電影MOD" start="20261228142500 +0000" stop="20261228152500 +0000">
     <title lang="zh">決戰紫禁之巔護</title>
-  </programme>
-<programme channel="dio.美亞電影台HD" start="20261226185000 +0000" stop="20261226202000 +0000">
-    <title lang="zh">蠻荒的童話粵普</title>
-    <desc>May目睹一宗偷竊案件時,被扒手將一條鑽石鍊放進手袋中,剛巧男友在緬甸被擄,要May三天內以廿萬美金贖回,May遂挺而走險,帶著賊贓到仰光去.另方面,鑽石失主迫扒手首領Roy五天內尋回鑽石,Roy與May因而共同展開仰光之旅...</desc>
   </programme>
 <programme channel="dio.美亞電影台HD" start="20261226202000 +0000" stop="20261226215500 +0000">
     <title lang="zh">私人會所粵普</title>
@@ -1067,10 +1100,6 @@
     <title lang="zh">纯熟意外 第25集</title>
     <desc>乔文杰自亡妻去世后一直过着独身生活，殷然的出现让他警觉亡妻的死并非纯属意外！李施嬅一人分饰两角，演技大挑战；吴启华难得拍摄奇情悬疑电视剧，与蔡思贝李施嬅和黎诺懿的精彩火花，让人期待！</desc>
   </programme>
-<programme channel="dio.靖天電影台" start="20261226182500 +0000" stop="20261226202500 +0000">
-    <title lang="zh">馬戲團大逃殺</title>
-    <desc>一個毫無戒心的男人，唐，帶著家人來到馬戲團，竟被一群藏在小丑裝扮下的虐待狂綁架了，逼迫他玩上一場致命的遊戲</desc>
-  </programme>
 <programme channel="dio.靖天電影台" start="20261226202500 +0000" stop="20261226220000 +0000">
     <title lang="zh">私密俱樂部</title>
     <desc>年輕貌美的貴婦似乎擁有著一切，直到一位神秘男子的出現，誘發出不能被談起的慾望，讓她開啟了雙重身分</desc>
@@ -1166,10 +1195,6 @@
 <programme channel="dio.靖天電影台" start="20261228152500 +0000" stop="20261228171500 +0000">
     <title lang="zh">諜血女戰士</title>
     <desc>欲將兄弟骨灰撒入海中的他，傷心地踏上歸途，中途卻遇上重裝搶劫，便利商店的女店員卻用獵槍和飛刀三兩下就讓劫匪倒地，下一秒他們已開始逃亡，追逐而來的是滿載暴徒的黑色大型休旅車，但她又輕鬆地解決這群惡徒時，他已經不確定是該放心還是需要感到害怕</desc>
-  </programme>
-<programme channel="dio.壹電影" start="20261226184500 +0000" stop="20261226204500 +0000">
-    <title lang="zh">人妖打排球</title>
-    <desc>泰國真實故事改編！他們不是典型球員，卻是最有拼勁的隊伍來自不同背景的同志與跨性別者，因熱愛排球聚在一起，組成誰都不看好的鐵娘子從選拔賽一路打進全國錦標賽，他們頂著壓力妝容與異樣眼光，用實力讓所有人閉嘴，他們不是玩票，是來奪冠的！</desc>
   </programme>
 <programme channel="dio.壹電影" start="20261226204500 +0000" stop="20261226220000 +0000">
     <title lang="zh">他們在島嶼寫作 兩地</title>
@@ -1527,9 +1552,6 @@
     <title lang="zh">降世神通-最後的氣宗</title>
     <desc>在船上，朱克的大伯愛和向安測試，發現安確實是神通通過測試證實後，安趁機使用滑翔翼逃脫，與凱塔拉和蘇卡搭著阿霸會合安和他的新朋友來到安曾經修行的大氣寺廟南方，才知道他離開且冰封已近整世紀，大氣牧族早已被烈火國滅族，包括他的氣宗僧侶師父絕望之下，他進入了神通狀態，發現他自己身在心靈境界，有個聲音引導他在何方</desc>
   </programme>
-<programme channel="dio.龍華洋片" start="20261226181500 +0000" stop="20261226200500 +0000">
-    <title lang="zh">毒梟通緝令輔15</title>
-  </programme>
 <programme channel="dio.龍華洋片" start="20261226200500 +0000" stop="20261226214500 +0000">
     <title lang="zh">血戰狼人堡輔15</title>
   </programme>
@@ -1607,10 +1629,6 @@
   </programme>
 <programme channel="dio.龍華洋片" start="20261228152000 +0000" stop="20261228160000 +0000">
     <title lang="zh">天怒輔12</title>
-  </programme>
-<programme channel="dio.HBO" start="20261226185000 +0000" stop="20261226203000 +0000">
-    <title lang="zh">禁果</title>
-    <desc>蘋果櫻桃和無花果在購物中心店面的地下室經營一個充滿女巫色彩的邪教團體，然而新員工南瓜對她們的情誼提出質疑，迫使這些女孩面對自己的心魔</desc>
   </programme>
 <programme channel="dio.HBO" start="20261226203000 +0000" stop="20261226220500 +0000">
     <title lang="zh">聲控ＫＩＭＩ</title>
@@ -1699,10 +1717,6 @@
 <programme channel="dio.HBO" start="20261228145500 +0000" stop="20261228163500 +0000">
     <title lang="zh">奇幻精靈事件簿</title>
     <desc>葛雷斯家三姊弟無法解釋每天都有東西離奇不見，而且還經常發生意外，於是就決定著手調查到底是怎麼回事，結果發現了史派德威老屋的驚人秘密...</desc>
-  </programme>
-<programme channel="dio.HBO_HK" start="20261226185000 +0000" stop="20261226203000 +0000">
-    <title lang="zh">禁果</title>
-    <desc>蘋果櫻桃和無花果在購物中心店面的地下室經營一個充滿女巫色彩的邪教團體，然而新員工南瓜對她們的情誼提出質疑，迫使這些女孩面對自己的心魔</desc>
   </programme>
 <programme channel="dio.HBO_HK" start="20261226203000 +0000" stop="20261226220500 +0000">
     <title lang="zh">聖誕精靈</title>
@@ -2044,10 +2058,6 @@
     <title lang="zh">南北戰爭傳奇</title>
     <desc>講述了一支南方邦聯騎兵部隊與一支北方聯邦騎兵部隊的故事，時間橫跨從1862年底直到1865年南北戰爭結束</desc>
   </programme>
-<programme channel="dio.Cinemax" start="20261226182000 +0000" stop="20261226195500 +0000">
-    <title lang="zh">浴血劫案</title>
-    <desc>及傑森派屈克主演電影描述一對擔任運鈔車保全的父子在運送黃金途中遭遇強盜劫殺，陷入生死交關的困境</desc>
-  </programme>
 <programme channel="dio.Cinemax" start="20261226195500 +0000" stop="20261226220000 +0000">
     <title lang="zh">蝙蝠俠</title>
     <desc>第一次將漫畫英雄蝙蝠俠搬上大銀幕的作品，超過四億美金的票房，是一部具娛樂價值的科幻動作強片</desc>
@@ -2139,10 +2149,6 @@
 <programme channel="dio.Cinemax" start="20261228155500 +0000" stop="20261228175500 +0000">
     <title lang="zh">蝙蝠俠3</title>
     <desc>高譚市的守護者這次面臨的麻煩不只一個，不但有雙面人還有難纏的迷天大聖本片由方基墨克里斯歐唐?妮可基嫚湯米李瓊斯以及金凱瑞聯合主演</desc>
-  </programme>
-<programme channel="dio.動物星球" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">搶救英國野生動物:2</title>
-    <desc>搶救英國野生動物:野地的搏鬥.一隻鹿頭下腳上，卡在民宅後院兩面牆中間的窄溝裡動彈不得，救援人員必須綁住牠足以踹死人的腿，再用防水布把牠撈起來，過程艱險萬分每年有超過一萬三千隻野生鳥類生病受傷而住進野生動物中心接受治療，這次有一隻綠頭鴨被汽車撞，卡在水箱護罩救援人員很驚訝，牠竟然沒有大礙，在中心休養後就能接受野放一隻刺蝟不小心鑽進排水溝裡，四周都是塑膠避，牠無法爬上來，如果沒有人類出手相助，牠一定會餓死一隻不知為何渾身沾滿食用油而無法飛翔的遊隼，必須接受中心人員的洗涮，才能再次飛翔</desc>
   </programme>
 <programme channel="dio.動物星球" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">搶救英國野生動物:3</title>
@@ -2331,10 +2337,6 @@
 <programme channel="dio.動物星球" start="20261228150000 +0000" stop="20261228160000 +0000">
     <title lang="zh">法蘭克龍的傳說:3</title>
     <desc>法蘭克龍的傳說:第3集.狂野法蘭克要帶大家到東南亞，尋找現實生活中的龍俗稱象鼻蛇的爪哇瘰鱗蛇，就是傳說中龍的形象的來源之一牠是一種水蛇，因為牠們多半棲息在水中其實牠們是是世上最大的水蛇，這是因為森蚺其實算不上是水蛇象鼻蛇的特徵之一就是牠的表皮很粗糙，這是因為牠們必須常在岩縫中鑽進鑽出，因此必須有又粗又厚的皮才不會受傷牠的咬合力非常驚人，可以咬碎任何獵物的殼此外，牠還有個和其他蛇都不一樣的特徵那就是牠的眼睛是長在頭頂</desc>
-  </programme>
-<programme channel="dio.動物星球HK" start="20261226193500 +0000" stop="20261226203000 +0000">
-    <title lang="zh">搶救英國野生動物 第1季第3集 -無論大小</title>
-    <desc>在薩默塞特郡湯頓, 一隻刺蝟渾身疑似被人塗滿藍色有毒填充劑在赤夏郡倫空, 兩隻天鵝身上沾滿了油汙在威爾特郡索茲斯柏立, 一隻蛇蜥寶寶搭了80公里便車到了人類的家一隻椋鳥寶寶不慎飛入煙囪裡, 驚慌失措地拍打著牆壁</desc>
   </programme>
 <programme channel="dio.動物星球HK" start="20261226203000 +0000" stop="20261226210000 +0000">
     <title lang="zh">追根究柢看動物 第1季第11集 -馬達加斯加</title>
@@ -2539,14 +2541,6 @@
 <programme channel="dio.動物星球HK" start="20261228155500 +0000" stop="20261228165000 +0000">
     <title lang="zh">野生戰場 第2季第1集 -河流</title>
     <desc>探索河流為何是地球上競爭最激烈的水域戰場</desc>
-  </programme>
-<programme channel="dio.Discovery科學" start="20261226194000 +0000" stop="20261226200400 +0000">
-    <title lang="zh">生產線上第2季:19</title>
-    <desc>生產線上第2季:水壺,雪鞋,撞球桿,玩具牽引機.超級耐用的鋁殼水壺要怎麼做？哪種木頭最適合用來做撞球桿？要怎麼把金屬塞進抗重力的雪鞋裡？玩具牽引機要怎麼做得跟真的一樣？都交給本集生產線上為你解答</desc>
-  </programme>
-<programme channel="dio.Discovery科學" start="20261226200400 +0000" stop="20261226204900 +0000">
-    <title lang="zh">地球原來如此:7</title>
-    <desc>地球原來如此:第7集.馬丁佩珀和莉茲邦寧前往標誌性的落基山脈，揭示落基山脈高聳的山峰與落在小男孩上的鈾之間的聯繫</desc>
   </programme>
 <programme channel="dio.Discovery科學" start="20261226204900 +0000" stop="20261226211200 +0000">
     <title lang="zh">嗨翻高深科學:1</title>
@@ -2860,14 +2854,6 @@
     <title lang="zh">勇探謎境:4</title>
     <desc>勇探謎境:探險家之死.1804年，傑佛遜總統授命兩位菁英探險家，展開最高機密任務，進入美國的未知領土，路易斯與克拉克遠征隊成功返鄉，被稱為國家英雄很不幸這份榮耀對路易斯來說有點短暫，幾年後他在田納西路邊一家旅店被發現身亡，並斷定是自殺重溯遠征隊的探險地圖，主持人發現了一項鑑識證據，不但揭露了路易斯可能是被謀殺，而路易斯知悉一件可能重塑美國歷史的叛國陰謀，可能就是他遇害的原因</desc>
   </programme>
-<programme channel="dio.Discovery科學HK" start="20261226194200 +0000" stop="20261226200600 +0000">
-    <title lang="zh">生產線上 第2季第19集 -水壺,雪鞋,撞球桿,玩具牽引機</title>
-    <desc>超級耐用的鋁殼水壺要怎麼做?哪種木頭最適合用來做撞球桿?要怎麼把金屬塞進抗重力的雪鞋裡?玩具牽引機要怎麼做得跟真的一樣?都交給本集＂生產線上＂為你解答</desc>
-  </programme>
-<programme channel="dio.Discovery科學HK" start="20261226200600 +0000" stop="20261226205100 +0000">
-    <title lang="zh">地球原來如此 第1季第7集 -The Rockies Built The Atom Bomb</title>
-    <desc>Martin Pepper and Liz Bonnin travel to the iconic Rocky Mountains, to reveal the link between the Rockies soaring peaks and the uranium that landed on Little Boy.</desc>
-  </programme>
 <programme channel="dio.Discovery科學HK" start="20261226205100 +0000" stop="20261226211300 +0000">
     <title lang="zh">嗨翻高深科學 第1季第1集 -登月之旅</title>
     <desc>麥特柴克和歐博士這次要帶大家嗨翻月球, 學習月球的過去, 揭開月球暗藏的寶藏與奧秘</desc>
@@ -3180,10 +3166,6 @@
     <title lang="zh">勇探謎境 第1季第4集 -探險家之死</title>
     <desc>1804年, 傑佛遜總統授命兩位菁英探險家, 展開最高機密任務, 進入美國的未知領土, 路易斯與克拉克遠征隊成功返鄉, 被稱為國家英雄很不幸這份榮耀對路易斯來說有點短暫, 幾年後他在田納西路邊一家旅店被發現身亡, 並斷定是自殺重溯遠征隊的探險地圖, 主持人發現了一項鑑識證據, 不但揭露了路易斯可能是被謀殺, 而路易斯知悉一件可能重塑美國歷史的叛國陰謀, 可能就是他遇害的原因</desc>
   </programme>
-<programme channel="dio.Discovery" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">金礦的賭注第16季:22</title>
-    <desc>金礦的賭注第16季:黃金天花板.派克和東尼都想嘗試突破整季一萬盎司的天花板</desc>
-  </programme>
 <programme channel="dio.Discovery" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">金礦的賭注特別篇第16季:6</title>
     <desc>金礦的賭注特別篇第16季:不眠不休.派克開採礦地，賺進大筆黃金並做出一個重大決定</desc>
@@ -3367,10 +3349,6 @@
 <programme channel="dio.Discovery" start="20261228150000 +0000" stop="20261228160000 +0000">
     <title lang="zh">河中巨怪第6季:3</title>
     <desc>河中巨怪第6季:粉身碎骨.巴西當地發現一具很不尋常的屍體，身上佈滿大量瘀青，此外更傳出多起神祕失蹤事件，傑洛米韋德接到消息後，必須面對內心最大的恐懼，前往巴西亞馬遜解開這個謎團經過四處打聽，在排除許多擁有嫌疑的魚類之後，他發現凶手可能是大蟒蛇這和他以往捕捉河中巨怪的方式截然不同，之前只要使用魚竿和釣魚線就能捕捉到大魚，但喜好大型獵物的大蟒蛇，對於小小魚餌不感興趣，因此，韋德必須以身做餌，找到一條大到足以把人吞下的大蟒蛇</desc>
-  </programme>
-<programme channel="dio.Discovery_HK" start="20261226192500 +0000" stop="20261226202000 +0000">
-    <title lang="zh">河中巨怪 第1季第6集 -淡水鯊</title>
-    <desc>傑洛米韋德決定前往澳洲, 實地訪查這種淡水鯊－牛鯊</desc>
   </programme>
 <programme channel="dio.Discovery_HK" start="20261226202000 +0000" stop="20261226211000 +0000">
     <title lang="zh">河中巨怪 第2季第1集 -奪命淡水魟</title>
@@ -3568,10 +3546,6 @@
     <title lang="zh">河中巨怪 第2季第5集 -非洲水妖</title>
     <desc>傑洛米韋德重返25年前去過的剛果, 想一探水妖傳說的虛實, 上一回無功而返, 這次他一心要捕獲一尾巨鯰他冒著自身安危, 來到世上最暴力的地方經過數世紀的殖民剝削和種族衝突, 剛果名列世上最貧窮和最危險的國家, 人民缺乏物資, 生活嚴峻, 靠著捕魚勉強維生他乘船往剛果河上游的朋加村出發, 回想起當年在此罹患瘧疾的惡夢般經歷在酋長殷圭瑪的協助下, 主持人得以和當地漁夫交談, 並得知更多關於巨鯰的消息他試著在河中拉線佈餌, 甚至不顧蚊子的猛烈攻擊, 徹夜在釣竿前看著, 日復一日, 無奈就是毫無展獲, 好景不常, 酋長的兄弟去捕魚失蹤了, 迷信的村民把矛頭指向他, 更糟的是, 暴風將至, 再再增加捕鯰魚的危險程度究竟主持人能否順利釣到巨鯰, 請看節目見分曉</desc>
   </programme>
-<programme channel="dio.History 歷史頻道" start="20261226192500 +0000" stop="20261226202000 +0000">
-    <title lang="zh">杜考夫尼的絕密解碼第2季:13</title>
-    <desc>有些目標可用武力拿下，有些則要展開一場橫跨各洲的貓捉老鼠遊戲當美國緝毒局無法將一名國際軍火商逼入絕境時，他們找來一名退休荒野機師，誘使對方現身</desc>
-  </programme>
 <programme channel="dio.History 歷史頻道" start="20261226202000 +0000" stop="20261226211500 +0000">
     <title lang="zh">丹艾克洛德之不可思議事件第2季:8</title>
     <desc>歷史上一些最卓越的創新，同時也是最離奇古怪的比如，一輛可以懸浮於半空中的全功能汽車，或是由人人喜愛的鈣質來源製成的服裝</desc>
@@ -3767,14 +3741,6 @@
 <programme channel="dio.History 歷史頻道" start="20261228154500 +0000" stop="20261228164000 +0000">
     <title lang="zh">千錘百鍊第10季:18</title>
     <desc>我們將深入回顧多年來最精彩的比賽從角鬥士古希臘，到恐怖主題與節慶特集，一同重溫千錘百鍊歷年最經典的比試</desc>
-  </programme>
-<programme channel="dio.韓國娛樂台" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">Genie TOP 100</title>
-    <desc>這週的韓國音樂 Genie100排名榜將會如何呢？一起來欣賞吧!</desc>
-  </programme>
-<programme channel="dio.韓國娛樂台" start="20261226200000 +0000" stop="20261226205000 +0000">
-    <title lang="zh">韓流 AI 影劇院:3</title>
-    <desc>介紹韓國創作者運用 AI 技術製作的最新影視作品節目</desc>
   </programme>
 <programme channel="dio.韓國娛樂台" start="20261226205000 +0000" stop="20261226210000 +0000">
     <title lang="zh">本周主打星</title>
@@ -4184,9 +4150,6 @@
     <title lang="zh">跟拍到你家</title>
     <desc>榮獲日本民間放送連盟賞！電視台深夜在街頭找目標，伺機詢問夜歸男女，由節目免費出車資，一路跟拍到你家！從最真實的生活點滴，追蹤出意想不到的人生故事！</desc>
   </programme>
-<programme channel="dio.緯來戲劇ʜᴅ" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">逃跑吧好兄弟第3集</title>
-  </programme>
 <programme channel="dio.緯來戲劇ʜᴅ" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">來自星星的事第6集</title>
   </programme>
@@ -4315,14 +4278,6 @@
   </programme>
 <programme channel="dio.緯來戲劇ʜᴅ" start="20261228150000 +0000" stop="20261228160000 +0000">
     <title lang="zh">韶華若錦第2集</title>
-  </programme>
-<programme channel="dio.緯來綜合ʜᴅ" start="20261226180000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">超級變變變</title>
-    <desc>超級變變變是日本的一項以參賽評分的方式進行的全民創意節目要求參賽隊員充分發揮的自己想象力，利用一些輔助工具或手段，用自己的肢體變成各種各樣的東西，在三分鐘內表演一個小節目，應富有創意而幽默這台節目的整個過程，從主持人到禮賓小姐，從參賽選手到評委，都可以通過各種動作或者肢體形態讓你笑掉大牙，當然也有各種令你熱淚盈眶的時刻</desc>
-  </programme>
-<programme channel="dio.緯來綜合ʜᴅ" start="20261226200000 +0000" stop="20261226203000 +0000">
-    <title lang="zh">日本女生愛台灣</title>
-    <desc>由日籍主持人麻由（Mayu）主持，深入台灣各地體驗獨特的在地文化美食與職人精神</desc>
   </programme>
 <programme channel="dio.緯來綜合ʜᴅ" start="20261226203000 +0000" stop="20261226210000 +0000">
     <title lang="zh">健康好食在</title>
@@ -4487,9 +4442,6 @@
 <programme channel="dio.緯來綜合ʜᴅ" start="20261228153000 +0000" stop="20261228160000 +0000">
     <title lang="zh">夢幻遊戲</title>
     <desc>國中三年級的少女夕城美朱與摯友本鄉唯在圖書館偶遇一本名為四神天地書的古書，因而被吸入異世界在旅途中，美朱與擁有額頭鬼字的七星士鬼宿陷入熱戀，同時也展開了一場跨越友情命運與國與國對立的奇幻冒險</desc>
-  </programme>
-<programme channel="dio.緯來體育ʜᴅ" start="20261226180000 +0000" stop="20261226203000 +0000">
-    <title lang="zh">2026-2027 NFL美式足球洛杉磯公羊VS西雅圖海鷹第92集</title>
   </programme>
 <programme channel="dio.緯來體育ʜᴅ" start="20261226203000 +0000" stop="20261226210000 +0000">
     <title lang="zh">2026緯來運動STUDIO</title>
@@ -4728,9 +4680,6 @@
 <programme channel="dio.緯來育樂ʜᴅ" start="20261228150000 +0000" stop="20261228160000 +0000">
     <title lang="zh">大清總督于成龍第38集</title>
   </programme>
-<programme channel="dio.緯來精采ʜᴅ" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">甄心分享小琳鐺 91普</title>
-  </programme>
 <programme channel="dio.緯來精采ʜᴅ" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">來自星星的事 S1524輔12</title>
   </programme>
@@ -4847,10 +4796,6 @@
   </programme>
 <programme channel="dio.緯來精采ʜᴅ" start="20261228150000 +0000" stop="20261228160000 +0000">
     <title lang="zh">笑傲江湖 42普</title>
-  </programme>
-<programme channel="dio.東森綜合ʜᴅ" start="20261226180000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">天才衝衝衝</title>
-    <desc>有最堅強的主持陣容～徐乃麟曾國城！有最創新最精彩的節目內容！有最火紅最大咖的線上藝人！ 鎖定天才衝衝衝絕對讓你快樂...</desc>
   </programme>
 <programme channel="dio.東森綜合ʜᴅ" start="20261226200000 +0000" stop="20261226220000 +0000">
     <title lang="zh">神之路</title>
@@ -4992,9 +4937,6 @@
     <title lang="zh">今晚開讚吧</title>
     <desc>你總是覺得大家都不懂你嗎？收看今晚開讚吧我們告訴你答案！結合不同族群社團粉絲團民調排行榜合作！利用大數據分析，反應市場趨勢，精準抓出熱門關注話題！從調查結果對號入座，吸引各族群眼光！利用對立激起火花，讓話題更具可看性！</desc>
   </programme>
-<programme channel="dio.東森戲劇ʜᴅ" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">夢想街57號-預約你的夢想第2112集</title>
-  </programme>
 <programme channel="dio.東森戲劇ʜᴅ" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">夢想街57號-預約你的夢想第783集</title>
   </programme>
@@ -5117,10 +5059,6 @@
   </programme>
 <programme channel="dio.東森戲劇ʜᴅ" start="20261228150000 +0000" stop="20261228160000 +0000">
     <title lang="zh">度華年第9集</title>
-  </programme>
-<programme channel="dio.東森超視ʜᴅ" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">花甲少年趣旅行 吃喝玩樂全攻略:79</title>
-    <desc>透過世代差異，激盪出觀眾意想不到的旅行火花！全台唯一全明星跨世代旅遊實境節目，紀錄跨世代的藝人們難忘的友情之旅！</desc>
   </programme>
 <programme channel="dio.東森超視ʜᴅ" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">重案組:151</title>
@@ -5281,14 +5219,6 @@
 <programme channel="dio.東森超視ʜᴅ" start="20261228150000 +0000" stop="20261228160000 +0000">
     <title lang="zh">小姐不熙娣</title>
     <desc>自帶女王氣勢的 IPSS 的女王小Ｓ，睽違六年強勢回歸！以女性出發點的節目議題，聚焦女性的職場與生活感受</desc>
-  </programme>
-<programme channel="dio.東森幼幼ʜᴅ" start="20261226193000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">超級總動員YOYO萬花筒</title>
-    <desc>主要剪輯自熱門兒童競賽節目超級總動員，內容聚焦於國小學童的體育競技團隊合作與才藝挑戰</desc>
-  </programme>
-<programme channel="dio.東森幼幼ʜᴅ" start="20261226200000 +0000" stop="20261226203000 +0000">
-    <title lang="zh">跟著食物去旅行</title>
-    <desc>和蜜蜂姐姐一同認識各地所產的美味食材，並體驗電視節目的拍攝過程！</desc>
   </programme>
 <programme channel="dio.東森幼幼ʜᴅ" start="20261226203000 +0000" stop="20261226210000 +0000">
     <title lang="zh">YOYO點點名第26季</title>
@@ -5786,10 +5716,6 @@
     <title lang="zh">櫻桃小丸子-聖誕節</title>
     <desc>櫻桃小丸子-聖誕節</desc>
   </programme>
-<programme channel="dio.東森新聞ʜᴅ" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">東森夜線新聞</title>
-    <desc>以公正客觀的角度，為全國觀眾播報最新最準確的新聞</desc>
-  </programme>
 <programme channel="dio.東森新聞ʜᴅ" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">東森世界日報</title>
     <desc>以公正客觀的角度，為全國觀眾播報最新最準確的新聞</desc>
@@ -5949,10 +5875,6 @@
 <programme channel="dio.東森新聞ʜᴅ" start="20261228150000 +0000" stop="20261228160000 +0000">
     <title lang="zh">關鍵時刻</title>
     <desc>節目中邀請來賓名嘴們一同探討國際新聞時事，揭秘各地奇聞軼事分析各國軍事科技，為您深入剖析不同觀點，讓您關鍵時刻消息不漏接</desc>
-  </programme>
-<programme channel="dio.東森財經新聞ʜᴅ" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">台灣大代誌</title>
-    <desc>一個新聞性報導類型雜誌節目，呈現為多元綜合類型，並分為四大主軸，包含民間蒐奇藝人故事傳統產業以及台灣大事紀等單元尤其著墨於台灣民間傳奇民俗信仰和台灣各地的傳說之採集及詮釋，是一深具特色的綜合性報導型節目</desc>
   </programme>
 <programme channel="dio.東森財經新聞ʜᴅ" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">57怪奇物語</title>
@@ -6130,10 +6052,6 @@
     <title lang="zh">夢想街57號-預約你的夢想</title>
     <desc>提供最新最即時的新車資訊邀請汽車達人分享試車報告同時幫觀眾做最仔細的車款集評還有專家分享最實用最省錢的愛車維修撇步，甚至將難得一見的限量車改裝車等直接搬到棚內汽車節目，不再只是純座談的方式，而是將更專業更豐富更多元化的內容呈現給觀眾</desc>
   </programme>
-<programme channel="dio.八大第一台" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">故鄉好滋味</title>
-    <desc>用不一樣的角度介紹台灣各地的美食，對此，林美秀笑說：節目從台灣的菜市場出發，去尋找當地的美食，可能是家常菜，也可能是五星級料理才剛出了兩次外景，林美秀主持起來得心應手，因為親和力十足，很快的能跟當地的婆婆媽媽們打成一片</desc>
-  </programme>
 <programme channel="dio.八大第一台" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">台灣第一等特輯</title>
     <desc>以深入挖掘台灣各鄉鎮第一等的隱藏版美食特色風情傳統產業及達人故事為主軸</desc>
@@ -6301,10 +6219,6 @@
 <programme channel="dio.八大第一台" start="20261228150000 +0000" stop="20261228160000 +0000">
     <title lang="zh">折腰</title>
     <desc>喬家祖父曾因陣前撤兵導致魏氏祖孫被害，兩族結下血海深仇十四年後，巍國家主魏劭率軍劍指焉州，喬家幼女小喬為解家族與焉州危機而替嫁聯姻婚後兩人各懷目的相互試探，在歷經家族恩怨與亂世危機後逐漸化解隔閡，攜手守護百姓安寧</desc>
-  </programme>
-<programme channel="dio.八大戲劇台" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">WTO姐妹會精選:393</title>
-    <desc>各國文化大不同，異國觀點熱鬧談，主持人帶領著各國新住民們無國界的趣味座談，讓您在家就能與世界接軌！</desc>
   </programme>
 <programme channel="dio.八大戲劇台" start="20261226200000 +0000" stop="20261226213000 +0000">
     <title lang="zh">大冒險家:172</title>
@@ -6481,10 +6395,6 @@
 <programme channel="dio.八大戲劇台" start="20261228150000 +0000" stop="20261228160000 +0000">
     <title lang="zh">那年花開月正圓</title>
     <desc>1884年，周瀅跟著養父周老四來到關中，輸光錢財的周老四將周瀅賣到沈家當丫頭周瀅逃跑時躲進吳家大少爺吳聘的轎中，具商業頭腦的周瀅得到吳蔚文賞識，被獲許留在吳家吳家處境困窘，周瀅決定要重振吳家東院周瀅入股陝西織布局，卻遭受了朝廷反對洋務運動勢力的打擊，陝西機器織布局面臨重建庚子國難，周瀅用自己的方式擔起了吳家大業的重振之風，又引領了動盪時局的改革之路</desc>
-  </programme>
-<programme channel="dio.八大綜合台" start="20261226180000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">世界第一等特輯</title>
-    <desc>世界第一等特輯打破常規，採用橫向連結的架構方式，以大家喜愛的主題為主軸，串連不同的國家或地區，符合觀眾小而美的收視習慣，讓觀眾看到更豐富的內容，更多元的觀點，更不一樣的美食美景</desc>
   </programme>
 <programme channel="dio.八大綜合台" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">WTO姐妹會</title>
@@ -6666,10 +6576,6 @@
     <title lang="zh">WTO姐妹會</title>
     <desc>WTO姐妹會由一群來自世界各國的新住民，在節目中分享各國生活與文化的差異，透過新住民的觀點及生活經驗，來勾勒出他們眼中的台灣及世界，並經由不同議題的討論，讓觀眾可以用開闊的視野來理解並接受異國文化</desc>
   </programme>
-<programme channel="dio.八大娛樂台" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">夢回</title>
-    <desc>小薇是一家建築公司的實習設計師，因土星伴月的天文奇觀導致其家中出現時空重疊現象，讓她與古代的十三皇子過起了奇妙的同居生活二人在迥異生活環境的碰撞下，逐漸擦出了曖昧的火花，但當他們鼓起勇氣走向彼此時，十三卻倏然消失！</desc>
-  </programme>
 <programme channel="dio.八大娛樂台" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">WTO姐妹會</title>
     <desc>WTO姐妹會由一群來自世界各國的新住民，在節目中分享各國生活與文化的差異，透過新住民的觀點及生活經驗，來勾勒出他們眼中的台灣及世界，並經由不同議題的討論，讓觀眾可以用開闊的視野來理解並接受異國文化</desc>
@@ -6829,9 +6735,6 @@
 <programme channel="dio.八大娛樂台" start="20261228150000 +0000" stop="20261228160000 +0000">
     <title lang="zh">笑吧東海</title>
     <desc>笑吧東海講述四十幾年前被收養到美國的精神年齡只有9歲的安娜和兒子東海回到韓國，尋找兒子的親生父親並在這個過程中找到愛情和家人故事</desc>
-  </programme>
-<programme channel="dio.三立綜合台" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">綜藝大熱門普N</title>
   </programme>
 <programme channel="dio.三立綜合台" start="20261226200000 +0000" stop="20261226220000 +0000">
     <title lang="zh">星廚之戰普N</title>
@@ -7096,10 +6999,6 @@
     <title lang="zh">針線緣:100</title>
     <desc>以台灣紡織產業為背景，深刻描繪情感與命運交織的故事！當純粹的初戀遇上現實的高牆，當親情的羈絆與愛情的渴望相互拉扯..</desc>
   </programme>
-<programme channel="dio.三立都會台" start="20261226180000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">大嘻哈時代第3季:2</title>
-    <desc>將創造更多突破，帶來最高規格的精彩內容，現在就帶著你的原創作品報名參賽，下一個饒舌巨星就是你！</desc>
-  </programme>
 <programme channel="dio.三立都會台" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">型男大主廚精華版</title>
     <desc>型男大主廚由金鐘主持人曾國城卓文萱及專業主廚詹姆士吳秉承等人所共同主持；主要有超省時宴客菜五星級料理秀型男同樂會新廚挑戰賽等主題，除了綜藝節目笑料，更能獲得實質料理知識</desc>
@@ -7256,9 +7155,6 @@
     <title lang="zh">就是這味</title>
     <desc>節目邀請各界名人明星，親自分享對自己有特殊回憶意義或記憶的經典美味，每一道美食，都是一位藝人的真實故事</desc>
   </programme>
-<programme channel="dio.三立戲劇台" start="20261226180000 +0000" stop="20261226203000 +0000">
-    <title lang="zh">天之驕女</title>
-  </programme>
 <programme channel="dio.三立戲劇台" start="20261226203000 +0000" stop="20261226210000 +0000">
     <title lang="zh">新戲說台灣</title>
   </programme>
@@ -7360,10 +7256,6 @@
   </programme>
 <programme channel="dio.三立戲劇台" start="20261228154500 +0000" stop="20261228160000 +0000">
     <title lang="zh">在台灣的故事</title>
-  </programme>
-<programme channel="dio.SET三立新聞" start="20261226185500 +0000" stop="20261226195500 +0000">
-    <title lang="zh">黃金8點檔</title>
-    <desc>黃金8點檔</desc>
   </programme>
 <programme channel="dio.SET三立新聞" start="20261226195500 +0000" stop="20261226205500 +0000">
     <title lang="zh">消失的國界</title>
@@ -7532,12 +7424,6 @@
 <programme channel="dio.SET三立新聞" start="20261228145200 +0000" stop="20261228160000 +0000">
     <title lang="zh">新台派上線</title>
     <desc>希望讓年輕人的手指，能從鍵盤轉移到電視搖控器上並期望在假新聞假訊息充斥的虛擬世界中，撥亂反正，成為一股清流主持人李正皓揭弊的能力一直很受觀眾肯定，新台派上線將持續揭弊爆料為民發聲，以充份發揮監督政府的第四權</desc>
-  </programme>
-<programme channel="dio.民視" start="20261226193000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">消費高手普E8028</title>
-  </programme>
-<programme channel="dio.民視" start="20261226200000 +0000" stop="20261226203000 +0000">
-    <title lang="zh">美鳳有約普E5391</title>
   </programme>
 <programme channel="dio.民視" start="20261226203000 +0000" stop="20261226210000 +0000">
     <title lang="zh">元氣加油站普E2886</title>
@@ -7712,12 +7598,6 @@
   </programme>
 <programme channel="dio.民視" start="20261228151500 +0000" stop="20261228173000 +0000">
     <title lang="zh">豆腐媽媽普E264</title>
-  </programme>
-<programme channel="dio.民視第一台" start="20261226193000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">元氣加油站普E3055</title>
-  </programme>
-<programme channel="dio.民視第一台" start="20261226200000 +0000" stop="20261226203000 +0000">
-    <title lang="zh">美鳳有約普E5387</title>
   </programme>
 <programme channel="dio.民視第一台" start="20261226203000 +0000" stop="20261226210000 +0000">
     <title lang="zh">消費高手普E7941</title>
@@ -7899,9 +7779,6 @@
 <programme channel="dio.民視第一台" start="20261228150000 +0000" stop="20261228160000 +0000">
     <title lang="zh">愛普E130</title>
   </programme>
-<programme channel="dio.民視台灣台" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">唱頌台灣普E26</title>
-  </programme>
 <programme channel="dio.民視台灣台" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">青春異言堂普E579</title>
   </programme>
@@ -8030,10 +7907,6 @@
   </programme>
 <programme channel="dio.民視台灣台" start="20261228150000 +0000" stop="20261228160000 +0000">
     <title lang="zh">台灣最前線普E2689</title>
-  </programme>
-<programme channel="dio.民視新聞台" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">民視異言堂</title>
-    <desc>言人所異，異人所言，深入本土，宏揚民意，為異言堂的精神所在；不僅內容中肯，部份單元更是有多項的得獎紀錄，除了發覺社會底層所潛藏的問題外，也有政治方面的評論等，有深度的討論，帶來頗具意義的觀點</desc>
   </programme>
 <programme channel="dio.民視新聞台" start="20261226200000 +0000" stop="20261226220000 +0000">
     <title lang="zh">台灣最前線</title>
@@ -8203,10 +8076,6 @@
     <title lang="zh">民視午夜新聞</title>
     <desc>民視新聞堅持內容公正報導深入關懷在地，期望獲得民眾信賴與肯定由多名優秀主播播報，為您帶來即時新聞</desc>
   </programme>
-<programme channel="dio.年代新聞" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">時空獵奇檔案</title>
-    <desc>致力於探索世界各地不可思議的奇聞軼事歷史懸案與超自然現象節目結合豐富的影像資料與專家觀點，帶領觀眾穿梭古今時空，解密隱藏在日常背後的獵奇真相，滿足好奇心</desc>
-  </programme>
 <programme channel="dio.年代新聞" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">世界忙什麼</title>
     <desc>透過短時間精華報導為觀眾總結國際時事新奇趣聞與社會議題</desc>
@@ -8358,10 +8227,6 @@
 <programme channel="dio.年代新聞" start="20261228140000 +0000" stop="20261228160000 +0000">
     <title lang="zh">新聞真光譜</title>
     <desc>聚焦每日新聞焦點公共政策民生經濟社會現象與國際情勢，邀請專家資深媒體人與民意代表進行多元觀點對話與深度分析</desc>
-  </programme>
-<programme channel="dio.年代_MUCH HD" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">健康好生活:2070</title>
-    <desc>健康好生活從最基本的健康飲食著手，詳細探討人體所需之各大營養素，運用時令的當季食材，做出營養均衡又美味的家常料理！而在節目中的台灣各專科百大名醫，則是透過分享在醫療工作上的實際案例，說明各種疾病的症狀與預防的重要性！</desc>
   </programme>
 <programme channel="dio.年代_MUCH HD" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">聚焦2.0:622</title>
@@ -8571,10 +8436,6 @@
     <title lang="zh">我就是要-打歌舞台</title>
     <desc>結合音樂展演競技遊戲與粉絲進棚零距離應援，目標為台灣新世代偶像打造最強打歌星光大道！</desc>
   </programme>
-<programme channel="dio.台視" start="20261226180000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">嗨!營業中第7季</title>
-    <desc>本季節目結合世界盃足球與台式美味元素，帶給觀眾充滿熱血歡笑與驚喜的全新企劃</desc>
-  </programme>
 <programme channel="dio.台視" start="20261226200000 +0000" stop="20261226215800 +0000">
     <title lang="zh">百萬小學堂</title>
     <desc>9題小學生的通曉的知識 與1題10萬大挑戰題庫範圍涵蓋612歲兒童所學習到的知識常識現場有5位小學生擔任參賽者的小天使參賽者可挑選1位上場陪考，每兩題更換1位小學生一旦求救用完，將不再有陪考生上場協助參賽者需獨立完成剩餘的考題，直到挑戰結束</desc>
@@ -8767,10 +8628,6 @@
     <title lang="zh">寶島西米樂守護</title>
     <desc>熱鬧的台北太平老街上，少女春燕和母親雅芬穿過擁擠的人群，來到生意興隆美軍也來光顧的寶島西服店，尋找失蹤的父親照清照清曾在這裡當過學徒，和老闆梅樹師是師兄弟，但因故未能出師春燕看著梅樹與曉蘭鶼鰈情深地經營寶島西服店，這美好的景象讓春燕想起父親曾向自己承諾，未來若跟著師兄梅樹出師後，自己的西服店也會正式掛牌營業，並收女兒春燕當全台第一位西裝女徒弟，將西裝技藝傳承下去</desc>
   </programme>
-<programme channel="dio.台視綜合" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">京華再現</title>
-    <desc>精選各種膾炙人口的國劇曲目，帶觀眾領略流傳千古的中國傳統戲曲之美本系列表現京劇溫厚含蓄的傳統原味，展露眾多名角的藝術精華，呈現台灣京劇的獨特面貌及文化內涵</desc>
-  </programme>
 <programme channel="dio.台視綜合" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">京華再現</title>
     <desc>精選各種膾炙人口的國劇曲目，帶觀眾領略流傳千古的中國傳統戲曲之美本系列表現京劇溫厚含蓄的傳統原味，展露眾多名角的藝術精華，呈現台灣京劇的獨特面貌及文化內涵</desc>
@@ -8950,10 +8807,6 @@
 <programme channel="dio.台視綜合" start="20261228150000 +0000" stop="20261228160000 +0000">
     <title lang="zh">轉轉發現愛</title>
     <desc>結合婚姻戀愛親子工作銀髮生活等各議題，綜合性家庭訪談節目，要讓觀眾從輕鬆的氣氛中，深入問題核心，並找尋出解決的方案</desc>
-  </programme>
-<programme channel="dio.台視新聞" start="20261226190000 +0000" stop="20261226200000 +0000">
-    <title lang="zh">台視晚間新聞</title>
-    <desc>由台視專業新聞團隊為您播報每日國內外重要新聞</desc>
   </programme>
 <programme channel="dio.台視新聞" start="20261226200000 +0000" stop="20261226210000 +0000">
     <title lang="zh">台灣名人堂</title>
@@ -9148,4 +9001,4 @@
     <desc>台視新聞團隊整合當天即時新聞，讓觀眾掌握時事脈動</desc>
   </programme>
 </tv>
-<!-- Last processed: Sun Dec 27 07:46:42 AM CST 2026 -->
+<!-- Last processed: Sun Dec 27 08:54:32 AM CST 2026 -->
