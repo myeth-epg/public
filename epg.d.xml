@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- epg.d.xml built from epg.channels.D.xml + epg.aa.xml (dio.<channelname>) on 2026-12-27T23:23:25.706Z -->
+<!-- epg.d.xml built from epg.channels.D.xml + epg.aa.xml (dio.<channelname>) on 2026-12-28T03:38:47.794Z -->
 <tv>
 <channel id="dio.東森電影ʜᴅ" group-title="❤️ 喜愛"><display-name lang="TW">東森電影ʜᴅ</display-name><icon src="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/EBC3.png" /></channel>
 <channel id="dio.緯來電影ʜᴅ" group-title="❤️ 喜愛"><display-name lang="TW">緯來電影ʜᴅ</display-name><icon src="https://raw.githubusercontent.com/pgw308/TV/refs/heads/main/LOGO/緯來電影.png" /></channel>
@@ -9,7 +9,7 @@
 <channel id="dio.天映經典" group-title="❤️ 喜愛"><display-name lang="zh-HK">天映經典</display-name><icon src="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/tyjdpd.png" /></channel>
 <channel id="dio.天映頻道" group-title="❤️ 喜愛"><display-name>天映頻道</display-name><icon src="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/typd.png" /></channel>
 <channel id="dio.美亞電影MOD" group-title="❤️ 喜愛"><display-name lang="TW">美亞電影MOD</display-name><icon src="https://raw.githubusercontent.com/pgw308/TV/refs/heads/main/LOGO/mydy_mod.png" /></channel>
-<channel id="dio.美亞電影台HD" group-title="❤️ 喜愛"><display-name lang="TW">美亞電影台HD</display-name><icon src="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/meiyady.png" /></channel>
+<channel id="dio.美亞電影台HD" group-title="❤️ 喜愛"><display-name lang="zh-HK">美亞電影台HD</display-name><icon src="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/meiyady.png" /></channel>
 <channel id="dio.爆谷星影台" group-title="❤️ 喜愛"><display-name lang="zh-HK">爆谷星影台</display-name><icon src="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/now5.png" /></channel>
 <channel id="dio.TVB星河" group-title="❤️ 喜愛"><display-name lang="zh-HK">TVB星河</display-name><icon src="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB6.png" /></channel>
 <channel id="dio.靖天電影台" group-title="❤️ 喜愛"><display-name lang="TW">靖天電影台</display-name><icon src="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/GoldenTV9.png" /></channel>
@@ -862,86 +862,109 @@
 <programme channel="dio.美亞電影MOD" start="20261229143000 +0000" stop="20261229153000 +0000">
     <title lang="zh">救殭清道夫輔12</title>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261227184000 +0000" stop="20261227202000 +0000">
-    <title lang="zh">人嚇鬼護</title>
+<programme channel="dio.美亞電影台HD" start="20261227220000 +0000" stop="20261227230500 +0000">
+    <title lang="zh">報告班長7:勇往直前普</title>
+    <desc>本片以2009年八八風災時國軍救災行動為背景.勇敢,就是帶著恐懼一步一步往前走.真實的你,真實的我.每個人都歷經成長,每個人都歷經挫折.報告班長7勇往直前,描述一群年經人,如何面對成長中的挑戰.</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261227202000 +0000" stop="20261227220000 +0000">
-    <title lang="zh">賭聖3之無名小子護</title>
+<programme channel="dio.美亞電影台HD" start="20261227230500 +0000" stop="20261228004000 +0000">
+    <title lang="zh">忠義群英粵普</title>
+    <desc>導演唐基明從不諱言忠勇群英是改編自黑澤明的七俠四義,只不過是把時代背景改為民初軍閥割據年代,土匪劉林東搶掠窮村,村民聘請戚教頭與大炮友,快刀手,狼牙榛,世界仔,轟天雷,神槍手等六名偉士抗賊.七俠教村民使用槍械與埋地雷,設陷阱的抵禦方法.與原作一樣,抗賊大戰,七俠中四人犧牲,一人留下結婚,兩人再踏征途...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261227220000 +0000" stop="20261227235000 +0000">
-    <title lang="zh">失業皇帝普</title>
+<programme channel="dio.美亞電影台HD" start="20261228004000 +0000" stop="20261228021500 +0000">
+    <title lang="zh">醒獅粵普</title>
+    <desc>一日,阿雞公司大裁員,人事部提出舉行才藝表演,得到高層歡心者可留任.阿雞阿九自知全無專長可言.舅公遂提議表演醒獅,原來阿雞一家本為舞獅世家,惜港人對傳統的舞獅興趣日減,舅公只好無奈結束獅團,家傳的醒獅亦只有藏在家中的灶底.阿雞與阿九見時間緊迫,即時發奮苦練...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261227235000 +0000" stop="20261228013500 +0000">
-    <title lang="zh">阿郎的故事護</title>
+<programme channel="dio.美亞電影台HD" start="20261228021500 +0000" stop="20261228035000 +0000">
+    <title lang="zh">新上海灘粵</title>
+    <desc>許文強是台灣民族同盟會的骨幹成員,他們一批人在東北從事抗日工作,一次乘船返台途中由於漢奸叛徒的出賣,文強和許多同志被日本皇軍抓住.日方想要得到他手中同盟會成員的名單,在與日方的激戰中文強掉落海中,其他被抓的同志都在船上遇害.丁力是上海一名運輸糞水的低層勞工,卻一直渴望做大哥揚名立萬.一次轄區的黑幫人物超哥辱罵丁力,丁力就跑到江邊偷罵超哥,並發現了一把槍和躺在地上昏迷的文強.丁力將其帶回工...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261228013500 +0000" stop="20261228033000 +0000">
-    <title lang="zh">忘不了護</title>
+<programme channel="dio.美亞電影台HD" start="20261228035000 +0000" stop="20261228054500 +0000">
+    <title lang="zh">烈火戰車2極速傳說粵</title>
+    <desc>余達速Sky,鄭伊健飾是一個生於富裕之家的青年,母親乃商界有名的女強人,繼父亦在中國大陸,香港財經界有着一定地位.但恃才傲物不可一世的Sky,並沒有受父母的影響經商或從政,反而駕着他心愛的座駕 擁有全時四輪驅動高性能的Evo.IV跑車,疾走於香港鬧市間,試圖闖出自己的世界,創造出大都市中的極速傳說.儘管Sky目空一切,極難相處,但圍繞身邊者不乏其人,因Sky不單揮金如土,還有出神...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261228033000 +0000" stop="20261228051000 +0000">
-    <title lang="zh">美麗密令普</title>
+<programme channel="dio.美亞電影台HD" start="20261228054500 +0000" stop="20261228074500 +0000">
+    <title lang="zh">龍在江湖粵</title>
+    <desc>韋吉祥阿祥由於父親混跡江湖,少年即學壞,踏入黑社會,投靠三合會洪泰社老大眉叔的兒子太子.1993年,太子因欠地下賭場老大陳錦波喪波賭債三百萬港元,被喪波綁走,阿祥用刀砍瞎了喪波的一隻眼,救出了太子,但阿祥付出慘痛的代價,不僅因此與喪波結下深仇,愛妻更在那個晚上遭遇車禍而辭世.對於阿祥來說,這些犧牲並無幫助,雖然有救命之恩,但阿祥並未受到太子的敬重,太子待他如狗,動輒辱罵....</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261228051000 +0000" stop="20261228060000 +0000">
-    <title lang="zh">衞國先鋒20護</title>
+<programme channel="dio.美亞電影台HD" start="20261228074500 +0000" stop="20261228092500 +0000">
+    <title lang="zh">飛龍猛將粵</title>
+    <desc>律師約翰成龍 飾受聘於一間以化學原料廠偽裝的毒品工廠,負責收購附近的一個漁場,約翰透過經紀飛洪洪金寶 飾進行游說,從而結識漁場主人的表妹美玲楊寶玲 飾,正當收購完成前,飛洪發現了化學原料廠製毒的秘密而被捉,使約翰亦陷於危難.</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261228060000 +0000" stop="20261228074000 +0000">
-    <title lang="zh">皇家師姐IV之直擊証人護</title>
+<programme channel="dio.美亞電影台HD" start="20261228092500 +0000" stop="20261228105500 +0000">
+    <title lang="zh">殭屍家族粵</title>
+    <desc>古董商郭敦煌鍾發飾在古墓中盜走了三具殭屍,意外弄醒殭屍父張榮祥飾,母王玉環飾並不慎放走了小殭屍何健威飾而招禍,中醫師林正英林正英飾發現奕豬膽樓南光飾身中屍毒,故與其女兒阿芝李賽鳳飾及記者男友夏友仁元彪飾尋找殭屍下落.女童嘉嘉韓詩雨飾誤會小殭屍是人蛇,收留房中並成為好友.其父胡胡楓飾發現後大驚,遂向警方求助,怎料殭屍父母竟殺入胡家.</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261228074000 +0000" stop="20261228092500 +0000">
-    <title lang="zh">百份百感覺II普</title>
+<programme channel="dio.美亞電影台HD" start="20261228105500 +0000" stop="20261228130000 +0000">
+    <title lang="zh">熱烈普</title>
+    <desc>丁雷黃渤飾遇到了心懷熱愛,赤誠追夢的青年舞者陳爍王一博飾,機緣巧合下陳爍王一博飾加入了丁雷黃渤飾經營的街舞團--驚歎號.舞團內高手如雲,性格各異,與陳爍王一博飾碰撞出不同的火花,笑料不斷.陳爍王一博飾萬分珍惜這個舞台,期待着上場機會,卻發現一切都沒有想象中那麼順利.在最新發布的追夢版預告中,面對家庭和夢想的拉扯,陳爍王一博飾堅定初心,在努力工作貼補家用的同時,...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261228092500 +0000" stop="20261228110500 +0000">
-    <title lang="zh">無敵幸運星普</title>
+<programme channel="dio.美亞電影台HD" start="20261228130000 +0000" stop="20261228144500 +0000">
+    <title lang="zh">秋天的童話粵</title>
+    <desc>美麗而驕縱的年輕姑娘十三妹Jenny鍾楚紅 飾隻身從香港赴紐約攻讀大學,並探望先她赴美的男友Vincent陳百強 飾.前來機場接她的,是一個在唐人街打工的遠房親戚船頭尺周潤發 飾船頭尺是雙關語,意思是度水,在香港俗語中為借錢的意思.滿口髒話,粗俗不堪的船頭尺被人看作爛鬼.船頭尺初時對十三妹感到厭煩,並稱她為茶煲即英文的trouble,麻煩的意思.十...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261228110500 +0000" stop="20261228124500 +0000">
-    <title lang="zh">殺手壕護</title>
+<programme channel="dio.美亞電影台HD" start="20261228144500 +0000" stop="20261228164000 +0000">
+    <title lang="zh">道士下山普</title>
+    <desc>中華民國大陸時期,不諳世事,在比武中勝出的小道士何安下因道觀鬧糧荒聽從師傅的要求下山,一腳踏進了光怪陸離的萬丈紅塵之中.他遭遇到了一系列詭異奇幻的人物和事件,其中包括醫生崔道寧與老婆玉珍,以及弟弟崔道融三人之間不正常的的感情與倫理關係,太極門掌門彭乾吾與弟子趙心川之間不正常的師徒關係以及彭乾吾與曾經的師弟,現今的道士周西宇之間的恩怨仇恨,以及周西宇與武生查老闆之間的情深義切.何安下為...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261228124500 +0000" stop="20261228142500 +0000">
-    <title lang="zh">賭霸護</title>
+<programme channel="dio.美亞電影台HD" start="20261228164000 +0000" stop="20261228181000 +0000">
+    <title lang="zh">死亡遊戲粵</title>
+    <desc>中國功夫超級明星盧比利李小龍唐龍 分飾,在電影拍攝現場遇到突如其來的意外.但他倖免於難.因為他受到黑幫組織首領藍博士的青睞,藍有意掌控在澳門舉辦的國際搏擊大賽,並極力拉攏比利入夥.然而比利深知藍的為人,拒絕與之合作,令其相當憤怒.不久,盧比利與歌星女友Ann一同出行,被藍博士一夥截路毆打,比利雖想起身反抗,由於擔心女友安危只得忍耐.某次電影拍攝過程中,劇組道具槍的子彈被調包成真子彈...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261228142500 +0000" stop="20261228152500 +0000">
-    <title lang="zh">決戰紫禁之巔護</title>
+<programme channel="dio.美亞電影台HD" start="20261228181000 +0000" stop="20261228195000 +0000">
+    <title lang="zh">喜愛夜蒲 2粵普</title>
+    <desc>燈紅酒綠的蘭桂坊每夜都會上映一幕幕各式各樣的激情故事,這一晚亦不例外.任職影樓助手的攝影師在一個派對中結識了剛與富二代分手的富家女 廣告仔拿錯了美女人妻的手機 股票行業務助跟班認識到私鐘妹, 逐漸由憐生愛 負責在這裡一帶巡邏的差佬碰上任職夜店的女DJ,成為了一對熟識的陌生人...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261228161500 +0000" stop="20261228181500 +0000">
-    <title lang="zh">八百壯士護</title>
+<programme channel="dio.美亞電影台HD" start="20261228195000 +0000" stop="20261228212000 +0000">
+    <title lang="zh">黑獄斷腸歌2之無期徒刑粵普</title>
+    <desc>專幫黑社會小混混打官司的律師陳兆康,因襲警罪被判入獄九個月,其間結識了新入職的獄卒王志成,兩人均對監獄的污煙瘴氣,囚犯打架及獄卒食人鯧,泰臣等濫用私刑事件看不過眼...阿成結識了阿康的姐姐和妹妹,並開始與康妹拍拖.另一方面,副獄長食人鯧垂涎康姐妹的美色,以康姐的床照要脅康姐聽從他,又在康妹的湯中落春藥,使食人鯧能迷姦她.康妹在被食人鯧強姦後上吊自殺身亡,阿成和阿康得悉消息後,義憤難平,而...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261228181500 +0000" stop="20261228200000 +0000">
-    <title lang="zh">寒戰輔12</title>
+<programme channel="dio.美亞電影台HD" start="20261228212000 +0000" stop="20261228220000 +0000">
+    <title lang="zh">長空之王普</title>
+    <desc>雷宇等優秀飛行員經過嚴苛選拔正式成為試飛員,他們在隊長張挺的帶領下,參與到了最新型戰機的試飛.高空之上,發動機驟停甚至失火,飛機失去控制.他們一次次與死神過招,只為獲取最極限的數據.隨着戰機交付日期的臨近,任務難度逐漸升級,試飛員們面臨着更大的挑戰...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261228200000 +0000" stop="20261228214000 +0000">
-    <title lang="zh">鐵三角郭南宏導演護</title>
+<programme channel="dio.美亞電影台HD" start="20261228220000 +0000" stop="20261228232500 +0000">
+    <title lang="zh">長空之王普</title>
+    <desc>雷宇等優秀飛行員經過嚴苛選拔正式成為試飛員,他們在隊長張挺的帶領下,參與到了最新型戰機的試飛.高空之上,發動機驟停甚至失火,飛機失去控制.他們一次次與死神過招,只為獲取最極限的數據.隨着戰機交付日期的臨近,任務難度逐漸升級,試飛員們面臨着更大的挑戰...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261228214000 +0000" stop="20261228233500 +0000">
-    <title lang="zh">絕世好Bra護</title>
+<programme channel="dio.美亞電影台HD" start="20261228232500 +0000" stop="20261229010000 +0000">
+    <title lang="zh">初戀嗱喳麵粵普</title>
+    <desc>一個暑假,一間嗱喳麵店,成就了兩段嗱喳的初戀.新鮮面孔,真摯感情,帶出初戀是:愛念萌生,關係夭折,暗戀成?示愛失敗,吵架分手,突然痊癒,然後攬住第二個又錫又憎.就如一碗嗱喳麵,無論什麼料子,味道還是一樣的...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261228233500 +0000" stop="20261229010500 +0000">
-    <title lang="zh">孔雀王子普</title>
+<programme channel="dio.美亞電影台HD" start="20261229010000 +0000" stop="20261229024500 +0000">
+    <title lang="zh">歐洲攻略粵普</title>
+    <desc>林在風和王朝英分別列爲江湖第一人和江湖第二人,多年來無人能夠撼動其地位.而他們彼此亦敵亦友,相互欣賞又互相爲敵.世界頂級駭客聽風者精心設計的地震飛彈上帝之手被神祕人蘇菲偷走,美國CIA同時委派林在風和王朝英兩人追查.兩人此次原本以爲只是一場賞金獵手間的謀略較量,卻在過程中救下了年輕黑客洛奇,引出了歐洲黑手黨.在歐洲黑幫,美國CIA,歐盟打擊犯罪聯盟特工們的全力搜捕下,他們發現原來事件背後還隱...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261229010500 +0000" stop="20261229024500 +0000">
-    <title lang="zh">龍的傳人普</title>
+<programme channel="dio.美亞電影台HD" start="20261229024500 +0000" stop="20261229042500 +0000">
+    <title lang="zh">A計劃粵</title>
+    <desc>香港開埠初期時為清末民初,海盜橫行,在香港的海面,盜魁羅三炮與奸商周永齡互相勾結,深悉貨運情報,因而無往不利,官府亦為之束手.水警沙展馬如龍對官府政策非常不滿,憤而辭職,與舊友卓一飛合謀對付海盜,卓一飛雖然武功高強,可惜他唯利是圖,他與馬如龍合作騙取軍火,旨在從中圖利.羅三炮勢力龐大,馬如龍和卓一飛二人屢剿失利.馬如龍心有不甘,重新加入水師警隊,與上司洪天賜,卓一飛三人合力喬裝闖入匪巢,...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261229024500 +0000" stop="20261229041500 +0000">
-    <title lang="zh">黃飛鴻少林拳普</title>
+<programme channel="dio.美亞電影台HD" start="20261229042500 +0000" stop="20261229055500 +0000">
+    <title lang="zh">一眉道人粵</title>
+    <desc>一眉道長所在的村落中有一座殘舊的教堂,修女瑪利亞前往重開教堂,剛巧村裏無水可用,村長找一眉道長勘察地理來尋找問題的源頭,發現是村中突然多出大量蝙蝠,並棲身於此教堂裏.後來知道教堂在多年前由傳教士祈神父及另一位神父到此傳教,誰知兩位神父受到魔鬼的襲擊,祈神父自殺,另一位神父則不知所終.一眉道長在挖掘水井時,卻被蝙蝠改變指示而挖到一具乾屍,表妹見到屍體上鑲有寶石的匕首,便起了貪念,讓...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261229041500 +0000" stop="20261229060500 +0000">
-    <title lang="zh">英雄本色II護</title>
+<programme channel="dio.美亞電影台HD" start="20261229055500 +0000" stop="20261229073000 +0000">
+    <title lang="zh">夏日福星粵</title>
+    <desc>鷓鴣菜,羅漢果,花旗蔘,大生地及犀牛皮在東京屢破奇案,香港警察特地請他們到泰國芭提雅渡假,而花旗蔘因準備行船,故推薦其弟花塔餅代替自己加入五福星行列.霸王花同時亦接獲密令,往泰國找線人老馬,拿一份泰,港毒販名單,但殺手已搶先將其滅口,幸馬於臨終前已將名單寄往香港的王依青小姐,於是五福星聯同香港警探雞骨草與獨腳金會師再戰.</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261229060500 +0000" stop="20261229074500 +0000">
-    <title lang="zh">畫中仙護</title>
+<programme channel="dio.美亞電影台HD" start="20261229073000 +0000" stop="20261229090500 +0000">
+    <title lang="zh">人皮燈籠粵普</title>
+    <desc>青年麥輝得古董錶引指,進入一破落的舊樓中,竟有舊地重臨之感,並帶出三十年前一段哀怨纏綿的絕世戀情 - 輝與蓉本為一對戀人,黑邦頭子雄爺對蓉唾涎,逼蓉獻身以供淫虐,輝拼命救蓉,反遭雄亂刀殺死...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261229074500 +0000" stop="20261229092500 +0000">
-    <title lang="zh">孩子的天空又名 : 新魯冰花普</title>
+<programme channel="dio.美亞電影台HD" start="20261229090500 +0000" stop="20261229111000 +0000">
+    <title lang="zh">大上海粵</title>
+    <desc>故事開始於20世紀10年代,上海浦東長大的小子成大器,在生果店工作,勤懇好學.大器喜歡鄰居的京劇演員葉知秋.知秋自小漂亮出眾,跟父親學刀馬旦,一心在舞台上出人頭地.兩人青梅竹馬,甚是甜蜜.可惜好景不常,生果店老闆娘與警察局長私通,卻被水果店老闆撞破.局長於是誣陷大器殺害老闆,慘被判監.幸在獄中,得到國民黨的特務茅載救他脫險,大器遂蒼皇逃走.葉知秋一直等不到大器消息,只好隻身赴北平學藝,兩人從...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261229092500 +0000" stop="20261229110500 +0000">
-    <title lang="zh">紅場飛龍普</title>
+<programme channel="dio.美亞電影台HD" start="20261229111000 +0000" stop="20261229130000 +0000">
+    <title lang="zh">飛鷹計劃粵</title>
+    <desc>故事講述第二次世界大戰時納粹德軍於非洲沙漠隱藏了240噸黃金,飛鷹Jackie與助手Ada,德國少女Elsa及桃子一行人受命尋找.他們千辛萬苦到達藏金地點,但這裏不只有黃金,還有一連串未解之謎等着他們.</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261229110500 +0000" stop="20261229124500 +0000">
-    <title lang="zh">我左眼見到鬼護</title>
+<programme channel="dio.美亞電影台HD" start="20261229130000 +0000" stop="20261229150000 +0000">
+    <title lang="zh">監獄風雲II之逃犯粵</title>
+    <desc>資深囚犯鍾天正當初因為誤殺妻子而入獄,服刑期間母親病逝,兒子良仔被送到孤兒院甚至對父親產生怨恨.鍾天正一心想申請外出看望兒子,卻遭到監獄保安組主任仇Sir的諸多刁難.他因收買獄中大陸幫首領龐飛龍不成,把龐飛龍視為眼中釘,並且從中唆使挑撥使得龐飛龍與鍾天正之間產生隔閡,並利用香港幫和大圈幫犯人之間的摩擦,作為控制秩序的手段.一次在廁所裏械鬥的陷害使得龐飛龍不得不逃獄實為骷髏頭出賣...</desc>
   </programme>
-<programme channel="dio.美亞電影台HD" start="20261229124500 +0000" stop="20261229143000 +0000">
-    <title lang="zh">秋天的童話普</title>
-  </programme>
-<programme channel="dio.美亞電影台HD" start="20261229143000 +0000" stop="20261229153000 +0000">
-    <title lang="zh">救殭清道夫輔12</title>
+<programme channel="dio.美亞電影台HD" start="20261229150000 +0000" stop="20261229164000 +0000">
+    <title lang="zh">龍的傳人粵</title>
+    <desc>周飛鴻元華 飾是大嶼山大澳村的武術教頭,性格剛直其子周小龍周星馳 飾自幼受父親薰陶也是正直純潔的年輕人,平日與師妹毛毛毛舜筠 飾一同習武,亦是對歡喜冤家.某日,小龍的師叔毛仁梁家仁 飾從都市前來躲避賭債,受到周家父子的熱情款待,並無意中發現小龍的桌球天份順周飛鴻托兒見世面之便,毛仁將小龍帶到香港發展,且利用他進行賭博活動.小龍在不知不覺中,已替毛仁賺了不少,生活也變得...</desc>
   </programme>
 <programme channel="dio.爆谷星影台" start="20261227180000 +0000" stop="20261227194000 +0000">
     <title lang="zh">鬼馬天師</title>
@@ -9744,4 +9767,3 @@
     <desc>台視新聞團隊整合當天即時新聞，讓觀眾掌握時事脈動</desc>
   </programme>
 </tv>
-<!-- Last processed: Mon Dec 28 07:24:11 AM CST 2026 -->
